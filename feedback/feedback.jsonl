@@ -81,3 +81,16 @@
 {"id":"74b12274-0db1-4377-8d11-8062a0b30a23","ts":"2026-11-08T21:49:29Z","tmdb":1891,"title":"Rome","type":"show","action":"rate","rating":11.0,"device":"phone"}
 {"id":"06130810-cfcf-4b8d-bceb-2f4d0bde97a4","ts":"2026-11-14T22:00:47Z","tmdb":675,"title":"Harry Potter and the Order of the Phoenix","type":"movie","action":"rate","rating":8.5}
 {"id":"0b1bd0b9-c1ca-4b1f-8135-ad6e8ce34848","ts":"2026-11-14T22:01:42Z","tmdb":1005331,"title":"Carry-On","type":"movie","action":"rate","rating":7.0}
+{"id":"7bb7853a-aa23-4ac1-9013-8b2f7f46d8a1","ts":"2026-11-26T08:07:58Z","tmdb":522627,"title":"The Gentlemen","type":"movie","action":"rate","rating":9.0}
+{"id":"67fb9b86-f6fb-4423-9e91-0594f0b56963","ts":"2026-11-28T22:40:00Z","tmdb":687163,"title":"Project Hail Mary","type":"movie","action":"rate","rating":8.5}
+{"id":"b534cb37-52b1-4aae-aca8-817ad25cfd61","ts":"2026-11-28T22:40:05Z","tmdb":49026,"title":"The Dark Knight Rises","type":"movie","action":"rate","rating":8.5}
+{"id":"96206915-80fa-48ac-87f0-547e451ce59c","ts":"2026-11-28T22:40:12Z","tmdb":767,"title":"Harry Potter and the Half-Blood Prince","type":"movie","action":"rate","rating":8.5}
+{"id":"e76b4fad-f411-4e9b-87c8-63c2ee005e93","ts":"2026-11-28T22:40:19Z","tmdb":1062722,"title":"Frankenstein","type":"movie","action":"rate","rating":7.5}
+{"id":"a8120d16-65bd-4646-9907-6520684e9fae","ts":"2026-11-28T22:40:25Z","tmdb":500664,"title":"Upgrade","type":"movie","action":"rate","rating":7.5}
+{"id":"02241e12-a927-4c3d-95cc-e1fa606e96de","ts":"2026-11-28T22:40:36Z","tmdb":562,"title":"Die Hard","type":"movie","action":"rate","rating":9.0}
+{"id":"236f0914-e918-4dd6-a178-08ebc88909d4","ts":"2026-11-28T22:40:58Z","tmdb":283995,"title":"Guardians of the Galaxy Vol. 2","type":"movie","action":"rate","rating":9.5}
+{"id":"2d892d79-0d92-4737-853f-dd7a254874ff","ts":"2026-11-28T22:41:36Z","tmdb":126308,"title":"Shōgun","type":"show","action":"rate","rating":10.0}
+{"id":"e3aad97d-946a-4e43-9974-45b4facc65c3","ts":"2026-11-28T22:42:17Z","tmdb":79788,"title":"Watchmen","type":"show","action":"rate","rating":8.0}
+{"id":"aa672863-756a-47f2-aeba-68d35671a94e","ts":"2026-11-28T22:43:17Z","tmdb":83095,"title":"The Rising of the Shield Hero","type":"show","action":"rate","rating":8.5}
+{"id":"972d1b86-35d8-4903-b081-38debfd70db2","ts":"2026-11-28T22:45:35Z","tmdb":458156,"title":"John Wick: Chapter 3 - Parabellum","type":"movie","action":"rate","rating":9.0}
+{"id":"606cdf5d-b2cf-4c86-b03f-28ce7f849173","ts":"2026-11-28T22:45:43Z","tmdb":579974,"title":"RRR","type":"movie","action":"decline"}
