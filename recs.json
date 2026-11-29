@@ -352,29 +352,6 @@
           "justwatch": "https://www.justwatch.com/us/movie/heat-1995"
         },
         {
-          "title": "Air Force One",
-          "year": 1997,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/1171915"
-          },
-          "poster": "posters/movie-air-force-one-avion-presidentiel.jpg",
-          "why": "Harrison Ford's president fights terrorists who hijack his plane. Die Hard (9) at 30,000 feet; pure crowd-pleasing action.",
-          "synopsis": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt0118571",
-          "tmdb": 9772,
-          "justwatch": "https://www.justwatch.com/us/movie/air-force-one-avion-presidentiel"
-        },
-        {
           "title": "13 Assassins",
           "year": 2010,
           "type": "movie",
@@ -417,29 +394,6 @@
           "imdb": "tt5177120",
           "tmdb": 799583,
           "justwatch": "https://www.justwatch.com/us/movie/the-ministry-of-ungentlemanly-warfare"
-        },
-        {
-          "title": "The Bourne Supremacy",
-          "year": 2004,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/60036239"
-          },
-          "poster": "posters/movie-the-bourne-supremacy.jpg",
-          "why": "Next after The Bourne Identity (7.5): Bourne is framed and hunted across Europe. Faster and tougher, with the Moscow car chase.",
-          "synopsis": "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
-          "genres": [
-            "Action",
-            "Drama",
-            "Thriller",
-            "European"
-          ],
-          "imdb": "tt0372183",
-          "tmdb": 2502,
-          "justwatch": "https://www.justwatch.com/us/movie/the-bourne-supremacy"
         },
         {
           "title": "Longlegs",
@@ -578,26 +532,6 @@
           "tag": "explore"
         },
         {
-          "title": "Raiders of the Lost Ark",
-          "year": 1981,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.036b28e6-8fb2-44fc-838c-eee8881bcc07"
-          },
-          "poster": "posters/movie-indiana-jones-and-the-raiders-of-the-lost-ark.jpg",
-          "why": "Indiana Jones races the Nazis to the Ark of the Covenant. The blueprint for modern adventure; first in the series.",
-          "synopsis": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
-          "genres": [
-            "Action"
-          ],
-          "imdb": "tt0082971",
-          "tmdb": 85,
-          "justwatch": "https://www.justwatch.com/us/movie/indiana-jones-and-the-raiders-of-the-lost-ark"
-        },
-        {
           "title": "The Substance",
           "year": 2024,
           "type": "movie",
@@ -686,29 +620,6 @@
           "imdb": "tt5362988",
           "tmdb": 395834,
           "justwatch": "https://www.justwatch.com/us/movie/wind-river-2017"
-        },
-        {
-          "title": "X-Men: First Class",
-          "year": 2011,
-          "type": "movie",
-          "services": [
-            "Disney+",
-            "HBO Max"
-          ],
-          "links": {
-            "Disney+": "https://www.disneyplus.com/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
-            "HBO Max": "https://play.hbomax.com/show/ca9fe618-efc1-48a5-8917-028318bfb78b?utm_source=universal_search"
-          },
-          "poster": "posters/movie-x-men-first-class.jpg",
-          "why": "Next X-Men film in release order after Origins (7): Professor X and Magneto's early days during the Cuban Missile Crisis. The best of the prequels.",
-          "synopsis": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
-          "genres": [
-            "Action",
-            "Sci-Fi"
-          ],
-          "imdb": "tt1270798",
-          "tmdb": 49538,
-          "justwatch": "https://www.justwatch.com/us/movie/x-men-first-class"
         },
         {
           "title": "Infernal Affairs",
@@ -846,30 +757,6 @@
           "justwatch": "https://www.justwatch.com/us/movie/aliens"
         },
         {
-          "title": "Source Code",
-          "year": 2011,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a9f24d5f-f451-489e-8fc9-28eed7eb2321"
-          },
-          "poster": "posters/movie-source-code.jpg",
-          "why": "A soldier relives the last eight minutes before a train bombing until he finds the bomber. Tight, high-concept sci-fi thriller from the Moon director.",
-          "synopsis": "When decorated soldier Captain Colter Stevens wakes up in the body of an unknown man, he discovers he's part of a mission to find the bomber of a Chicago commuter train.",
-          "genres": [
-            "Action",
-            "Drama",
-            "Thriller",
-            "Sci-Fi",
-            "European"
-          ],
-          "imdb": "tt0945513",
-          "tmdb": 45612,
-          "justwatch": "https://www.justwatch.com/us/movie/source-code"
-        },
-        {
           "title": "The Conjuring: The Devil Made Me Do It",
           "year": 2021,
           "type": "movie",
@@ -1005,50 +892,6 @@
           "tag": "explore"
         },
         {
-          "title": "They Live",
-          "year": 1988,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.92a9f7a8-e122-3b6c-6e21-6072a8f1a35c"
-          },
-          "poster": "posters/movie-they-live.jpg",
-          "why": "A drifter finds sunglasses that reveal aliens ruling Earth. John Carpenter's high-concept sci-fi action with a legendary fight scene.",
-          "synopsis": "A lone drifter stumbles upon a unique pair of sunglasses that reveal aliens are systematically gaining control of the Earth by masquerading as humans and lulling the public into submission.",
-          "genres": [
-            "Action",
-            "Horror",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt0096256",
-          "tmdb": 8337,
-          "justwatch": "https://www.justwatch.com/us/movie/they-live"
-        },
-        {
-          "title": "Cliffhanger",
-          "year": 1993,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/382868"
-          },
-          "poster": "posters/movie-cliffhanger.jpg",
-          "why": "Sylvester Stallone, a mountain rescue ranger, battles mercenaries across the Rockies. Practical stunts and big, tense set pieces.",
-          "synopsis": "A year after losing his friend in a tragic 4,000-foot fall, former ranger Gabe Walker and his partner, Hal, are called to return to the same peak to rescue a group of stranded climbers, only to learn the climbers are actually thieving hijackers who are looking for boxes full of money.",
-          "genres": [
-            "Action",
-            "Thriller"
-          ],
-          "imdb": "tt0106582",
-          "tmdb": 9350,
-          "justwatch": "https://www.justwatch.com/us/movie/cliffhanger"
-        },
-        {
           "title": "Akira",
           "year": 1988,
           "type": "movie",
@@ -1140,26 +983,179 @@
           "tag": "explore"
         },
         {
-          "title": "Battle Royale II: Requiem",
-          "year": 2003,
+          "title": "The Bourne Ultimatum",
+          "year": 2007,
           "type": "movie",
           "services": [
-            "Prime Video"
+            "Netflix"
           ],
           "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.568f5f24-c075-4ac3-aa1c-10b92bb8345e"
+            "Netflix": "https://www.netflix.com/title/70058031"
           },
-          "poster": "posters/movie-battle-royale-ii-requiem.jpg",
-          "why": "Next after Battle Royale (9.5): the survivors wage war on the adults. Much weaker than the original, but it's the next chapter.",
-          "synopsis": "It's three years after the events of the original Battle Royale, and Shuya Nanahara is now an internationally-known terrorist determined to bring down the government. His terrorist group, Wild Seven, stages an attack that levels several buildings in Tokyo on Christmas Day, killing 8000 people. In order for the government to study the benefits of \"teamwork\", the new students work in pairs, with their collars electronically linked so that if one of them is killed, the other dies as well. They must kill Nanahara in three days - or die.",
+          "poster": "posters/movie-the-bourne-ultimatum.jpg",
+          "why": "Next after The Bourne Supremacy (7.5): Bourne closes in on Treadstone and Blackbriar across London, Madrid and New York. The trilogy's tightest, most relentless chapter.",
+          "synopsis": "Bourne is brought out of hiding once again by reporter Simon Ross who is trying to unveil Operation Blackbriar, an upgrade to Project Treadstone, in a series of newspaper columns. Information from the reporter stirs a new set of memories, and Bourne must finally uncover his dark past while dodging The Company's best efforts to eradicate him.",
           "genres": [
             "Action",
             "Drama",
             "Thriller"
           ],
-          "imdb": "tt0338763",
-          "tmdb": 3177,
-          "justwatch": "https://www.justwatch.com/us/movie/battle-royale-ii-requiem"
+          "imdb": "tt0440963",
+          "tmdb": 2503,
+          "justwatch": "https://www.justwatch.com/us/movie/the-bourne-ultimatum"
+        },
+        {
+          "title": "Indiana Jones and the Temple of Doom",
+          "year": 1984,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2bcc0359-6dff-4dc0-898a-eee3580dff12"
+          },
+          "poster": "posters/movie-indiana-jones-and-the-temple-of-doom.jpg",
+          "why": "Next after Raiders of the Lost Ark (watched): Indy, Short Round and Willie stumble into a Thuggee cult in India. A darker, faster prequel adventure.",
+          "synopsis": "After arriving in India, Indiana Jones is asked by a desperate village to find a mystical stone. He agrees – and stumbles upon a secret cult plotting a terrible plan in the catacombs of an ancient palace.",
+          "genres": [
+            "Action"
+          ],
+          "imdb": "tt0087469",
+          "tmdb": 87,
+          "justwatch": "https://www.justwatch.com/us/movie/indiana-jones-and-the-temple-of-doom"
+        },
+        {
+          "title": "The Wolverine",
+          "year": 2013,
+          "type": "movie",
+          "services": [
+            "Disney+",
+            "HBO Max"
+          ],
+          "links": {
+            "Disney+": "https://www.disneyplus.com/browse/entity-0f3b4bfe-aa16-43f2-8a11-d5586c6e6c8f",
+            "HBO Max": "https://play.hbomax.com/show/f27ae1ef-2e88-400c-a01d-f782cd8875fb?utm_source=universal_search"
+          },
+          "poster": "posters/movie-the-wolverine.jpg",
+          "why": "Next X-Men film in release order after First Class (7): Logan goes to Japan and faces yakuza, ninjas and his own mortality. Grounded, standalone Wolverine story.",
+          "synopsis": "Wolverine faces his ultimate nemesis - and tests of his physical, emotional, and mortal limits - in a life-changing voyage to modern-day Japan.",
+          "genres": [
+            "Action",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt1430132",
+          "tmdb": 76170,
+          "justwatch": "https://www.justwatch.com/us/movie/x-men-origins-wolverine-2"
+        },
+        {
+          "title": "Hell or High Water",
+          "year": 2016,
+          "type": "movie",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/show/81123c1e-a2dd-42dd-9b1b-30d87d8cd310?utm_source=universal_search"
+          },
+          "poster": "posters/movie-hell-or-high-water.jpg",
+          "why": "Two brothers rob branches of the bank foreclosing on their family ranch while Jeff Bridges' Texas Ranger closes in. Lean, sharp modern-western crime thriller.",
+          "synopsis": "A divorced dad and his ex-con brother resort to a desperate scheme in order to save their family's farm in West Texas.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller",
+            "Western"
+          ],
+          "imdb": "tt2582782",
+          "tmdb": 338766,
+          "justwatch": "https://www.justwatch.com/us/movie/hell-or-high-water"
+        },
+        {
+          "title": "Fury",
+          "year": 2014,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/70305907"
+          },
+          "poster": "posters/movie-fury-2014.jpg",
+          "why": "A Sherman tank crew led by Brad Pitt pushes into Germany in April 1945. Brutal, tense WWII combat in the vein of the war films you've liked.",
+          "synopsis": "April, 1945. As the Allies make their final push in the European Theater, a battle-hardened army sergeant commands a Sherman tank with a five-man crew on a deadly mission behind enemy lines.",
+          "genres": [
+            "Action",
+            "Drama",
+            "War"
+          ],
+          "imdb": "tt2713180",
+          "tmdb": 228150,
+          "justwatch": "https://www.justwatch.com/us/movie/fury-2014"
+        },
+        {
+          "title": "Sunshine",
+          "year": 2007,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.60a9f730-19a3-5798-513d-cc0b8c1230f2"
+          },
+          "poster": "posters/movie-danny-boyles-sunshine.jpg",
+          "why": "A crew flies a bomb to reignite the dying sun and things go wrong one decision at a time. Danny Boyle's gorgeous, tense high-concept sci-fi thriller.",
+          "synopsis": "Fifty years into the future, the sun is dying, and Earth is threatened by arctic temperatures. A team of astronauts is sent to revive the Sun — but the mission fails. Seven years later, a new team is sent to finish the mission as mankind’s last hope.",
+          "genres": [
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt0448134",
+          "tmdb": 1272,
+          "justwatch": "https://www.justwatch.com/us/movie/danny-boyles-sunshine"
+        },
+        {
+          "title": "The Thing",
+          "year": 1982,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e2a9f72d-7882-9049-4311-e74d8360643a"
+          },
+          "poster": "posters/movie-thing-the.jpg",
+          "why": "John Carpenter's Antarctic shapeshifter classic: paranoia, practical effects and nobody to trust. Sci-fi horror at its best; you liked They Live and Aliens-style dread.",
+          "synopsis": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims.",
+          "genres": [
+            "Horror",
+            "Sci-Fi"
+          ],
+          "imdb": "tt0084787",
+          "tmdb": 1091,
+          "justwatch": "https://www.justwatch.com/us/movie/thing-the"
+        },
+        {
+          "title": "The Night Comes for Us",
+          "year": 2018,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/80148162"
+          },
+          "poster": "posters/movie-the-night-comes-for-us.jpg",
+          "why": "A Triad enforcer spares one girl and his old crew comes for him. Timo Tjahjanto's ultra-violent, wall-to-wall Indonesian action from the Raid stars.",
+          "synopsis": "After sparing a girl's life during a massacre, an elite Triad assassin is targeted by an onslaught of murderous gangsters.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "imdb": "tt6116856",
+          "tmdb": 449992,
+          "justwatch": "https://www.justwatch.com/us/movie/the-night-comes-for-us"
         }
       ]
     },
