@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T17:59-07:00",
+  "generated": "2026-11-28T18:30-07:00",
   "region": "US",
-  "availability_source": "JustWatch US (apis.justwatch.com), subscription (flatrate) offers only. Movies and Shows re-verified 2026-11-28 (one-time fresh lineup); Anime unchanged",
+  "availability_source": "JustWatch US (apis.justwatch.com), subscription (flatrate) offers only. Movies, Shows and Anime re-verified 2026-11-28 (full rebuild)",
   "services": {
     "Netflix": {
       "color": "#E50914",
@@ -37,115 +37,115 @@
       "label": "Movies",
       "items": [
         {
-          "title": "Harry Potter and the Deathly Hallows: Part 2",
-          "year": 2011,
+          "title": "John Wick: Chapter 4",
+          "year": 2023,
           "type": "movie",
           "services": [
-            "HBO Max"
+            "Prime Video"
           ],
           "links": {
-            "HBO Max": "https://play.hbomax.com/show/1890c8c5-2f40-4140-a363-064428201826?utm_source=universal_search"
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e869d33e-f109-4c54-bdc4-818c4d597894"
           },
-          "poster": "posters/movie-harry-potter-and-the-deathly-hallows-part-2.jpg",
-          "why": "Next after Deathly Hallows Part 1 (8.5): the final battle for Hogwarts and the end of the Horcrux hunt. The series finale.",
-          "synopsis": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all. Just as things begin to look hopeless for the young wizards, Harry discovers a trio of magical objects that endow him with powers to rival Voldemort's formidable skills.",
-          "genres": [
-            "Action",
-            "Fantasy",
-            "Family"
-          ],
-          "imdb": "tt1201607",
-          "tmdb": 12445,
-          "justwatch": "https://www.justwatch.com/us/movie/harry-potter-and-the-deathly-hallows-part-2"
-        },
-        {
-          "title": "Taken 2",
-          "year": 2012,
-          "type": "movie",
-          "services": [
-            "HBO Max"
-          ],
-          "links": {
-            "HBO Max": "https://play.hbomax.com/show/d5fdcab3-8996-453a-a3d1-c314f77cbbdc?utm_source=universal_search"
-          },
-          "poster": "posters/movie-taken-2.jpg",
-          "why": "Next after Taken (8.5): Liam Neeson's Bryan Mills is hunted in Istanbul by the families of the men he killed. More grounded, nonstop action.",
-          "synopsis": "In Istanbul, retired CIA operative Bryan Mills and his wife are taken hostage by the father of a kidnapper Mills killed while rescuing his daughter.",
+          "poster": "posters/movie-john-wick-chapter-4.jpg",
+          "why": "Next after John Wick: Chapter 3 (9): Wick goes after the High Table across Osaka, Berlin and Paris. The biggest, most stylish set pieces in the series; you rated the first three 10, 9 and 9.",
+          "synopsis": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe and forces that turn old friends into foes.",
           "genres": [
             "Action",
             "Crime",
-            "Thriller",
-            "European"
+            "Thriller"
           ],
-          "imdb": "tt1397280",
-          "tmdb": 82675,
-          "justwatch": "https://www.justwatch.com/us/movie/taken-2"
+          "imdb": "tt10366206",
+          "tmdb": 603692,
+          "justwatch": "https://www.justwatch.com/us/movie/john-wick-chapter-4"
         },
         {
-          "title": "Air Force One",
-          "year": 1997,
+          "title": "The Hobbit: The Desolation of Smaug",
+          "year": 2013,
           "type": "movie",
           "services": [
-            "Netflix"
+            "HBO Max"
           ],
           "links": {
-            "Netflix": "https://www.netflix.com/title/1171915"
+            "HBO Max": "https://play.hbomax.com/show/cf535609-ed64-4449-a676-85b71cdf7945?utm_source=universal_search"
           },
-          "poster": "posters/movie-air-force-one-avion-presidentiel.jpg",
-          "why": "Harrison Ford's president fights terrorists who hijack his plane. Die Hard (9) at 30,000 feet; pure crowd-pleasing action.",
-          "synopsis": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
+          "poster": "posters/movie-the-hobbit-part-2.jpg",
+          "why": "Next after An Unexpected Journey (10): Bilbo and the dwarves reach Smaug's mountain. The barrel chase and the dragon are highlights.",
+          "synopsis": "The Dwarves, Bilbo and Gandalf have successfully escaped the Misty Mountains, and Bilbo has gained the One Ring. They all continue their journey to get their gold back from the Dragon, Smaug.",
+          "genres": [
+            "Action",
+            "Fantasy"
+          ],
+          "imdb": "tt1170358",
+          "tmdb": 57158,
+          "justwatch": "https://www.justwatch.com/us/movie/the-hobbit-part-2"
+        },
+        {
+          "title": "Kingdom of the Planet of the Apes",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/show/485755fb-c268-4684-8f0c-9b46f26dcb5b?utm_source=universal_search"
+          },
+          "poster": "posters/movie-kingdom-of-the-planet-of-the-apes.jpg",
+          "why": "Next after Rise (9), Dawn (9) and War (8): generations after Caesar, a young ape faces a tyrant building his own empire.",
+          "synopsis": "Several generations following Caesar's reign, apes – now the dominant species – live harmoniously while humans have been reduced to living in the shadows. As a new tyrannical ape leader builds his empire, one young ape undertakes a harrowing journey that will cause him to question all he's known about the past and to make choices that will define a future for apes and humans alike.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt11389872",
+          "tmdb": 653346,
+          "justwatch": "https://www.justwatch.com/us/movie/kingdom-of-the-planet-of-the-apes"
+        },
+        {
+          "title": "Deadpool & Wolverine",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Disney+"
+          ],
+          "links": {
+            "Disney+": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1"
+          },
+          "poster": "posters/movie-deadpool-3.jpg",
+          "why": "Next after Deadpool (9) and Deadpool 2 (9): Wade drags a reluctant Logan into a multiverse mission. Wall-to-wall jokes and fights.",
+          "synopsis": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Sci-Fi"
+          ],
+          "imdb": "tt6263850",
+          "tmdb": 533535,
+          "justwatch": "https://www.justwatch.com/us/movie/deadpool-3"
+        },
+        {
+          "title": "Wrath of Man",
+          "year": 2021,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2d5a7a86-3303-4cba-b999-6279f9536082"
+          },
+          "poster": "posters/movie-wrath-of-man.jpg",
+          "why": "Jason Statham takes a job at an armored-truck company with a very personal agenda. Guy Ritchie's cold, stylish revenge-heist thriller; follows your 9 for The Gentlemen.",
+          "synopsis": "A cold and mysterious new security guard for a Los Angeles cash truck company surprises his co-workers when he unleashes precision skills during a heist. The crew is left wondering who he is and where he came from. Soon, the marksman's ultimate motive becomes clear as he takes dramatic and irrevocable steps to settle a score.",
           "genres": [
             "Action",
             "Crime",
             "Drama",
             "Thriller"
           ],
-          "imdb": "tt0118571",
-          "tmdb": 9772,
-          "justwatch": "https://www.justwatch.com/us/movie/air-force-one-avion-presidentiel"
-        },
-        {
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "year": 2023,
-          "type": "movie",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/d92c0774-861f-4af0-9a56-0722b011e0b6"
-          },
-          "poster": "posters/movie-the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
-          "why": "Next after Mockingjay Part 2 (8): the young Coriolanus Snow and the first tributes. A prequel that shows how a tyrant is made.",
-          "synopsis": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games.",
-          "genres": [
-            "Action",
-            "Sci-Fi"
-          ],
-          "imdb": "tt10545296",
-          "tmdb": 695721,
-          "justwatch": "https://www.justwatch.com/us/movie/the-hunger-games-the-ballad-of-songbirds-and-snakes"
-        },
-        {
-          "title": "Point Break",
-          "year": 1991,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/60020602"
-          },
-          "poster": "posters/movie-point-break-1991.jpg",
-          "why": "An FBI rookie goes undercover with bank-robbing surfers led by Patrick Swayze. Kathryn Bigelow's adrenaline classic with great stunts.",
-          "synopsis": "In Los Angeles, a gang of bank robbers who call themselves The Ex-Presidents commit their crimes while wearing masks of Reagan, Carter, Nixon and Johnson. Believing that the members of the gang could be surfers, the F.B.I. sends young agent Johnny Utah to the beach undercover to mix with the surfers and gather information.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
-          ],
-          "imdb": "tt0102685",
-          "tmdb": 1089,
-          "justwatch": "https://www.justwatch.com/us/movie/point-break-1991"
+          "imdb": "tt11083552",
+          "tmdb": 637649,
+          "justwatch": "https://www.justwatch.com/us/movie/wrath-of-man"
         },
         {
           "title": "Barbarian",
@@ -167,117 +167,6 @@
           "imdb": "tt15791034",
           "tmdb": 913290,
           "justwatch": "https://www.justwatch.com/us/movie/barbarian"
-        },
-        {
-          "title": "Lawrence of Arabia",
-          "year": 1962,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/70012020"
-          },
-          "poster": "posters/movie-lawrence-of-arabia.jpg",
-          "why": "Explore pick: T.E. Lawrence unites Arab tribes against the Ottomans. The definitive desert epic; Dune (10) owes it a lot.",
-          "synopsis": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks.",
-          "genres": [
-            "Action",
-            "Drama",
-            "History",
-            "War"
-          ],
-          "imdb": "tt0056172",
-          "tmdb": 947,
-          "justwatch": "https://www.justwatch.com/us/movie/lawrence-of-arabia",
-          "tag": "explore"
-        },
-        {
-          "title": "Raiders of the Lost Ark",
-          "year": 1981,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.036b28e6-8fb2-44fc-838c-eee8881bcc07"
-          },
-          "poster": "posters/movie-indiana-jones-and-the-raiders-of-the-lost-ark.jpg",
-          "why": "Indiana Jones races the Nazis to the Ark of the Covenant. The blueprint for modern adventure; first in the series.",
-          "synopsis": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
-          "genres": [
-            "Action"
-          ],
-          "imdb": "tt0082971",
-          "tmdb": 85,
-          "justwatch": "https://www.justwatch.com/us/movie/indiana-jones-and-the-raiders-of-the-lost-ark"
-        },
-        {
-          "title": "Wind River",
-          "year": 2017,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/80173524"
-          },
-          "poster": "posters/movie-wind-river-2017.jpg",
-          "why": "A tracker and an FBI agent investigate a murder on a snowbound Wyoming reservation. Taylor Sheridan's tense, grounded thriller.",
-          "synopsis": "An FBI agent teams with the town's veteran game tracker to investigate a murder that occurred on a Native American reservation.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller",
-            "Western"
-          ],
-          "imdb": "tt5362988",
-          "tmdb": 395834,
-          "justwatch": "https://www.justwatch.com/us/movie/wind-river-2017"
-        },
-        {
-          "title": "The Running Man",
-          "year": 2025,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.84e5312f-2f5b-4664-9833-aeb14d53bba1"
-          },
-          "poster": "posters/movie-the-running-man-2025.jpg",
-          "why": "Edgar Wright's version of the deadly game show: a desperate man becomes a contestant hunted by killers on live TV. Fast, dystopian action.",
-          "synopsis": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching him fall.",
-          "genres": [
-            "Action",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt14107334",
-          "tmdb": 798645,
-          "justwatch": "https://www.justwatch.com/us/movie/the-running-man-2025"
-        },
-        {
-          "title": "X-Men Origins: Wolverine",
-          "year": 2009,
-          "type": "movie",
-          "services": [
-            "Disney+"
-          ],
-          "links": {
-            "Disney+": "https://www.disneyplus.com/browse/entity-82480f3f-6f11-4feb-8c4e-b32c0aca2c53"
-          },
-          "poster": "posters/movie-x-men-origins-wolverine.jpg",
-          "why": "Next X-Men film in release order after The Last Stand (7.5): Logan's past with Sabretooth and the Weapon X program.",
-          "synopsis": "After seeking to live a normal life after 200 years, Logan sets out to avenge a death by undergoing the mutant Weapon X program and becoming Wolverine.",
-          "genres": [
-            "Action",
-            "Documentary",
-            "Sci-Fi"
-          ],
-          "imdb": "tt0458525",
-          "tmdb": 2080,
-          "justwatch": "https://www.justwatch.com/us/movie/x-men-origins-wolverine"
         },
         {
           "title": "The Gangster, the Cop, the Devil",
@@ -303,765 +192,93 @@
           "tag": "explore"
         },
         {
-          "title": "Reservoir Dogs",
-          "year": 1992,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aea9f6e2-15a5-2d18-6ef1-15b4e69cf089"
-          },
-          "poster": "posters/movie-reservoir-dogs.jpg",
-          "why": "Tarantino's debut: a jewelry heist gone wrong and the rat in the warehouse. Pure crime tension.",
-          "synopsis": "A botched robbery indicates a police informant, and the pressure mounts in the aftermath at a warehouse. Crime begets violence as the survivors -- veteran Mr. White, newcomer Mr. Orange, psychopathic parolee Mr. Blonde, bickering weasel Mr. Pink and Nice Guy Eddie -- unravel.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt0105236",
-          "tmdb": 500,
-          "justwatch": "https://www.justwatch.com/us/movie/reservoir-dogs"
-        },
-        {
-          "title": "Longlegs",
-          "year": 2024,
-          "type": "movie",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/5630ae80-4166-40cf-945b-09fc55616156"
-          },
-          "poster": "posters/movie-longlegs.jpg",
-          "why": "An FBI agent chases an occult killer whose cases defy logic. Nicolas Cage is unforgettable in a slow-burn, deeply creepy thriller.",
-          "synopsis": "In pursuit of a serial killer, an FBI agent uncovers a series of occult clues that she must solve to end his terrifying killing spree.",
-          "genres": [
-            "Crime",
-            "Horror",
-            "Thriller"
-          ],
-          "imdb": "tt23468450",
-          "tmdb": 1226578,
-          "justwatch": "https://www.justwatch.com/us/movie/longlegs"
-        },
-        {
-          "title": "True Lies",
-          "year": 1994,
-          "type": "movie",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/e2e3df17-2d2a-4086-bbfe-7540377b6124"
-          },
-          "poster": "posters/movie-true-lies.jpg",
-          "why": "Arnold Schwarzenegger is a secret agent whose wife thinks he sells computers. James Cameron's big, funny, explosive action.",
-          "synopsis": "A fearless, globe-trotting, terrorist-battling secret agent has his life turned upside down when he discovers his wife might be having an affair with a used car salesman while terrorists smuggle nuclear war heads into the United States.",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Thriller"
-          ],
-          "imdb": "tt0111503",
-          "tmdb": 36955,
-          "justwatch": "https://www.justwatch.com/us/movie/true-lies"
-        },
-        {
-          "title": "Crime 101",
-          "year": 2026,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b1f68c99-5fbf-4c13-aaea-90fca60db187"
-          },
-          "poster": "posters/movie-crime-101.jpg",
-          "why": "A jewel thief working the 101 freeway, a detective closing in and an insurance broker caught between them. Stylish modern crime thriller.",
-          "synopsis": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt32430579",
-          "tmdb": 1171145,
-          "justwatch": "https://www.justwatch.com/us/movie/crime-101"
-        },
-        {
-          "title": "13 Assassins",
-          "year": 2010,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1949dd3b-9dff-470f-b152-4e6bd1d17f01"
-          },
-          "poster": "posters/movie-international.jpg",
-          "why": "Explore pick: a band of samurai plot to kill a sadistic lord. Takashi Miike's action epic ends in a legendary 40-minute battle; your 10 for Shōgun says samurai land.",
-          "synopsis": "A bravado period action film set at the end of Japan's feudal era in which a group of unemployed samurai are enlisted to bring down a sadistic lord and prevent him from ascending to the throne and plunging the country into a war-torn future.",
-          "genres": [
-            "Action",
-            "Drama"
-          ],
-          "imdb": "tt1436045",
-          "tmdb": 58857,
-          "justwatch": "https://www.justwatch.com/us/movie/international",
-          "tag": "explore"
-        },
-        {
-          "title": "The Beekeeper",
-          "year": 2024,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.dd928eb0-1a55-4744-bb21-9826cb5624d1"
-          },
-          "poster": "posters/movie-the-beekeeper-2024.jpg",
-          "why": "Jason Statham's retired operative takes down a phishing empire. Silly-fun, nonstop action in the John Wick mold.",
-          "synopsis": "One man's campaign for vengeance takes on national stakes after he is revealed to be a former operative of a powerful and clandestine organization known as Beekeepers.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
-          ],
-          "imdb": "tt15314262",
-          "tmdb": 866398,
-          "justwatch": "https://www.justwatch.com/us/movie/the-beekeeper-2024"
-        },
-        {
-          "title": "Green Room",
-          "year": 2016,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/80060034"
-          },
-          "poster": "posters/movie-green-room.jpg",
-          "why": "A punk band witnesses a murder at a neo-Nazi venue and has to fight their way out. Brutal, tight siege thriller.",
-          "synopsis": "Members of a punk rock band and a tough young woman are forced to fight for survival after witnessing an act of violence at a skinhead bar.",
-          "genres": [
-            "Crime",
-            "Horror",
-            "Thriller"
-          ],
-          "imdb": "tt4062536",
-          "tmdb": 313922,
-          "justwatch": "https://www.justwatch.com/us/movie/green-room"
-        },
-        {
-          "title": "Bugonia",
-          "year": 2025,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/81967897"
-          },
-          "poster": "posters/movie-bugonia.jpg",
-          "why": "Two conspiracy theorists kidnap a CEO they believe is an alien. A twisty, darkly funny sci-fi crime film.",
-          "synopsis": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
-          "genres": [
-            "Comedy",
-            "Crime",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt12300742",
-          "tmdb": 701387,
-          "justwatch": "https://www.justwatch.com/us/movie/bugonia"
-        },
-        {
-          "title": "Cliffhanger",
-          "year": 1993,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/382868"
-          },
-          "poster": "posters/movie-cliffhanger.jpg",
-          "why": "Sylvester Stallone, a mountain rescue ranger, battles mercenaries across the Rockies. Practical stunts and big, tense set pieces.",
-          "synopsis": "A year after losing his friend in a tragic 4,000-foot fall, former ranger Gabe Walker and his partner, Hal, are called to return to the same peak to rescue a group of stranded climbers, only to learn the climbers are actually thieving hijackers who are looking for boxes full of money.",
-          "genres": [
-            "Action",
-            "Thriller"
-          ],
-          "imdb": "tt0106582",
-          "tmdb": 9350,
-          "justwatch": "https://www.justwatch.com/us/movie/cliffhanger"
-        },
-        {
-          "title": "It Follows",
-          "year": 2015,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4c03893e-cd6f-461f-8729-c22b13e596d9"
-          },
-          "poster": "posters/movie-it-follows.jpg",
-          "why": "A curse that walks toward you, slowly, forever. One of the best high-concept horror premises of the 2010s.",
-          "synopsis": "A young woman is followed by an unknown supernatural force after a sexual encounter.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ],
-          "imdb": "tt3235888",
-          "tmdb": 270303,
-          "justwatch": "https://www.justwatch.com/us/movie/it-follows"
-        },
-        {
-          "title": "Red Cliff",
-          "year": 2008,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.52a9f79e-d1a2-ae69-b471-a70646533a4d"
-          },
-          "poster": "posters/movie-red-cliff-part-1.jpg",
-          "why": "Explore pick: John Woo's epic of the Battle of Red Cliff in Three Kingdoms China. Huge battles and strategy; Rome (11) energy.",
-          "synopsis": "In 208 A.D., in the final days of the Han Dynasty, shrewd Prime Minster Cao convinced the fickle Emperor Han the only way to unite all of China was to declare war on the kingdoms of Xu in the west and East Wu in the south. Thus began a military campaign of unprecedented scale. Left with no other hope for survival, the kingdoms of Xu and East Wu formed an unlikely alliance.",
-          "genres": [
-            "Action",
-            "Drama",
-            "History",
-            "War"
-          ],
-          "imdb": "tt0425637",
-          "tmdb": 12289,
-          "justwatch": "https://www.justwatch.com/us/movie/red-cliff-part-1",
-          "tag": "explore"
-        },
-        {
-          "title": "The Creator",
+          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
           "year": 2023,
           "type": "movie",
           "services": [
             "Hulu"
           ],
           "links": {
-            "Hulu": "https://www.hulu.com/watch/1f7c85b7-8614-404e-aa58-5af8702c1c89"
+            "Hulu": "https://www.hulu.com/watch/d92c0774-861f-4af0-9a56-0722b011e0b6"
           },
-          "poster": "posters/movie-the-creator.jpg",
-          "why": "In a future war between humans and AI, a soldier is sent to destroy a weapon that looks like a child. Gorgeous, grounded sci-fi.",
-          "synopsis": "Amid a future war between the human race and the forces of artificial intelligence, a hardened ex-special forces agent grieving the disappearance of his wife, is recruited to hunt down and kill the Creator, the elusive architect of advanced AI who has developed a mysterious weapon with the power to end the war—and mankind itself.",
+          "poster": "posters/movie-the-hunger-games-the-ballad-of-songbirds-and-snakes.jpg",
+          "why": "Next after Mockingjay Part 2 (8): the young Coriolanus Snow and the first tributes. A prequel that shows how a tyrant is made.",
+          "synopsis": "Coriolanus Snow mentors and develops feelings for the female District 12 tribute during the 10th Hunger Games.",
           "genres": [
             "Action",
-            "Drama",
-            "Thriller",
             "Sci-Fi"
           ],
-          "imdb": "tt11858890",
-          "tmdb": 670292,
-          "justwatch": "https://www.justwatch.com/us/movie/the-creator"
+          "imdb": "tt10545296",
+          "tmdb": 695721,
+          "justwatch": "https://www.justwatch.com/us/movie/the-hunger-games-the-ballad-of-songbirds-and-snakes"
         },
         {
-          "title": "A Most Violent Year",
-          "year": 2014,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/80017021"
-          },
-          "poster": "posters/movie-a-most-violent-year.jpg",
-          "why": "Oscar Isaac is an immigrant heating-oil boss trying to stay clean in 1981 New York. Slow-burn, stylish crime drama.",
-          "synopsis": "A thriller set in New York City during the winter of 1981, statistically one of the most violent years in the city's history, and centered on the lives of an immigrant and his family trying to expand their business and capitalize on opportunities as the rampant violence, decay, and corruption of the day drag them in and threaten to destroy all they have built.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt2937898",
-          "tmdb": 241239,
-          "justwatch": "https://www.justwatch.com/us/movie/a-most-violent-year"
-        },
-        {
-          "title": "X",
-          "year": 2022,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.0352d111-d55c-4b44-bdf0-8530aee3e1da"
-          },
-          "poster": "posters/movie-x-2022.jpg",
-          "why": "A film crew shooting an adult movie in rural Texas meets its elderly hosts. Ti West's slasher throwback is gory, funny and sharp.",
-          "synopsis": "In 1979, a group of young filmmakers set out to make an adult film in a rural Texas farm, but when their reclusive, elderly hosts catch them in the act, the crew find themselves fighting for their lives.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ],
-          "imdb": "tt13560574",
-          "tmdb": 760104,
-          "justwatch": "https://www.justwatch.com/us/movie/x-2022"
-        },
-        {
-          "title": "Twilight of the Warriors: Walled In",
-          "year": 2024,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.bce595a7-dddd-41e4-a581-1ae0f214e792"
-          },
-          "poster": "posters/movie-twilight-of-the-warriors-walled-in.jpg",
-          "why": "Explore pick: a refugee gets pulled into the gang wars of a 1980s Hong Kong walled city. Wild, brutal martial-arts action.",
-          "synopsis": "In 1980s Hong Kong, troubled youth Chan Lok-kwun, a mainland refugee, struggles to survive in the Kowloon Walled City by joining underground fights. Betrayed by crime boss Mr. Big while trying to buy a fake ID, he steals drugs from him and seeks refuge in the Walled City, where he encounters Cyclone, a compassionate yet authoritative crime lord.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
-          ],
-          "imdb": "tt20316748",
-          "tmdb": 923667,
-          "justwatch": "https://www.justwatch.com/us/movie/twilight-of-the-warriors-walled-in",
-          "tag": "explore"
-        },
-        {
-          "title": "The 13th Warrior",
-          "year": 1999,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.f4a9f66a-407a-dc3c-43f4-59616d5eacec"
-          },
-          "poster": "posters/movie-the-13th-warrior.jpg",
-          "why": "An Arab ambassador joins twelve Norse warriors to fight a monstrous enemy. Gritty Viking adventure; The Northman and Vikings energy.",
-          "synopsis": "A Muslim ambassador exiled from his homeland joins a group of Vikings, initially offended by their behavior but growing to respect them. As they travel together, they learn of a legendary evil closing in and must unite to confront this formidable force.",
-          "genres": [
-            "Action",
-            "History"
-          ],
-          "imdb": "tt0120657",
-          "tmdb": 1911,
-          "justwatch": "https://www.justwatch.com/us/movie/the-13th-warrior"
-        },
-        {
-          "title": "Blue Ruin",
-          "year": 2014,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.28e813fe-44ca-4cd3-b548-5f18b85cb1fa"
-          },
-          "poster": "posters/movie-blue-ruin.jpg",
-          "why": "A drifter returns home to avenge his parents' murder and gets in over his head. Lean, grounded revenge thriller.",
-          "synopsis": "When the quiet life of a beach bum is upended by dreadful news, he sets off for his childhood home to carry out an act of vengeance. However, he proves an inept assassin and finds himself in a brutal fight to protect his estranged family.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller",
-            "European"
-          ],
-          "imdb": "tt2359024",
-          "tmdb": 188166,
-          "justwatch": "https://www.justwatch.com/us/movie/blue-ruin"
-        },
-        {
-          "title": "Rashomon",
-          "year": 1950,
-          "type": "movie",
-          "services": [
-            "HBO Max"
-          ],
-          "links": {
-            "HBO Max": "https://play.hbomax.com/show/df036988-3af6-4683-b9c9-391246e2b6ba?utm_source=universal_search"
-          },
-          "poster": "posters/movie-rashomon.jpg",
-          "why": "Explore pick: Kurosawa's crime told from four conflicting points of view. The film that invented the unreliable-witness mystery.",
-          "synopsis": "Four people recount different versions of the story of a man's murder and the rape of his wife.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt0042876",
-          "tmdb": 548,
-          "justwatch": "https://www.justwatch.com/us/movie/rashomon",
-          "tag": "explore"
-        },
-        {
-          "title": "The Substance",
-          "year": 2024,
-          "type": "movie",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/b66a7d9d-7c2a-4c1e-ba72-53349817761f"
-          },
-          "poster": "posters/movie-the-substance.jpg",
-          "why": "An aging star takes a drug that spawns a younger version of herself. Demi Moore headlines a wild, gory body-horror satire.",
-          "synopsis": "A fading celebrity takes a black-market drug: a cell-replicating substance that helps her create a younger, better version of herself.",
-          "genres": [
-            "Drama",
-            "Horror",
-            "Sci-Fi"
-          ],
-          "imdb": "tt17526714",
-          "tmdb": 933260,
-          "justwatch": "https://www.justwatch.com/us/movie/the-substance"
-        },
-        {
-          "title": "Apocalypto",
-          "year": 2006,
-          "type": "movie",
-          "services": [
-            "Prime Video",
-            "Hulu"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1b197fcb-eb4d-47d7-a749-58a778272eaa",
-            "Hulu": "https://www.hulu.com/watch/8ffd8849-2b05-4e7c-9846-2eeb247541ba"
-          },
-          "poster": "posters/movie-apocalypto.jpg",
-          "why": "A Mayan hunter flees a raiding party across the jungle. Mel Gibson's relentless chase film; pure action momentum.",
-          "synopsis": "Set in the Mayan civilization, when a man's idyllic presence is brutally disrupted by a violent invading force, he is taken on a perilous journey to a world ruled by fear and oppression where a harrowing end awaits him. Through a twist of fate and spurred by the power of his love for his woman and his family he will make a desperate break to return home and to ultimately save his way of life.",
-          "genres": [
-            "Action",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt0472043",
-          "tmdb": 1579,
-          "justwatch": "https://www.justwatch.com/us/movie/apocalypto"
-        },
-        {
-          "title": "They Live",
-          "year": 1988,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.92a9f7a8-e122-3b6c-6e21-6072a8f1a35c"
-          },
-          "poster": "posters/movie-they-live.jpg",
-          "why": "A drifter finds sunglasses that reveal aliens ruling Earth. John Carpenter's high-concept sci-fi action with a legendary fight scene.",
-          "synopsis": "A lone drifter stumbles upon a unique pair of sunglasses that reveal aliens are systematically gaining control of the Earth by masquerading as humans and lulling the public into submission.",
-          "genres": [
-            "Action",
-            "Horror",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt0096256",
-          "tmdb": 8337,
-          "justwatch": "https://www.justwatch.com/us/movie/they-live"
-        },
-        {
-          "title": "Casino",
-          "year": 1995,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.04a9f72f-97cd-4ff6-76c5-8643fc78ee2a"
-          },
-          "poster": "posters/movie-casino.jpg",
-          "why": "Scorsese's saga of a Vegas casino boss, his enforcer and the mob. Stylish, violent crime epic.",
-          "synopsis": "In Las Vegas, two best friends-a casino executive and a Mafia enforcer--compete for a gambling empire and a fast-living, fast-loving socialite.",
-          "genres": [
-            "Crime",
-            "Drama"
-          ],
-          "imdb": "tt0112641",
-          "tmdb": 524,
-          "justwatch": "https://www.justwatch.com/us/movie/casino"
-        },
-        {
-          "title": "Battle Royale",
-          "year": 2000,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7b577a07-ec12-493c-91fc-b8d754d80878"
-          },
-          "poster": "posters/movie-battle-royale.jpg",
-          "why": "Explore pick: a class of students is forced to fight to the death on an island. The brutal Japanese thriller that inspired The Hunger Games (8).",
-          "synopsis": "In the future, the Japanese government captures a class of ninth-grade students and forces them to kill each other under the revolutionary \"Battle Royale\" act.",
-          "genres": [
-            "Action",
-            "Drama",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt0266308",
-          "tmdb": 3176,
-          "justwatch": "https://www.justwatch.com/us/movie/battle-royale",
-          "tag": "explore"
-        },
-        {
-          "title": "Sunshine",
-          "year": 2007,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.60a9f730-19a3-5798-513d-cc0b8c1230f2"
-          },
-          "poster": "posters/movie-danny-boyles-sunshine.jpg",
-          "why": "Astronauts try to restart the dying sun. Danny Boyle's tense, beautiful high-concept sci-fi.",
-          "synopsis": "Fifty years into the future, the sun is dying, and Earth is threatened by arctic temperatures. A team of astronauts is sent to revive the Sun — but the mission fails. Seven years later, a new team is sent to finish the mission as mankind’s last hope.",
-          "genres": [
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt0448134",
-          "tmdb": 1272,
-          "justwatch": "https://www.justwatch.com/us/movie/danny-boyles-sunshine"
-        },
-        {
-          "title": "3:10 to Yuma",
-          "year": 2007,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d4cb7949-ba7c-490e-88e6-a114a1beb9c9"
-          },
-          "poster": "posters/movie-3-10-to-yuma.jpg",
-          "why": "A rancher guards an outlaw (Russell Crowe) until the train to prison. Tense, stylish Western with great gunfights.",
-          "synopsis": "In Arizona in the late 1800s, infamous outlaw Ben Wade and his vicious gang of thieves and murderers have plagued the Southern Railroad. When Wade is captured, Civil War veteran Dan Evans, struggling to survive on his drought-plagued ranch, volunteers to deliver him alive to the \"3:10 to Yuma\", a train that will take the killer to trial.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Western"
-          ],
-          "imdb": "tt0381849",
-          "tmdb": 5176,
-          "justwatch": "https://www.justwatch.com/us/movie/3-10-to-yuma"
-        },
-        {
-          "title": "The Witch",
-          "year": 2015,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.30dfa91d-3860-4fcc-9c01-afddd1886b7a"
-          },
-          "poster": "posters/movie-the-witch-2016.jpg",
-          "why": "A 1630s New England family is torn apart by something in the woods. Slow, terrifying folk horror.",
-          "synopsis": "In 1630, a farmer relocates his family to a remote plot of land on the edge of a forest where strange, unsettling things happen. With suspicion and paranoia mounting, each family member's faith, loyalty and love are tested in shocking ways.",
-          "genres": [
-            "Drama",
-            "Fantasy",
-            "Horror",
-            "Thriller",
-            "European"
-          ],
-          "imdb": "tt4263482",
-          "tmdb": 310131,
-          "justwatch": "https://www.justwatch.com/us/movie/the-witch-2016"
-        },
-        {
-          "title": "Limitless",
-          "year": 2011,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b4b7fc3c-0c59-00c8-2464-41d906ab8e11"
-          },
-          "poster": "posters/movie-limitless.jpg",
-          "why": "A struggling writer takes a pill that unlocks his full brain. Slick high-concept thriller with Bradley Cooper.",
-          "synopsis": "The life of an unsuccessful writer is transformed by a top-secret 'smart drug' that allows him to use 100% of his brain and become a perfect version of himself. His enhanced abilities soon attract shadowy forces that threaten his new life.",
-          "genres": [
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt1219289",
-          "tmdb": 51876,
-          "justwatch": "https://www.justwatch.com/us/movie/limitless"
-        },
-        {
-          "title": "Howl's Moving Castle",
-          "year": 2004,
-          "type": "movie",
-          "services": [
-            "HBO Max"
-          ],
-          "links": {
-            "HBO Max": "https://play.hbomax.com/show/a95fecb0-ad4f-4849-a5cb-5e192ca92f03?utm_source=universal_search"
-          },
-          "poster": "posters/movie-howls-moving-castle.jpg",
-          "why": "Explore pick: a girl cursed into old age finds refuge in a wizard's walking castle. Miyazaki's lush fantasy adventure.",
-          "synopsis": "When an unconfident young woman is cursed with an old body by a spiteful witch, her only chance of breaking the spell lies with a self-indulgent yet insecure young wizard and his companions in his legged, walking castle.",
-          "genres": [
-            "Animation",
-            "Fantasy",
-            "Family"
-          ],
-          "imdb": "tt0347149",
-          "tmdb": 4935,
-          "justwatch": "https://www.justwatch.com/us/movie/howls-moving-castle",
-          "tag": "explore"
-        },
-        {
-          "title": "The Last Duel",
+          "title": "Shang-Chi and the Legend of the Ten Rings",
           "year": 2021,
           "type": "movie",
           "services": [
-            "Hulu"
+            "Disney+"
           ],
           "links": {
-            "Hulu": "https://www.hulu.com/watch/5387fb0a-a16e-4118-a244-31056c6d396c"
+            "Disney+": "https://www.disneyplus.com/browse/entity-4153fd1c-1653-4678-8006-9cdd0d35154f"
           },
-          "poster": "posters/movie-the-last-duel.jpg",
-          "why": "Ridley Scott tells one medieval trial by combat from three points of view. Brutal, gripping history; Gladiator (9.5) director.",
-          "synopsis": "King Charles VI declares that Knight Jean de Carrouges settle his dispute with his squire, Jacques Le Gris, by challenging him to a duel.",
+          "poster": "posters/movie-shang-chi-and-the-legend-of-the-ten-rings.jpg",
+          "why": "Next film in your MCU timeline after Guardians Vol. 2 (9.5): a ring-wielding martial artist is pulled back into his father's organization. Kinetic fights, big set pieces and some humor.",
+          "synopsis": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
           "genres": [
-            "Drama",
-            "History",
-            "Thriller"
+            "Action",
+            "Fantasy",
+            "Sci-Fi"
           ],
-          "imdb": "tt4244994",
-          "tmdb": 617653,
-          "justwatch": "https://www.justwatch.com/us/movie/the-last-duel"
+          "imdb": "tt9376612",
+          "tmdb": 566525,
+          "justwatch": "https://www.justwatch.com/us/movie/shang-chi-and-the-legend-of-the-ten-rings"
         },
         {
-          "title": "Smile",
-          "year": 2022,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/81616656"
-          },
-          "poster": "posters/movie-smile-2022-0.jpg",
-          "why": "A therapist is haunted by a curse that spreads through terrifying smiles. A bleak, effective high-concept horror.",
-          "synopsis": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
-          "genres": [
-            "Horror",
-            "Thriller"
-          ],
-          "imdb": "tt15474916",
-          "tmdb": 882598,
-          "justwatch": "https://www.justwatch.com/us/movie/smile-2022-0"
-        },
-        {
-          "title": "Eastern Promises",
-          "year": 2007,
+          "title": "The Covenant",
+          "year": 2023,
           "type": "movie",
           "services": [
             "Prime Video"
           ],
           "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5aa9f7bb-a18f-4a23-afda-bb3351d09fb3"
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2ca82caa-fa12-4c24-bf8d-4a1fd08bf6cf"
           },
-          "poster": "posters/movie-eastern-promises.jpg",
-          "why": "A midwife stumbles into London's Russian mob. David Cronenberg's brutal crime thriller with a famous bathhouse fight.",
-          "synopsis": "A Russian teenager living in London dies during childbirth but leaves clues in her diary that could tie her child to a rape involving a violent Russian mob family.",
+          "poster": "posters/movie-guy-ritchies-the-covenant.jpg",
+          "why": "Jake Gyllenhaal is a US Army sergeant trying to get his Afghan interpreter out after a deadly ambush. Guy Ritchie plays it straight: tense, grounded war action.",
+          "synopsis": "After an ambush, Afghan interpreter Ahmed goes to Herculean lengths to save US Army Sergeant John Kinley's life. When Kinley learns that Ahmed and his family were not given safe passage to America as promised, he must return to the war zone and repay his debt.",
           "genres": [
-            "Crime",
+            "Action",
             "Drama",
-            "Thriller"
+            "Thriller",
+            "War"
           ],
-          "imdb": "tt0765443",
-          "tmdb": 2252,
-          "justwatch": "https://www.justwatch.com/us/movie/eastern-promises"
+          "imdb": "tt4873118",
+          "tmdb": 882569,
+          "justwatch": "https://www.justwatch.com/us/movie/guy-ritchies-the-covenant"
         },
         {
-          "title": "One Battle After Another",
-          "year": 2025,
+          "title": "Sicario",
+          "year": 2015,
           "type": "movie",
           "services": [
-            "Prime Video",
             "HBO Max"
           ],
           "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.cc60167d-9d76-4a5f-a6ee-579ca6bf09ea",
-            "HBO Max": "https://play.hbomax.com/show/711f5d63-3baa-4dd2-8eec-a73a91e48536?utm_source=universal_search"
+            "HBO Max": "https://play.hbomax.com/show/825604ff-c3aa-49d1-a47f-55bb6f1535af?utm_source=universal_search"
           },
-          "poster": "posters/movie-the-battle-of-baktan-cross.jpg",
-          "why": "A washed-up revolutionary is pulled back in when his daughter is hunted. Paul Thomas Anderson's wild, funny, propulsive crime-action epic.",
-          "synopsis": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past.",
+          "poster": "posters/movie-sicario.jpg",
+          "why": "Villeneuve's cartel thriller: an FBI agent is pulled into a black-ops war on the border. Relentless tension; the Juarez convoy is a classic.",
+          "synopsis": "An idealistic FBI agent is enlisted by a government task force to aid in the escalating war against drugs at the border area between the U.S. and Mexico.",
           "genres": [
-            "Comedy",
-            "Crime",
-            "Thriller"
-          ],
-          "imdb": "tt30144839",
-          "tmdb": 1054867,
-          "justwatch": "https://www.justwatch.com/us/movie/the-battle-of-baktan-cross"
-        },
-        {
-          "title": "Shoplifters",
-          "year": 2018,
-          "type": "movie",
-          "services": [
-            "Netflix",
-            "Prime Video"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/81007900",
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8dfbafa9-5a9f-47a8-a82d-86d57644e091"
-          },
-          "poster": "posters/movie-shoplifters.jpg",
-          "why": "Explore pick: a poor Tokyo family gets by on petty theft until a girl joins them. Palme d'Or winner; quiet and deeply moving.",
-          "synopsis": "In the outskirts of Tokyo, a poor but close-knit group living on the fringes of society survives through shoplifting and odd jobs. When Osamu and his son take in a neglected young girl, their already fragile existence begins to unravel. As the family grows attached to her, buried secrets surface, forcing them to confront the true meaning of love, belonging, and what makes a family.",
-          "genres": [
+            "Action",
             "Crime",
             "Drama",
             "Thriller"
           ],
-          "imdb": "tt8075192",
-          "tmdb": 505192,
-          "justwatch": "https://www.justwatch.com/us/movie/shoplifters",
-          "tag": "explore"
-        },
-        {
-          "title": "Midsommar",
-          "year": 2019,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.f2b5bd9d-9831-c10b-22f1-91648371368c"
-          },
-          "poster": "posters/movie-midsommar.jpg",
-          "why": "A grieving woman joins friends at a Swedish festival that turns sinister. Ari Aster's bright, disturbing folk horror.",
-          "synopsis": "Several friends travel to Sweden to study as anthropologists a summer festival that is held every ninety years in the remote hometown of one of them. What begins as a dream vacation in a place where the sun never sets, gradually turns into a dark nightmare as the mysterious inhabitants invite them to participate in their disturbing festive activities.",
-          "genres": [
-            "Drama",
-            "Horror",
-            "Thriller"
-          ],
-          "imdb": "tt8772262",
-          "tmdb": 530385,
-          "justwatch": "https://www.justwatch.com/us/movie/midsommar"
+          "imdb": "tt3397884",
+          "tmdb": 273481,
+          "justwatch": "https://www.justwatch.com/us/movie/sicario"
         },
         {
           "title": "Kubi",
@@ -1089,6 +306,817 @@
           "tag": "explore"
         },
         {
+          "title": "Pearl",
+          "year": 2022,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b92231a4-ecc8-40be-868f-b2e8a50324b4"
+          },
+          "poster": "posters/movie-pearl-2022.jpg",
+          "why": "Next after X (8): Ti West's prequel gives the farmhouse killer her origin story. Mia Goth is sensational in a gory, Technicolor nightmare.",
+          "synopsis": "Trapped on her family’s isolated farm, Pearl must tend to her ailing father under the bitter and overbearing watch of her devout mother. Lusting for a glamorous life like she’s seen in the movies, Pearl’s ambitions, temptations, and repressions collide.",
+          "genres": [
+            "Drama",
+            "Horror",
+            "Thriller"
+          ],
+          "imdb": "tt18925334",
+          "tmdb": 949423,
+          "justwatch": "https://www.justwatch.com/us/movie/pearl-2022"
+        },
+        {
+          "title": "Heat",
+          "year": 1995,
+          "type": "movie",
+          "services": [
+            "Netflix",
+            "Prime Video"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/70020509",
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.faadea57-f7ab-26aa-6cda-8d880566e5b3"
+          },
+          "poster": "posters/movie-heat-1995.jpg",
+          "why": "Mann's crime epic: De Niro's crew vs Pacino's obsessed cop, with the downtown LA shootout. The template for every heist movie since.",
+          "synopsis": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdb": "tt0113277",
+          "tmdb": 949,
+          "justwatch": "https://www.justwatch.com/us/movie/heat-1995"
+        },
+        {
+          "title": "Air Force One",
+          "year": 1997,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/1171915"
+          },
+          "poster": "posters/movie-air-force-one-avion-presidentiel.jpg",
+          "why": "Harrison Ford's president fights terrorists who hijack his plane. Die Hard (9) at 30,000 feet; pure crowd-pleasing action.",
+          "synopsis": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "imdb": "tt0118571",
+          "tmdb": 9772,
+          "justwatch": "https://www.justwatch.com/us/movie/air-force-one-avion-presidentiel"
+        },
+        {
+          "title": "13 Assassins",
+          "year": 2010,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1949dd3b-9dff-470f-b152-4e6bd1d17f01"
+          },
+          "poster": "posters/movie-international.jpg",
+          "why": "Explore pick: a band of samurai plot to kill a sadistic lord. Takashi Miike's action epic ends in a legendary 40-minute battle; your 10 for Shōgun says samurai land.",
+          "synopsis": "A bravado period action film set at the end of Japan's feudal era in which a group of unemployed samurai are enlisted to bring down a sadistic lord and prevent him from ascending to the throne and plunging the country into a war-torn future.",
+          "genres": [
+            "Action",
+            "Drama"
+          ],
+          "imdb": "tt1436045",
+          "tmdb": 58857,
+          "justwatch": "https://www.justwatch.com/us/movie/international",
+          "tag": "explore"
+        },
+        {
+          "title": "The Ministry of Ungentlemanly Warfare",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81696526"
+          },
+          "poster": "posters/movie-the-ministry-of-ungentlemanly-warfare.jpg",
+          "why": "Guy Ritchie's WWII caper: a ragtag unit of rogue operatives sabotages Nazi supply ships. Brash, funny and stylish, with the swagger you liked in The Gentlemen (9).",
+          "synopsis": "The British military recruits a small group of highly skilled soldiers to strike against German forces behind enemy lines during World War II.",
+          "genres": [
+            "Action",
+            "Comedy",
+            "War"
+          ],
+          "imdb": "tt5177120",
+          "tmdb": 799583,
+          "justwatch": "https://www.justwatch.com/us/movie/the-ministry-of-ungentlemanly-warfare"
+        },
+        {
+          "title": "The Bourne Supremacy",
+          "year": 2004,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/60036239"
+          },
+          "poster": "posters/movie-the-bourne-supremacy.jpg",
+          "why": "Next after The Bourne Identity (7.5): Bourne is framed and hunted across Europe. Faster and tougher, with the Moscow car chase.",
+          "synopsis": "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Thriller",
+            "European"
+          ],
+          "imdb": "tt0372183",
+          "tmdb": 2502,
+          "justwatch": "https://www.justwatch.com/us/movie/the-bourne-supremacy"
+        },
+        {
+          "title": "Longlegs",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Hulu"
+          ],
+          "links": {
+            "Hulu": "https://www.hulu.com/watch/5630ae80-4166-40cf-945b-09fc55616156"
+          },
+          "poster": "posters/movie-longlegs.jpg",
+          "why": "An FBI agent chases an occult killer whose cases defy logic. Nicolas Cage is unforgettable in a slow-burn, deeply creepy thriller.",
+          "synopsis": "In pursuit of a serial killer, an FBI agent uncovers a series of occult clues that she must solve to end his terrifying killing spree.",
+          "genres": [
+            "Crime",
+            "Horror",
+            "Thriller"
+          ],
+          "imdb": "tt23468450",
+          "tmdb": 1226578,
+          "justwatch": "https://www.justwatch.com/us/movie/longlegs"
+        },
+        {
+          "title": "The Handmaiden",
+          "year": 2016,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.20b955e9-fa97-3fcb-aeb6-9071518e1a80"
+          },
+          "poster": "posters/movie-the-handmaiden.jpg",
+          "why": "Explore pick: Park Chan-wook's con-artist thriller in 1930s Korea. Twists every act; stylish and adult.",
+          "synopsis": "1930s Korea, in the period of Japanese occupation, a new girl, Sook-hee, is hired as a handmaiden to a Japanese heiress, Hideko, who lives a secluded life on a large countryside estate with her domineering Uncle Kouzuki. But the maid has a secret. She is a pickpocket recruited by a swindler posing as a Japanese Count to help him seduce the Lady to steal her fortune.",
+          "genres": [
+            "Drama",
+            "Thriller",
+            "Romance"
+          ],
+          "imdb": "tt4016934",
+          "tmdb": 290098,
+          "justwatch": "https://www.justwatch.com/us/movie/the-handmaiden",
+          "tag": "explore"
+        },
+        {
+          "title": "Point Break",
+          "year": 1991,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/60020602"
+          },
+          "poster": "posters/movie-point-break-1991.jpg",
+          "why": "An FBI rookie goes undercover with bank-robbing surfers led by Patrick Swayze. Kathryn Bigelow's adrenaline classic with great stunts.",
+          "synopsis": "In Los Angeles, a gang of bank robbers who call themselves The Ex-Presidents commit their crimes while wearing masks of Reagan, Carter, Nixon and Johnson. Believing that the members of the gang could be surfers, the F.B.I. sends young agent Johnny Utah to the beach undercover to mix with the surfers and gather information.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "imdb": "tt0102685",
+          "tmdb": 1089,
+          "justwatch": "https://www.justwatch.com/us/movie/point-break-1991"
+        },
+        {
+          "title": "Avatar: Fire and Ash",
+          "year": 2025,
+          "type": "movie",
+          "services": [
+            "Disney+"
+          ],
+          "links": {
+            "Disney+": "https://www.disneyplus.com/browse/entity-3135b0cb-a002-438d-a9fd-60d86284c93f"
+          },
+          "poster": "posters/movie-avatar-3.jpg",
+          "why": "Next after Avatar (8) and The Way of Water (7.5): Jake's family faces the volcanic Ash People. Now streaming on Disney+.",
+          "synopsis": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Sci-Fi"
+          ],
+          "imdb": "tt1757678",
+          "tmdb": 83533,
+          "justwatch": "https://www.justwatch.com/us/movie/avatar-3"
+        },
+        {
+          "title": "Rebel Ridge",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81157729"
+          },
+          "poster": "posters/movie-rebel-ridge.jpg",
+          "why": "An ex-Marine is shaken down by small-town cops and refuses to back down. Lean, grounded action thriller from the Green Room director; a Netflix breakout.",
+          "synopsis": "A former Marine confronts corruption in a small town when local law enforcement unjustly seizes the bag of cash he needs to post his cousin's bail.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "imdb": "tt11301886",
+          "tmdb": 646097,
+          "justwatch": "https://www.justwatch.com/us/movie/rebel-ridge"
+        },
+        {
+          "title": "Twilight of the Warriors: Walled In",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.bce595a7-dddd-41e4-a581-1ae0f214e792"
+          },
+          "poster": "posters/movie-twilight-of-the-warriors-walled-in.jpg",
+          "why": "Explore pick: a refugee gets pulled into the gang wars of a 1980s Hong Kong walled city. Wild, brutal martial-arts action.",
+          "synopsis": "In 1980s Hong Kong, troubled youth Chan Lok-kwun, a mainland refugee, struggles to survive in the Kowloon Walled City by joining underground fights. Betrayed by crime boss Mr. Big while trying to buy a fake ID, he steals drugs from him and seeks refuge in the Walled City, where he encounters Cyclone, a compassionate yet authoritative crime lord.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "imdb": "tt20316748",
+          "tmdb": 923667,
+          "justwatch": "https://www.justwatch.com/us/movie/twilight-of-the-warriors-walled-in",
+          "tag": "explore"
+        },
+        {
+          "title": "Raiders of the Lost Ark",
+          "year": 1981,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.036b28e6-8fb2-44fc-838c-eee8881bcc07"
+          },
+          "poster": "posters/movie-indiana-jones-and-the-raiders-of-the-lost-ark.jpg",
+          "why": "Indiana Jones races the Nazis to the Ark of the Covenant. The blueprint for modern adventure; first in the series.",
+          "synopsis": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
+          "genres": [
+            "Action"
+          ],
+          "imdb": "tt0082971",
+          "tmdb": 85,
+          "justwatch": "https://www.justwatch.com/us/movie/indiana-jones-and-the-raiders-of-the-lost-ark"
+        },
+        {
+          "title": "The Substance",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Hulu"
+          ],
+          "links": {
+            "Hulu": "https://www.hulu.com/watch/b66a7d9d-7c2a-4c1e-ba72-53349817761f"
+          },
+          "poster": "posters/movie-the-substance.jpg",
+          "why": "An aging star takes a drug that spawns a younger version of herself. Demi Moore headlines a wild, gory body-horror satire.",
+          "synopsis": "A fading celebrity takes a black-market drug: a cell-replicating substance that helps her create a younger, better version of herself.",
+          "genres": [
+            "Drama",
+            "Horror",
+            "Sci-Fi"
+          ],
+          "imdb": "tt17526714",
+          "tmdb": 933260,
+          "justwatch": "https://www.justwatch.com/us/movie/the-substance"
+        },
+        {
+          "title": "Lady Snowblood",
+          "year": 1973,
+          "type": "movie",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/show/68d4de76-4bda-41f8-8c13-9997095317dc?utm_source=universal_search"
+          },
+          "poster": "posters/movie-lady-snowblood-blizzard-from-the-netherworld.jpg",
+          "why": "Explore pick: a woman born for revenge cuts through 1870s Japan. The bloody inspiration for Kill Bill (9).",
+          "synopsis": "A strikingly beautiful young woman is trained from birth to be a deadly instrument of revenge against the swindlers who destroyed her family.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "imdb": "tt0158714",
+          "tmdb": 2487,
+          "justwatch": "https://www.justwatch.com/us/movie/lady-snowblood-blizzard-from-the-netherworld",
+          "tag": "explore"
+        },
+        {
+          "title": "Gladiator II",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81902148"
+          },
+          "poster": "posters/movie-gladiator-2.jpg",
+          "why": "The sequel to Gladiator (9.5): Lucius fights his way through the Colosseum decades later. Big arena spectacle from Ridley Scott.",
+          "synopsis": "After his home is conquered by the tyrannical emperors who now lead Rome, Lucius is forced to enter the Colosseum and must look to his past to find strength to return the glory of Rome to its people.",
+          "genres": [
+            "Action",
+            "Drama"
+          ],
+          "imdb": "tt9218128",
+          "tmdb": 558449,
+          "justwatch": "https://www.justwatch.com/us/movie/gladiator-2"
+        },
+        {
+          "title": "Wind River",
+          "year": 2017,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/80173524"
+          },
+          "poster": "posters/movie-wind-river-2017.jpg",
+          "why": "A tracker and an FBI agent investigate a murder on a snowbound Wyoming reservation. Taylor Sheridan's tense, grounded thriller.",
+          "synopsis": "An FBI agent teams with the town's veteran game tracker to investigate a murder that occurred on a Native American reservation.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller",
+            "Western"
+          ],
+          "imdb": "tt5362988",
+          "tmdb": 395834,
+          "justwatch": "https://www.justwatch.com/us/movie/wind-river-2017"
+        },
+        {
+          "title": "X-Men: First Class",
+          "year": 2011,
+          "type": "movie",
+          "services": [
+            "Disney+",
+            "HBO Max"
+          ],
+          "links": {
+            "Disney+": "https://www.disneyplus.com/browse/entity-9f9e9ae3-88d8-467b-8969-28d253cc4687",
+            "HBO Max": "https://play.hbomax.com/show/ca9fe618-efc1-48a5-8917-028318bfb78b?utm_source=universal_search"
+          },
+          "poster": "posters/movie-x-men-first-class.jpg",
+          "why": "Next X-Men film in release order after Origins (7): Professor X and Magneto's early days during the Cuban Missile Crisis. The best of the prequels.",
+          "synopsis": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
+          "genres": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "imdb": "tt1270798",
+          "tmdb": 49538,
+          "justwatch": "https://www.justwatch.com/us/movie/x-men-first-class"
+        },
+        {
+          "title": "Infernal Affairs",
+          "year": 2002,
+          "type": "movie",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/show/c049412d-40f1-45c9-b207-cd8e31d27b60?utm_source=universal_search"
+          },
+          "poster": "posters/movie-infernal-affairs.jpg",
+          "why": "Explore pick: a cop undercover in the triads and a triad mole inside the police race to expose each other. The Hong Kong thriller that became The Departed; sharp, tense crime.",
+          "synopsis": "Chan Wing Yan, a young police officer, has been sent undercover as a mole in the local mafia. Lau Kin Ming, a young mafia member, infiltrates the police force. Years later, their older counterparts, Chen Wing Yan and Inspector Lau Kin Ming, respectively, race against time to expose the mole within their midst.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "imdb": "tt0338564",
+          "tmdb": 10775,
+          "justwatch": "https://www.justwatch.com/us/movie/infernal-affairs",
+          "tag": "explore"
+        },
+        {
+          "title": "It Follows",
+          "year": 2015,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4c03893e-cd6f-461f-8729-c22b13e596d9"
+          },
+          "poster": "posters/movie-it-follows.jpg",
+          "why": "A curse that walks toward you, slowly, forever. One of the best high-concept horror premises of the 2010s.",
+          "synopsis": "A young woman is followed by an unknown supernatural force after a sexual encounter.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ],
+          "imdb": "tt3235888",
+          "tmdb": 270303,
+          "justwatch": "https://www.justwatch.com/us/movie/it-follows"
+        },
+        {
+          "title": "The Running Man",
+          "year": 2025,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.84e5312f-2f5b-4664-9833-aeb14d53bba1"
+          },
+          "poster": "posters/movie-the-running-man-2025.jpg",
+          "why": "Edgar Wright's version of the deadly game show: a desperate man becomes a contestant hunted by killers on live TV. Fast, dystopian action.",
+          "synopsis": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching him fall.",
+          "genres": [
+            "Action",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt14107334",
+          "tmdb": 798645,
+          "justwatch": "https://www.justwatch.com/us/movie/the-running-man-2025"
+        },
+        {
+          "title": "Seven Samurai",
+          "year": 1954,
+          "type": "movie",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/show/c00ace36-3a1d-43ad-a7f9-206cbc3abcab?utm_source=universal_search"
+          },
+          "poster": "posters/movie-seven-samurai.jpg",
+          "why": "Explore pick: Kurosawa's epic of seven ronin defending a village from bandits. Your 8.5 for Crouching Tiger says classic Asian action epics land.",
+          "synopsis": "A samurai answers a village's request for protection after he falls on hard times. The town needs protection from bandits, so the samurai gathers six others to help him teach the people how to defend themselves, and the villagers provide the soldiers with food.",
+          "genres": [
+            "Action",
+            "Drama"
+          ],
+          "imdb": "tt0047478",
+          "tmdb": 346,
+          "justwatch": "https://www.justwatch.com/us/movie/seven-samurai",
+          "tag": "explore"
+        },
+        {
+          "title": "Reservoir Dogs",
+          "year": 1992,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.aea9f6e2-15a5-2d18-6ef1-15b4e69cf089"
+          },
+          "poster": "posters/movie-reservoir-dogs.jpg",
+          "why": "Tarantino's debut: a jewelry heist gone wrong and the rat in the warehouse. Pure crime tension.",
+          "synopsis": "A botched robbery indicates a police informant, and the pressure mounts in the aftermath at a warehouse. Crime begets violence as the survivors -- veteran Mr. White, newcomer Mr. Orange, psychopathic parolee Mr. Blonde, bickering weasel Mr. Pink and Nice Guy Eddie -- unravel.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "imdb": "tt0105236",
+          "tmdb": 500,
+          "justwatch": "https://www.justwatch.com/us/movie/reservoir-dogs"
+        },
+        {
+          "title": "Aliens",
+          "year": 1986,
+          "type": "movie",
+          "services": [
+            "Netflix",
+            "Hulu"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/60029358",
+            "Hulu": "https://www.hulu.com/watch/b2ae8903-e3c5-4ae1-a9f7-885c04985f96"
+          },
+          "poster": "posters/movie-aliens.jpg",
+          "why": "Next after Alien: Cameron turns it into a full-on marines-vs-xenomorphs war movie. More action than the original you gave a 6.5.",
+          "synopsis": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426.",
+          "genres": [
+            "Action",
+            "Horror",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt0090605",
+          "tmdb": 679,
+          "justwatch": "https://www.justwatch.com/us/movie/aliens"
+        },
+        {
+          "title": "Source Code",
+          "year": 2011,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a9f24d5f-f451-489e-8fc9-28eed7eb2321"
+          },
+          "poster": "posters/movie-source-code.jpg",
+          "why": "A soldier relives the last eight minutes before a train bombing until he finds the bomber. Tight, high-concept sci-fi thriller from the Moon director.",
+          "synopsis": "When decorated soldier Captain Colter Stevens wakes up in the body of an unknown man, he discovers he's part of a mission to find the bomber of a Chicago commuter train.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Thriller",
+            "Sci-Fi",
+            "European"
+          ],
+          "imdb": "tt0945513",
+          "tmdb": 45612,
+          "justwatch": "https://www.justwatch.com/us/movie/source-code"
+        },
+        {
+          "title": "The Conjuring: The Devil Made Me Do It",
+          "year": 2021,
+          "type": "movie",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/show/5ed8a825-101d-4438-8153-f6d5c9b405f9?utm_source=universal_search"
+          },
+          "poster": "posters/movie-the-conjuring-the-devil-made-me-do-it.jpg",
+          "why": "Next after The Conjuring 2 (7.5): the Warrens take on a murder case with a demonic-possession defense.",
+          "synopsis": "Paranormal investigators Ed and Lorraine Warren encounter what would become one of the most sensational cases from their files. The fight for the soul of a young boy takes them beyond anything they'd ever seen before, to mark the first time in U.S. history that a murder suspect would claim demonic possession as a defense.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ],
+          "imdb": "tt7069210",
+          "tmdb": 423108,
+          "justwatch": "https://www.justwatch.com/us/movie/the-conjuring-the-devil-made-me-do-it"
+        },
+        {
+          "title": "Yojimbo",
+          "year": 1961,
+          "type": "movie",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/show/d1cf648d-3cf1-4a97-b497-648c02735403?utm_source=universal_search"
+          },
+          "poster": "posters/movie-the-bodyguard-1961.jpg",
+          "why": "Explore pick: Kurosawa's wandering ronin plays two rival gangs against each other in a corrupt town. The template for countless samurai films and Westerns; your 10 for Shōgun says samurai stories land.",
+          "synopsis": "A nameless ronin, or samurai with no master, enters a small village in feudal Japan where two rival businessmen are struggling for control of the local gambling trade. Taking the name Sanjuro Kuwabatake, the ronin convinces both silk merchant Tazaemon and sake merchant Tokuemon to hire him as a personal bodyguard, then artfully sets in motion a full-scale gang war between the two ambitious and unscrupulous men.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Thriller",
+            "European"
+          ],
+          "imdb": "tt0055630",
+          "tmdb": 11878,
+          "justwatch": "https://www.justwatch.com/us/movie/the-bodyguard-1961",
+          "tag": "explore"
+        },
+        {
+          "title": "Crime 101",
+          "year": 2026,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b1f68c99-5fbf-4c13-aaea-90fca60db187"
+          },
+          "poster": "posters/movie-crime-101.jpg",
+          "why": "A jewel thief working the 101 freeway, a detective closing in and an insurance broker caught between them. Stylish modern crime thriller.",
+          "synopsis": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "imdb": "tt32430579",
+          "tmdb": 1171145,
+          "justwatch": "https://www.justwatch.com/us/movie/crime-101"
+        },
+        {
+          "title": "Green Room",
+          "year": 2016,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/80060034"
+          },
+          "poster": "posters/movie-green-room.jpg",
+          "why": "A punk band witnesses a murder at a neo-Nazi venue and has to fight their way out. Brutal, tight siege thriller.",
+          "synopsis": "Members of a punk rock band and a tough young woman are forced to fight for survival after witnessing an act of violence at a skinhead bar.",
+          "genres": [
+            "Crime",
+            "Horror",
+            "Thriller"
+          ],
+          "imdb": "tt4062536",
+          "tmdb": 313922,
+          "justwatch": "https://www.justwatch.com/us/movie/green-room"
+        },
+        {
+          "title": "The Beekeeper",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.dd928eb0-1a55-4744-bb21-9826cb5624d1"
+          },
+          "poster": "posters/movie-the-beekeeper-2024.jpg",
+          "why": "Jason Statham's retired operative takes down a phishing empire. Silly-fun, nonstop action in the John Wick mold.",
+          "synopsis": "One man's campaign for vengeance takes on national stakes after he is revealed to be a former operative of a powerful and clandestine organization known as Beekeepers.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "imdb": "tt15314262",
+          "tmdb": 866398,
+          "justwatch": "https://www.justwatch.com/us/movie/the-beekeeper-2024"
+        },
+        {
+          "title": "Red Cliff",
+          "year": 2008,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.52a9f79e-d1a2-ae69-b471-a70646533a4d"
+          },
+          "poster": "posters/movie-red-cliff-part-1.jpg",
+          "why": "Explore pick: John Woo's epic of the Battle of Red Cliff in Three Kingdoms China. Huge battles and strategy; Rome (11) energy.",
+          "synopsis": "In 208 A.D., in the final days of the Han Dynasty, shrewd Prime Minster Cao convinced the fickle Emperor Han the only way to unite all of China was to declare war on the kingdoms of Xu in the west and East Wu in the south. Thus began a military campaign of unprecedented scale. Left with no other hope for survival, the kingdoms of Xu and East Wu formed an unlikely alliance.",
+          "genres": [
+            "Action",
+            "Drama",
+            "History",
+            "War"
+          ],
+          "imdb": "tt0425637",
+          "tmdb": 12289,
+          "justwatch": "https://www.justwatch.com/us/movie/red-cliff-part-1",
+          "tag": "explore"
+        },
+        {
+          "title": "They Live",
+          "year": 1988,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.92a9f7a8-e122-3b6c-6e21-6072a8f1a35c"
+          },
+          "poster": "posters/movie-they-live.jpg",
+          "why": "A drifter finds sunglasses that reveal aliens ruling Earth. John Carpenter's high-concept sci-fi action with a legendary fight scene.",
+          "synopsis": "A lone drifter stumbles upon a unique pair of sunglasses that reveal aliens are systematically gaining control of the Earth by masquerading as humans and lulling the public into submission.",
+          "genres": [
+            "Action",
+            "Horror",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt0096256",
+          "tmdb": 8337,
+          "justwatch": "https://www.justwatch.com/us/movie/they-live"
+        },
+        {
+          "title": "Cliffhanger",
+          "year": 1993,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/382868"
+          },
+          "poster": "posters/movie-cliffhanger.jpg",
+          "why": "Sylvester Stallone, a mountain rescue ranger, battles mercenaries across the Rockies. Practical stunts and big, tense set pieces.",
+          "synopsis": "A year after losing his friend in a tragic 4,000-foot fall, former ranger Gabe Walker and his partner, Hal, are called to return to the same peak to rescue a group of stranded climbers, only to learn the climbers are actually thieving hijackers who are looking for boxes full of money.",
+          "genres": [
+            "Action",
+            "Thriller"
+          ],
+          "imdb": "tt0106582",
+          "tmdb": 9350,
+          "justwatch": "https://www.justwatch.com/us/movie/cliffhanger"
+        },
+        {
+          "title": "Akira",
+          "year": 1988,
+          "type": "movie",
+          "services": [
+            "Crunchyroll"
+          ],
+          "links": {
+            "Crunchyroll": "https://www.crunchyroll.com/watch/G6W4D40ER"
+          },
+          "poster": "posters/movie-akira.jpg",
+          "why": "Explore pick: biker gangs and psychic power tear apart Neo-Tokyo. The landmark 1988 anime film; huge influence on modern sci-fi.",
+          "synopsis": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop.",
+          "genres": [
+            "Action",
+            "Animation",
+            "Drama",
+            "Fantasy",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt0094625",
+          "tmdb": 149,
+          "justwatch": "https://www.justwatch.com/us/movie/akira",
+          "tag": "explore"
+        },
+        {
+          "title": "The 13th Warrior",
+          "year": 1999,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.f4a9f66a-407a-dc3c-43f4-59616d5eacec"
+          },
+          "poster": "posters/movie-the-13th-warrior.jpg",
+          "why": "An Arab ambassador joins twelve Norse warriors to fight a monstrous enemy. Gritty Viking adventure; The Northman and Vikings energy.",
+          "synopsis": "A Muslim ambassador exiled from his homeland joins a group of Vikings, initially offended by their behavior but growing to respect them. As they travel together, they learn of a legendary evil closing in and must unite to confront this formidable force.",
+          "genres": [
+            "Action",
+            "History"
+          ],
+          "imdb": "tt0120657",
+          "tmdb": 1911,
+          "justwatch": "https://www.justwatch.com/us/movie/the-13th-warrior"
+        },
+        {
+          "title": "Smile",
+          "year": 2022,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81616656"
+          },
+          "poster": "posters/movie-smile-2022-0.jpg",
+          "why": "A therapist is haunted by a curse that spreads through terrifying smiles. A bleak, effective high-concept horror.",
+          "synopsis": "After witnessing a bizarre, traumatic incident involving a patient, Dr. Rose Cotter starts experiencing frightening occurrences that she can't explain.",
+          "genres": [
+            "Horror",
+            "Thriller"
+          ],
+          "imdb": "tt15474916",
+          "tmdb": 882598,
+          "justwatch": "https://www.justwatch.com/us/movie/smile-2022-0"
+        },
+        {
           "title": "Exhuma",
           "year": 2024,
           "type": "movie",
@@ -1112,48 +1140,26 @@
           "tag": "explore"
         },
         {
-          "title": "The Banshees of Inisherin",
-          "year": 2022,
-          "type": "movie",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/ced3aa7d-18c2-4adb-b906-d23c29c6a8ac"
-          },
-          "poster": "posters/movie-the-banshees-of-inisherin.jpg",
-          "why": "Explore pick: a man's best friend suddenly ends their friendship on a remote Irish island. A bleak, funny, acclaimed black comedy.",
-          "synopsis": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them.",
-          "genres": [
-            "Comedy",
-            "Drama"
-          ],
-          "imdb": "tt11813216",
-          "tmdb": 674324,
-          "justwatch": "https://www.justwatch.com/us/movie/the-banshees-of-inisherin",
-          "tag": "explore"
-        },
-        {
-          "title": "Contact",
-          "year": 1997,
+          "title": "Battle Royale II: Requiem",
+          "year": 2003,
           "type": "movie",
           "services": [
             "Prime Video"
           ],
           "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b6aa78b9-ca9e-feaa-ed2b-5f11845cb09b"
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.568f5f24-c075-4ac3-aa1c-10b92bb8345e"
           },
-          "poster": "posters/movie-contact.jpg",
-          "why": "Jodie Foster plays the scientist who receives the first message from alien life. Smart, emotional high-concept sci-fi.",
-          "synopsis": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to decipher the message and decide upon a course of action, she must make some difficult decisions between her beliefs, the truth, and reality.",
+          "poster": "posters/movie-battle-royale-ii-requiem.jpg",
+          "why": "Next after Battle Royale (9.5): the survivors wage war on the adults. Much weaker than the original, but it's the next chapter.",
+          "synopsis": "It's three years after the events of the original Battle Royale, and Shuya Nanahara is now an internationally-known terrorist determined to bring down the government. His terrorist group, Wild Seven, stages an attack that levels several buildings in Tokyo on Christmas Day, killing 8000 people. In order for the government to study the benefits of \"teamwork\", the new students work in pairs, with their collars electronically linked so that if one of them is killed, the other dies as well. They must kill Nanahara in three days - or die.",
           "genres": [
+            "Action",
             "Drama",
-            "Thriller",
-            "Sci-Fi"
+            "Thriller"
           ],
-          "imdb": "tt0118884",
-          "tmdb": 686,
-          "justwatch": "https://www.justwatch.com/us/movie/contact"
+          "imdb": "tt0338763",
+          "tmdb": 3177,
+          "justwatch": "https://www.justwatch.com/us/movie/battle-royale-ii-requiem"
         }
       ]
     },
@@ -1184,6 +1190,72 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/blade-runner-2099"
         },
         {
+          "title": "Band of Brothers",
+          "year": 2001,
+          "type": "show",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/video/watch/2f2fb00b-c1eb-4bd2-a116-8be38f4571ca?utm_source=universal_search"
+          },
+          "poster": "posters/show-band-of-brothers.jpg",
+          "why": "You gave Rome an 11: HBO's other landmark war epic follows Easy Company from D-Day to Hitler's Eagle's Nest. Ten flawless episodes.",
+          "synopsis": "Drawn from interviews with survivors of Easy Company, as well as their journals and letters, Band of Brothers chronicles the experiences of these men from paratrooper training in Georgia through the end of the war. As an elite rifle company parachuting into Normandy early on D-Day morning, participants in the Battle of the Bulge, and witness to the horrors of war, the men of Easy knew extraordinary bravery and extraordinary fear - and became the stuff of legend. Based on Stephen E. Ambrose's acclaimed book of the same name.",
+          "genres": [
+            "Action",
+            "Drama",
+            "History",
+            "War"
+          ],
+          "imdb": "tt0185906",
+          "tmdb": 4613,
+          "justwatch": "https://www.justwatch.com/us/tv-show/band-of-brothers"
+        },
+        {
+          "title": "The Gentlemen",
+          "year": 2024,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81437051"
+          },
+          "poster": "posters/show-the-gentlemen.jpg",
+          "why": "You gave the movie a 9: Guy Ritchie's Netflix series about a young aristocrat who inherits a family estate hiding a huge weed empire. Same stylish, funny crime world.",
+          "synopsis": "When aristocratic Eddie inherits the family estate, he discovers that it's home to a huge weed empire, and its proprietors aren't going anywhere.",
+          "genres": [
+            "Comedy",
+            "Crime",
+            "Drama"
+          ],
+          "imdb": "tt13210838",
+          "tmdb": 236235,
+          "justwatch": "https://www.justwatch.com/us/tv-show/the-gentlemen"
+        },
+        {
+          "title": "The Expanse",
+          "year": 2015,
+          "type": "show",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.0f687fc9-904c-4fa9-857b-d56932e78bcb"
+          },
+          "poster": "posters/show-the-expanse.jpg",
+          "why": "Big, smart space opera: a detective, a ship's crew and a UN official uncover a conspiracy that pulls Earth, Mars and the Belt toward war.",
+          "synopsis": "A thriller set two hundred years in the future following the case of a missing young woman who brings a hardened detective and a rogue ship's captain together in a race across the solar system to expose the greatest conspiracy in human history.",
+          "genres": [
+            "Drama",
+            "Sci-Fi"
+          ],
+          "imdb": "tt3230854",
+          "tmdb": 63639,
+          "justwatch": "https://www.justwatch.com/us/tv-show/the-expanse"
+        },
+        {
           "title": "The Night Manager",
           "year": 2016,
           "type": "show",
@@ -1205,6 +1277,94 @@
           "imdb": "tt1399664",
           "tmdb": 61859,
           "justwatch": "https://www.justwatch.com/us/tv-show/the-night-manager"
+        },
+        {
+          "title": "Alien: Earth",
+          "year": 2025,
+          "type": "show",
+          "services": [
+            "Hulu"
+          ],
+          "links": {
+            "Hulu": "https://www.hulu.com/watch/621725c8-b460-4909-afc2-66987b3a6d88"
+          },
+          "poster": "posters/show-alien-earth.jpg",
+          "why": "Noah Hawley's Alien series: a spaceship crashes on Earth in 2120 carrying xenomorphs and worse. You gave Alien and Prometheus strong marks; the franchise as prestige TV.",
+          "synopsis": "When the mysterious deep space research vessel USCSS Maginot crash-lands on Earth, Wendy and a ragtag group of tactical soldiers make a fateful discovery that puts them face-to-face with the planet's greatest threat.",
+          "genres": [
+            "Drama",
+            "Horror",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt13623632",
+          "tmdb": 157239,
+          "justwatch": "https://www.justwatch.com/us/tv-show/alien-earth"
+        },
+        {
+          "title": "Loki",
+          "year": 2021,
+          "type": "show",
+          "services": [
+            "Disney+"
+          ],
+          "links": {
+            "Disney+": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+          },
+          "poster": "posters/show-loki.jpg",
+          "why": "Next in your MCU timeline: the God of Mischief is arrested by the Time Variance Authority and pulled into a time-bending conspiracy. Sci-fi adventure with wit; leads into What If and the multiverse stories.",
+          "synopsis": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Sci-Fi"
+          ],
+          "imdb": "tt9140554",
+          "tmdb": 84958,
+          "justwatch": "https://www.justwatch.com/us/tv-show/loki"
+        },
+        {
+          "title": "Boardwalk Empire",
+          "year": 2010,
+          "type": "show",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/video/watch/60bbaf1e-a217-4e3b-a0ac-7eae64d41acf?utm_source=universal_search"
+          },
+          "poster": "posters/show-boardwalk-empire.jpg",
+          "why": "Prohibition-era Atlantic City: Steve Buscemi's corrupt treasurer runs the booze trade. HBO crime-history in the Rome (11) and Breaking Bad (9.5) tradition.",
+          "synopsis": "Atlantic City at the dawn of Prohibition is a place where the rules don't apply. And the man who runs things -- legally and otherwise -- is the town's treasurer, Enoch \"Nucky\" Thompson, who is equal parts politician and gangster.",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "imdb": "tt0979432",
+          "tmdb": 1621,
+          "justwatch": "https://www.justwatch.com/us/tv-show/boardwalk-empire"
+        },
+        {
+          "title": "Peaky Blinders",
+          "year": 2013,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/80002479"
+          },
+          "poster": "posters/show-peaky-blinders.jpg",
+          "why": "The Shelby gang rises in post-WWI Birmingham. Stylish crime saga with Cillian Murphy; Ozark (11) fans tend to love it.",
+          "synopsis": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world.",
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "imdb": "tt2442560",
+          "tmdb": 60574,
+          "justwatch": "https://www.justwatch.com/us/tv-show/peaky-blinders"
         },
         {
           "title": "Mayor of Kingstown",
@@ -1249,6 +1409,54 @@
           "imdb": "tt2149175",
           "tmdb": 46533,
           "justwatch": "https://www.justwatch.com/us/tv-show/the-americans"
+        },
+        {
+          "title": "All of Us Are Dead",
+          "year": 2022,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81237994"
+          },
+          "poster": "posters/show-all-of-us-are-dead.jpg",
+          "why": "A zombie outbreak starts in a Korean high school and the students fight to escape. Fast, brutal and heartfelt; for the Battle Royale (9.5) fan.",
+          "synopsis": "A high school becomes ground zero for a zombie virus outbreak. Trapped students must fight their way out — or turn into one of the rabid infected.",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Horror",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt14169960",
+          "tmdb": 99966,
+          "justwatch": "https://www.justwatch.com/us/tv-show/all-of-us-are-dead"
+        },
+        {
+          "title": "Blue Eye Samurai",
+          "year": 2023,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81144203"
+          },
+          "poster": "posters/show-blue-eye-samurai.jpg",
+          "why": "A mixed-race swordmaster hunts the four men who made her an outcast in Edo-era Japan. Gorgeous, bloody adult animation; Castlevania (9) fans love it.",
+          "synopsis": "In Edo-period Japan, a young warrior driven by a dream of revenge cuts a bloody path toward destiny.",
+          "genres": [
+            "Action",
+            "Animation",
+            "Drama",
+            "Thriller"
+          ],
+          "imdb": "tt13309742",
+          "tmdb": 225180,
+          "justwatch": "https://www.justwatch.com/us/tv-show/blue-eye-samurai"
         },
         {
           "title": "Person of Interest",
@@ -1298,26 +1506,74 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/the-lord-of-the-rings-the-rings-of-power"
         },
         {
-          "title": "Sons of Anarchy",
-          "year": 2008,
+          "title": "Hunters",
+          "year": 2020,
           "type": "show",
           "services": [
-            "Hulu"
+            "Netflix",
+            "Prime Video"
           ],
           "links": {
-            "Hulu": "https://www.hulu.com/watch/df61bfad-78d8-4bf5-827b-7d255261966b"
+            "Netflix": "https://www.netflix.com/title/80224064",
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.cb100069-987c-4f96-8685-2e76e4169961"
           },
-          "poster": "posters/show-sons-of-anarchy.jpg",
-          "why": "A California motorcycle club is torn between family and crime. Hamlet on Harleys; Ozark (11) and Peaky Blinders energy.",
-          "synopsis": "A biker struggles to balance being a father and being involved in an outlaw motorcycle club.",
+          "poster": "posters/show-the-hunt-0.jpg",
+          "why": "A band of Nazi hunters tracks war criminals in 1977 New York. Stylish, violent and pulpy; Al Pacino leads.",
+          "synopsis": "In 1977 New York City, a troubled young Jewish man bent on revenge is taken in by a secret group of Nazi hunters fighting a clandestine war against a cell of high-ranking Nazi officials in hiding who work to create the Fourth Reich.",
           "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "imdb": "tt7456722",
+          "tmdb": 79622,
+          "justwatch": "https://www.justwatch.com/us/tv-show/the-hunt-0"
+        },
+        {
+          "title": "The Last Kingdom",
+          "year": 2015,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/80074249"
+          },
+          "poster": "posters/show-the-last-kingdom.jpg",
+          "why": "A Saxon-born Dane fights for England's future. Shield-wall battles and politics; Game of Thrones (10) energy with history.",
+          "synopsis": "A show of heroic deeds and epic battles with a thematic depth that embraces politics, religion, warfare, courage, love, loyalty and our universal search for identity. Combining real historical figures and events with fictional characters, it is the story of how a people combined their strength under one of the most iconic kings of history in order to reclaim their land for themselves and build a place they call home.",
+          "genres": [
+            "Action",
+            "Drama",
+            "History",
+            "War",
+            "European"
+          ],
+          "imdb": "tt4179452",
+          "tmdb": 63333,
+          "justwatch": "https://www.justwatch.com/us/tv-show/the-last-kingdom"
+        },
+        {
+          "title": "Black Doves",
+          "year": 2024,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81682935"
+          },
+          "poster": "posters/show-black-doves.jpg",
+          "why": "A spy embedded as a politician's wife, plus her hitman friend, in London at Christmas. Season 2 landed Nov 5, 2026.",
+          "synopsis": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
+          "genres": [
+            "Action",
             "Crime",
             "Drama",
             "Thriller"
           ],
-          "imdb": "tt1124373",
-          "tmdb": 1409,
-          "justwatch": "https://www.justwatch.com/us/tv-show/sons-of-anarchy"
+          "imdb": "tt27995113",
+          "tmdb": 225385,
+          "justwatch": "https://www.justwatch.com/us/tv-show/black-doves"
         },
         {
           "title": "The Shield",
@@ -1345,29 +1601,6 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/the-shield"
         },
         {
-          "title": "Hunters",
-          "year": 2020,
-          "type": "show",
-          "services": [
-            "Netflix",
-            "Prime Video"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/80224064",
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.cb100069-987c-4f96-8685-2e76e4169961"
-          },
-          "poster": "posters/show-the-hunt-0.jpg",
-          "why": "A band of Nazi hunters tracks war criminals in 1977 New York. Stylish, violent and pulpy; Al Pacino leads.",
-          "synopsis": "In 1977 New York City, a troubled young Jewish man bent on revenge is taken in by a secret group of Nazi hunters fighting a clandestine war against a cell of high-ranking Nazi officials in hiding who work to create the Fourth Reich.",
-          "genres": [
-            "Crime",
-            "Drama"
-          ],
-          "imdb": "tt7456722",
-          "tmdb": 79622,
-          "justwatch": "https://www.justwatch.com/us/tv-show/the-hunt-0"
-        },
-        {
           "title": "Fauda",
           "year": 2015,
           "type": "show",
@@ -1389,6 +1622,28 @@
           "imdb": "tt4565380",
           "tmdb": 69557,
           "justwatch": "https://www.justwatch.com/us/tv-show/fauda"
+        },
+        {
+          "title": "D.P.",
+          "year": 2021,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81280917"
+          },
+          "poster": "posters/show-d-p.jpg",
+          "why": "A conscript hunts deserters in the Korean army. Gritty, dark and darkly funny; a grounded look at the system.",
+          "synopsis": "A young private's assignment to capture army deserters reveals the painful reality endured by each enlistee during his compulsory call of duty.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama"
+          ],
+          "imdb": "tt13024974",
+          "tmdb": 110534,
+          "justwatch": "https://www.justwatch.com/us/tv-show/d-p"
         },
         {
           "title": "Mr Inbetween",
@@ -1456,27 +1711,6 @@
           "imdb": "tt5516154",
           "tmdb": 73467,
           "justwatch": "https://www.justwatch.com/us/tv-show/godless"
-        },
-        {
-          "title": "The English",
-          "year": 2022,
-          "type": "show",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8b559657-91ad-4b81-b6b6-5e48e0222361"
-          },
-          "poster": "posters/show-the-english.jpg",
-          "why": "Emily Blunt and Chaske Spencer cross the 1890 American West. Violent, beautiful Western revenge story.",
-          "synopsis": "An aristocratic Englishwoman, Lady Cornelia Locke, arrives into the new and wild landscape of the American West to wreak revenge on the man she sees as responsible for the death of her son.",
-          "genres": [
-            "Drama",
-            "Western"
-          ],
-          "imdb": "tt11771270",
-          "tmdb": 99346,
-          "justwatch": "https://www.justwatch.com/us/tv-show/the-english"
         },
         {
           "title": "Legion",
@@ -1549,6 +1783,29 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/colony"
         },
         {
+          "title": "11.22.63",
+          "year": 2016,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/82166536"
+          },
+          "poster": "posters/show-11-22-63.jpg",
+          "why": "James Franco goes back in time to stop the Kennedy assassination. Stephen King's gripping time-travel thriller.",
+          "synopsis": "An English teacher travels back in time to prevent the Kennedy assassination, but discovers he is attached to the life he has made in a bygone era.",
+          "genres": [
+            "Drama",
+            "Thriller",
+            "Romance",
+            "Sci-Fi"
+          ],
+          "imdb": "tt2879552",
+          "tmdb": 64464,
+          "justwatch": "https://www.justwatch.com/us/tv-show/11-22-63"
+        },
+        {
           "title": "Lost",
           "year": 2004,
           "type": "show",
@@ -1573,27 +1830,50 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/lost"
         },
         {
-          "title": "11.22.63",
-          "year": 2016,
+          "title": "Fringe",
+          "year": 2008,
+          "type": "show",
+          "services": [
+            "Prime Video",
+            "Hulu"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.55af6ea6-e459-4e60-a93f-ded31161852a",
+            "Hulu": "https://www.hulu.com/watch/3b911a34-1e53-4e59-928c-9bdf207935fb"
+          },
+          "poster": "posters/show-fringe.jpg",
+          "why": "An FBI agent, a mad scientist and his son investigate impossible cases that point to a parallel universe. Gets better every season.",
+          "synopsis": "An F.B.I. agent is forced to work with an institutionalized scientist and his son in order to rationalize a brewing storm of unexplained phenomena.",
+          "genres": [
+            "Drama",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt1119644",
+          "tmdb": 1705,
+          "justwatch": "https://www.justwatch.com/us/tv-show/fringe"
+        },
+        {
+          "title": "The Haunting of Bly Manor",
+          "year": 2020,
           "type": "show",
           "services": [
             "Netflix"
           ],
           "links": {
-            "Netflix": "https://www.netflix.com/title/82166536"
+            "Netflix": "https://www.netflix.com/title/81237854"
           },
-          "poster": "posters/show-11-22-63.jpg",
-          "why": "James Franco goes back in time to stop the Kennedy assassination. Stephen King's gripping time-travel thriller.",
-          "synopsis": "An English teacher travels back in time to prevent the Kennedy assassination, but discovers he is attached to the life he has made in a bygone era.",
+          "poster": "posters/show-the-haunting-of-bly-manor.jpg",
+          "why": "An au pair cares for two orphans in an English manor haunted by ghosts. Mike Flanagan's romantic, eerie follow-up to Hill House.",
+          "synopsis": "After an au pair's tragic death, Henry Wingrave hires a young American nanny to care for his orphaned niece and nephew who reside at Bly Manor with the estate's chef Owen, groundskeeper Jamie and housekeeper, Mrs. Grose. But all is not as it seems at the manor, and centuries of dark secrets of love and loss are waiting to be unearthed in this chilling tale.",
           "genres": [
             "Drama",
-            "Thriller",
-            "Romance",
-            "Sci-Fi"
+            "Horror",
+            "Thriller"
           ],
-          "imdb": "tt2879552",
-          "tmdb": 64464,
-          "justwatch": "https://www.justwatch.com/us/tv-show/11-22-63"
+          "imdb": "tt10970552",
+          "tmdb": 109958,
+          "justwatch": "https://www.justwatch.com/us/tv-show/the-haunting-of-bly-manor"
         },
         {
           "title": "The X-Files",
@@ -1617,100 +1897,6 @@
           "imdb": "tt0106179",
           "tmdb": 4087,
           "justwatch": "https://www.justwatch.com/us/tv-show/the-x-files"
-        },
-        {
-          "title": "Burn Notice",
-          "year": 2007,
-          "type": "show",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/77d4089e-c388-4b90-b084-a5316ce37fdd"
-          },
-          "poster": "posters/show-burn-notice.jpg",
-          "why": "A burned spy hustles for jobs in Miami while hunting who did it. Breezy, clever action.",
-          "synopsis": "A formerly blacklisted spy uses his unique skills and training to help people in desperate situations.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt0810788",
-          "tmdb": 2919,
-          "justwatch": "https://www.justwatch.com/us/tv-show/burn-notice"
-        },
-        {
-          "title": "Prison Break",
-          "year": 2005,
-          "type": "show",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/ae7e549c-7522-4a02-ac33-fdf1955b16a7"
-          },
-          "poster": "posters/show-prison-break.jpg",
-          "why": "An engineer gets himself jailed to break his brother out. Twisty, propulsive escape thriller.",
-          "synopsis": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Thriller",
-            "European"
-          ],
-          "imdb": "tt0455275",
-          "tmdb": 2288,
-          "justwatch": "https://www.justwatch.com/us/tv-show/prison-break"
-        },
-        {
-          "title": "24",
-          "year": 2001,
-          "type": "show",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/97e1a3fe-f313-44c7-978c-23537db1bab9"
-          },
-          "poster": "posters/show-24.jpg",
-          "why": "Jack Bauer races to stop attacks in real time. Relentless, high-stakes action.",
-          "synopsis": "Counterterrorism agent Jack Bauer fights the bad guys of the world, a day at a time. With each week's episode unfolding in real-time, \"24\" covers a single day in the life of Bauer each season.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt0285331",
-          "tmdb": 1973,
-          "justwatch": "https://www.justwatch.com/us/tv-show/24"
-        },
-        {
-          "title": "Leverage",
-          "year": 2008,
-          "type": "show",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3a7d6267-5adb-485a-802c-6f8a8f5fa20b"
-          },
-          "poster": "posters/show-leverage.jpg",
-          "why": "A crew of thieves and grifters takes down the powerful. Slick heist fun; Ocean's (7) energy.",
-          "synopsis": "A five-person team comprised of a thief, a grifter, a hacker, and a retrieval specialist, led by former insurance investigator Nathan Ford, use their skills to fight corporate and governmental injustices inflicted on ordinary citizens.",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt1103987",
-          "tmdb": 7482,
-          "justwatch": "https://www.justwatch.com/us/tv-show/leverage"
         },
         {
           "title": "Luther",
@@ -1762,50 +1948,6 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/dark-winds"
         },
         {
-          "title": "Animal Kingdom",
-          "year": 2016,
-          "type": "show",
-          "services": [
-            "Netflix",
-            "Prime Video"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/80104434",
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e2b8fc3b-92d3-8b7f-cd77-55fa2642c015"
-          },
-          "poster": "posters/show-animal-kingdom.jpg",
-          "why": "A teen is taken in by his crime family in coastal California. Gritty, violent crime saga.",
-          "synopsis": "17-year-old Joshua \"J\" Cody moves in with his freewheeling relatives in their Southern California beach town after his mother dies of a heroin overdose. Headed by boot-tough matriarch Janine \"Smurf\" Cody and her right-hand Baz, who runs the business and calls the shots, the clan also consists of Pope, the oldest and most dangerous of the Cody boys; Craig, the tough and fearless middle son; and Deran, the troubled, suspicious \"baby\" of the family.",
-          "genres": [
-            "Crime",
-            "Drama"
-          ],
-          "imdb": "tt5574490",
-          "tmdb": 66025,
-          "justwatch": "https://www.justwatch.com/us/tv-show/animal-kingdom"
-        },
-        {
-          "title": "Power",
-          "year": 2014,
-          "type": "show",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/70298433"
-          },
-          "poster": "posters/show-power.jpg",
-          "why": "A New York nightclub owner leads a double life as a drug kingpin. Stylish, violent crime drama.",
-          "synopsis": "A successful New York entrepreneur lives a double life as the head of a drug empire that serves only the rich and influential, all while wanting to escape the underworld and keep his family safe.",
-          "genres": [
-            "Crime",
-            "Drama"
-          ],
-          "imdb": "tt3281796",
-          "tmdb": 54650,
-          "justwatch": "https://www.justwatch.com/us/tv-show/power"
-        },
-        {
           "title": "Bosch",
           "year": 2015,
           "type": "show",
@@ -1825,52 +1967,6 @@
           "imdb": "tt3502248",
           "tmdb": 60585,
           "justwatch": "https://www.justwatch.com/us/tv-show/bosch"
-        },
-        {
-          "title": "The Haunting of Bly Manor",
-          "year": 2020,
-          "type": "show",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/81237854"
-          },
-          "poster": "posters/show-the-haunting-of-bly-manor.jpg",
-          "why": "An au pair cares for two orphans in an English manor haunted by ghosts. Mike Flanagan's romantic, eerie follow-up to Hill House.",
-          "synopsis": "After an au pair's tragic death, Henry Wingrave hires a young American nanny to care for his orphaned niece and nephew who reside at Bly Manor with the estate's chef Owen, groundskeeper Jamie and housekeeper, Mrs. Grose. But all is not as it seems at the manor, and centuries of dark secrets of love and loss are waiting to be unearthed in this chilling tale.",
-          "genres": [
-            "Drama",
-            "Horror",
-            "Thriller"
-          ],
-          "imdb": "tt10970552",
-          "tmdb": 109958,
-          "justwatch": "https://www.justwatch.com/us/tv-show/the-haunting-of-bly-manor"
-        },
-        {
-          "title": "Supernatural",
-          "year": 2005,
-          "type": "show",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ebe4d144-984b-4f72-aa4b-45f07f991595"
-          },
-          "poster": "posters/show-supernatural.jpg",
-          "why": "Two brothers hunt demons and monsters across America. Long-running horror adventure with heart.",
-          "synopsis": "Two brothers follow their father's footsteps as hunters, fighting evil supernatural beings of many kinds, including monsters, demons, and gods that roam the earth.",
-          "genres": [
-            "Drama",
-            "Fantasy",
-            "Horror",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt0460681",
-          "tmdb": 1622,
-          "justwatch": "https://www.justwatch.com/us/tv-show/supernatural"
         },
         {
           "title": "Them",
@@ -1919,31 +2015,6 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/dracula-2020"
         },
         {
-          "title": "Homeland",
-          "year": 2011,
-          "type": "show",
-          "services": [
-            "Netflix",
-            "Hulu"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/70180387",
-            "Hulu": "https://www.hulu.com/watch/75e39c05-a162-41ca-9661-07424c1f5b3d"
-          },
-          "poster": "posters/show-homeland.jpg",
-          "why": "A CIA analyst is convinced a returned US Marine is a terrorist. Tense spy thriller.",
-          "synopsis": "A bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller",
-            "War"
-          ],
-          "imdb": "tt1796960",
-          "tmdb": 1407,
-          "justwatch": "https://www.justwatch.com/us/tv-show/homeland"
-        },
-        {
           "title": "Godfather of Harlem",
           "year": 2019,
           "type": "show",
@@ -1963,71 +2034,6 @@
           "imdb": "tt8080122",
           "tmdb": 79086,
           "justwatch": "https://www.justwatch.com/us/tv-show/godfather-of-harlem"
-        },
-        {
-          "title": "Snowfall",
-          "year": 2017,
-          "type": "show",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/062f46b5-456d-41f9-a9c1-dd69160ffb18"
-          },
-          "poster": "posters/show-snowfall.jpg",
-          "why": "The rise of crack in 1980s Los Angeles. Gritty, character-driven crime drama.",
-          "synopsis": "Los Angeles. 1983. A storm is coming and its name is crack. Set against the infancy of the crack cocaine epidemic and its ultimate radical impact on the culture as we know it, the story follows numerous characters on a violent collision course.",
-          "genres": [
-            "Crime",
-            "Drama"
-          ],
-          "imdb": "tt6439752",
-          "tmdb": 71694,
-          "justwatch": "https://www.justwatch.com/us/tv-show/snowfall"
-        },
-        {
-          "title": "The Killing",
-          "year": 2011,
-          "type": "show",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/4384b421-3916-4262-b977-5466d754702f"
-          },
-          "poster": "posters/show-the-killing-2011.jpg",
-          "why": "Seattle detectives dig into one murder across a season. Moody, slow-burn crime.",
-          "synopsis": "The Killing is an American crime drama television series based upon the Danish television series Forbrydelsen. Set in Seattle, Washington, the series follows the various murder investigations by homicide detectives Sarah Linden and Stephen Holder.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt1637727",
-          "tmdb": 34415,
-          "justwatch": "https://www.justwatch.com/us/tv-show/the-killing-2011"
-        },
-        {
-          "title": "Dept. Q",
-          "year": 2025,
-          "type": "show",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/81487660"
-          },
-          "poster": "posters/show-department-q.jpg",
-          "why": "A Scottish detective leads a cold-case unit in a basement. Brooding crime mystery.",
-          "synopsis": "A brash but brilliant cop becomes head of a new police department, where he leads an unlikely team of misfits in solving Edinburgh's cold cases.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt27995114",
-          "tmdb": 245703,
-          "justwatch": "https://www.justwatch.com/us/tv-show/department-q"
         },
         {
           "title": "Black Rabbit",
@@ -2052,53 +2058,6 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/black-rabbit"
         },
         {
-          "title": "The Recruit",
-          "year": 2022,
-          "type": "show",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/81396545"
-          },
-          "poster": "posters/show-the-recruit-2022.jpg",
-          "why": "A CIA lawyer's first case turns deadly. Fast-paced spy action-comedy.",
-          "synopsis": "Owen Hendricks, a CIA lawyer becomes involved in massive international conflicts with dangerous parties after an asset tries to expose her relationship to the agency.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Thriller"
-          ],
-          "imdb": "tt16030542",
-          "tmdb": 210916,
-          "justwatch": "https://www.justwatch.com/us/tv-show/the-recruit-2022"
-        },
-        {
-          "title": "Stargate SG-1",
-          "year": 1997,
-          "type": "show",
-          "services": [
-            "Netflix",
-            "Prime Video"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/70155599",
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1f004f5a-f00e-4ce5-a982-78584cc25ba6"
-          },
-          "poster": "posters/show-stargate-sg-1.jpg",
-          "why": "A military team explores the galaxy through an ancient portal. Fun, long-running sci-fi.",
-          "synopsis": "The story of Stargate SG-1 begins about a year after the events of the feature film, when the United States government learns that an ancient alien device called the Stargate can access a network of such devices on a multitude of planets. SG-1 is an elite Air Force special operations team, one of more than two dozen teams from Earth who explore the galaxy and defend against alien threats such as the Goa'uld, Replicators, and the Ori.",
-          "genres": [
-            "Action",
-            "Drama",
-            "Sci-Fi"
-          ],
-          "imdb": "tt0118480",
-          "tmdb": 4629,
-          "justwatch": "https://www.justwatch.com/us/tv-show/stargate-sg-1"
-        },
-        {
           "title": "The Old Man",
           "year": 2022,
           "type": "show",
@@ -2119,80 +2078,6 @@
           "imdb": "tt5645432",
           "tmdb": 111800,
           "justwatch": "https://www.justwatch.com/us/tv-show/the-old-man"
-        },
-        {
-          "title": "Grimm",
-          "year": 2011,
-          "type": "show",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.84a9f7a1-6079-ffa4-9cf7-f7ff6bf2f9f2"
-          },
-          "poster": "posters/show-grimm.jpg",
-          "why": "A Portland detective learns he can see fairy-tale monsters. Procedural fantasy horror.",
-          "synopsis": "After Portland homicide detective Nick Burkhardt discovers he's descended from an elite line of criminal profilers known as \"Grimms,\" he increasingly finds his responsibilities as a detective at odds with his new responsibilities as a Grimm.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Fantasy",
-            "Horror",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt1830617",
-          "tmdb": 39351,
-          "justwatch": "https://www.justwatch.com/us/tv-show/grimm"
-        },
-        {
-          "title": "Masters of Horror",
-          "year": 2005,
-          "type": "show",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ad4f0db1-cbd2-49d9-9739-0cf114f7aa0f"
-          },
-          "poster": "posters/show-masters-of-horror.jpg",
-          "why": "Hour-long horror films by legendary directors. Anthology horror at its best.",
-          "synopsis": "An anthology series written and directed by the most famous names in horror.",
-          "genres": [
-            "Drama",
-            "Horror",
-            "Sci-Fi"
-          ],
-          "imdb": "tt0448190",
-          "tmdb": 3470,
-          "justwatch": "https://www.justwatch.com/us/tv-show/masters-of-horror"
-        },
-        {
-          "title": "Sleepy Hollow",
-          "year": 2013,
-          "type": "show",
-          "services": [
-            "Hulu"
-          ],
-          "links": {
-            "Hulu": "https://www.hulu.com/watch/a0349c7d-8f4f-4fb5-ad0a-5c35618e70e0"
-          },
-          "poster": "posters/show-sleepy-hollow.jpg",
-          "why": "Ichabod Crane wakes in the present to fight the Headless Horseman. Pulpy supernatural action.",
-          "synopsis": "Ichabod Crane is resurrected and pulled two and a half centuries through time to unravel a mystery that dates all the way back to the founding fathers.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Fantasy",
-            "Horror",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt2647544",
-          "tmdb": 50825,
-          "justwatch": "https://www.justwatch.com/us/tv-show/sleepy-hollow"
         },
         {
           "title": "Ripley",
@@ -2217,100 +2102,215 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/ripley"
         },
         {
-          "title": "The Last Ship",
+          "title": "The Penguin",
+          "year": 2024,
+          "type": "show",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/video/watch/6eb1dbc5-6b70-429c-926d-c66f0f41eb6f?utm_source=universal_search"
+          },
+          "poster": "posters/show-the-penguin.jpg",
+          "why": "Colin Farrell's Oz fights for Gotham's underworld right after The Batman (7.5). A tough Sopranos-style crime saga.",
+          "synopsis": "Follow Oswald \"Oz\" Cobb’s quest for control as he seeks to fill the power vacuum left by the death of Carmine Falcone, transforming from a disfigured nobody to a noted mobster in Gotham City.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Fantasy"
+          ],
+          "imdb": "tt15435876",
+          "tmdb": 194764,
+          "justwatch": "https://www.justwatch.com/us/tv-show/the-penguin"
+        },
+        {
+          "title": "Power",
           "year": 2014,
           "type": "show",
           "services": [
             "Netflix"
           ],
           "links": {
-            "Netflix": "https://www.netflix.com/title/70285747"
+            "Netflix": "https://www.netflix.com/title/70298433"
           },
-          "poster": "posters/show-the-last-ship.jpg",
-          "why": "A Navy destroyer crew races to cure a global pandemic. Grounded action-thriller.",
-          "synopsis": "Their mission is simple: Find a cure. Stop the virus. Save the world. When a global pandemic wipes out eighty percent of the planet's population, the crew of a lone naval destroyer must find a way to pull humanity from the brink of extinction.",
+          "poster": "posters/show-power.jpg",
+          "why": "A New York nightclub owner leads a double life as a drug kingpin. Stylish, violent crime drama.",
+          "synopsis": "A successful New York entrepreneur lives a double life as the head of a drug empire that serves only the rich and influential, all while wanting to escape the underworld and keep his family safe.",
           "genres": [
-            "Action",
-            "Drama",
-            "Thriller",
-            "Sci-Fi",
-            "War"
+            "Crime",
+            "Drama"
           ],
-          "imdb": "tt2402207",
-          "tmdb": 60802,
-          "justwatch": "https://www.justwatch.com/us/tv-show/the-last-ship"
+          "imdb": "tt3281796",
+          "tmdb": 54650,
+          "justwatch": "https://www.justwatch.com/us/tv-show/power"
         },
         {
-          "title": "Revival",
-          "year": 2025,
+          "title": "24",
+          "year": 2001,
           "type": "show",
           "services": [
-            "Netflix"
+            "Hulu"
           ],
           "links": {
-            "Netflix": "https://www.netflix.com/title/82769468"
+            "Hulu": "https://www.hulu.com/watch/97e1a3fe-f313-44c7-978c-23537db1bab9"
           },
-          "poster": "posters/show-revival.jpg",
-          "why": "The dead return to life in a rural Wisconsin town. Tense, mysterious horror-thriller.",
-          "synopsis": "On one miraculous day in rural Wisconsin, the recently deceased suddenly rise from their graves. But this is no zombie story, as the 'revived' appear and act just like they once were. When local officer and single mother Dana Cypress is unexpectedly thrown into the center of a brutal murder mystery of her own, she's left to make sense of the chaos amidst a town gripped by fear and confusion where everyone, alive or undead, is a suspect.",
+          "poster": "posters/show-24.jpg",
+          "why": "Jack Bauer races to stop attacks in real time. Relentless, high-stakes action.",
+          "synopsis": "Counterterrorism agent Jack Bauer fights the bad guys of the world, a day at a time. With each week's episode unfolding in real-time, \"24\" covers a single day in the life of Bauer each season.",
           "genres": [
             "Action",
             "Crime",
             "Drama",
-            "Horror",
-            "Thriller",
-            "Sci-Fi"
+            "Thriller"
           ],
-          "imdb": "tt13951052",
-          "tmdb": 254013,
-          "justwatch": "https://www.justwatch.com/us/tv-show/revival"
+          "imdb": "tt0285331",
+          "tmdb": 1973,
+          "justwatch": "https://www.justwatch.com/us/tv-show/24"
         },
         {
-          "title": "Slow Horses",
-          "year": 2022,
+          "title": "Prison Break",
+          "year": 2005,
+          "type": "show",
+          "services": [
+            "Hulu"
+          ],
+          "links": {
+            "Hulu": "https://www.hulu.com/watch/ae7e549c-7522-4a02-ac33-fdf1955b16a7"
+          },
+          "poster": "posters/show-prison-break.jpg",
+          "why": "An engineer gets himself jailed to break his brother out. Twisty, propulsive escape thriller.",
+          "synopsis": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama",
+            "Thriller",
+            "European"
+          ],
+          "imdb": "tt0455275",
+          "tmdb": 2288,
+          "justwatch": "https://www.justwatch.com/us/tv-show/prison-break"
+        },
+        {
+          "title": "Leverage",
+          "year": 2008,
           "type": "show",
           "services": [
             "Prime Video"
           ],
           "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6bfbde87-5fff-4b2d-9358-81c4dfeddf30"
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.3a7d6267-5adb-485a-802c-6f8a8f5fa20b"
           },
-          "poster": "posters/show-slow-horses.jpg",
-          "why": "Gary Oldman leads MI5's disgraced agents. Sharp, funny spy drama.",
-          "synopsis": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
+          "poster": "posters/show-leverage.jpg",
+          "why": "A crew of thieves and grifters takes down the powerful. Slick heist fun; Ocean's (7) energy.",
+          "synopsis": "A five-person team comprised of a thief, a grifter, a hacker, and a retrieval specialist, led by former insurance investigator Nathan Ford, use their skills to fight corporate and governmental injustices inflicted on ordinary citizens.",
           "genres": [
+            "Action",
+            "Comedy",
+            "Crime",
             "Drama",
             "Thriller"
           ],
-          "imdb": "tt5875444",
-          "tmdb": 95480,
-          "justwatch": "https://www.justwatch.com/us/tv-show/slow-horses"
+          "imdb": "tt1103987",
+          "tmdb": 7482,
+          "justwatch": "https://www.justwatch.com/us/tv-show/leverage"
         },
         {
-          "title": "Succession",
-          "year": 2018,
+          "title": "Supernatural",
+          "year": 2005,
           "type": "show",
           "services": [
-            "HBO Max"
+            "Prime Video"
           ],
           "links": {
-            "HBO Max": "https://play.hbomax.com/video/watch/e457df99-f817-4646-b64c-8ce7afaeb405?utm_source=universal_search"
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ebe4d144-984b-4f72-aa4b-45f07f991595"
           },
-          "poster": "posters/show-succession.jpg",
-          "why": "A media dynasty fights for control. Razor-sharp, darkly funny drama.",
-          "synopsis": "Follow the lives of the Roy family as they contemplate their future once their aging father begins to step back from the media and entertainment conglomerate they control.",
+          "poster": "posters/show-supernatural.jpg",
+          "why": "Two brothers hunt demons and monsters across America. Long-running horror adventure with heart.",
+          "synopsis": "Two brothers follow their father's footsteps as hunters, fighting evil supernatural beings of many kinds, including monsters, demons, and gods that roam the earth.",
           "genres": [
+            "Drama",
+            "Fantasy",
+            "Horror",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt0460681",
+          "tmdb": 1622,
+          "justwatch": "https://www.justwatch.com/us/tv-show/supernatural"
+        },
+        {
+          "title": "Gen V",
+          "year": 2023,
+          "type": "show",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e7687bb9-0b6f-4e25-9df3-8f9b21f5fcda"
+          },
+          "poster": "posters/show-gen-v.jpg",
+          "why": "The Boys (10) spin-off at a college for supes, and it ties into The Boys' story. Bloody, funny, and the same R-rated tone.",
+          "synopsis": "At America's only college for superheroes, gifted students put their moral boundaries to the test, competing for the university's top ranking, and a chance to join The Seven, Vought International's elite superhero team. When the school's dark secrets come to light, they must decide what kind of heroes they want to become.",
+          "genres": [
+            "Action",
             "Comedy",
+            "Drama",
+            "Sci-Fi"
+          ],
+          "imdb": "tt13159924",
+          "tmdb": 205715,
+          "justwatch": "https://www.justwatch.com/us/tv-show/gen-v"
+        },
+        {
+          "title": "Paradise",
+          "year": 2025,
+          "type": "show",
+          "services": [
+            "Hulu"
+          ],
+          "links": {
+            "Hulu": "https://www.hulu.com/watch/26fb7558-a0bb-4153-9dde-18800e1738a9"
+          },
+          "poster": "posters/show-paradise-2025.jpg",
+          "why": "Sterling K. Brown's Secret Service agent finds the president dead, and the mystery reveals a hidden world. Sharp sci-fi thriller twists.",
+          "synopsis": "The tranquility in a serene, wealthy community inhabited by some of the world's most prominent individuals explodes when a shocking murder occurs and a high stakes investigation unfolds.",
+          "genres": [
             "Drama"
           ],
-          "imdb": "tt7660850",
-          "tmdb": 76331,
-          "justwatch": "https://www.justwatch.com/us/tv-show/succession"
+          "imdb": null,
+          "tmdb": 245927,
+          "justwatch": "https://www.justwatch.com/us/tv-show/paradise-2025"
+        },
+        {
+          "title": "Pantheon",
+          "year": 2022,
+          "type": "show",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81937398"
+          },
+          "poster": "posters/show-pantheon.jpg",
+          "why": "Uploaded human minds and a war over digital consciousness. Smart animated sci-fi in the Black Mirror (10) mold; complete in two seasons.",
+          "synopsis": "A bullied teen receives mysterious help from someone online: a stranger soon revealed to be her recently deceased father, David, whose consciousness has been uploaded to the Cloud following an experimental destructive brain scan. David is the first of a new kind of being – an “Uploaded Intelligence” or “UI” – but he will not be the last, as a global conspiracy unfolds that threatens to trigger a new kind of world war.",
+          "genres": [
+            "Action",
+            "Animation",
+            "Drama",
+            "Fantasy",
+            "Thriller",
+            "Sci-Fi"
+          ],
+          "imdb": "tt11680642",
+          "tmdb": 195339,
+          "justwatch": "https://www.justwatch.com/us/tv-show/pantheon"
         }
       ]
     }
   ],
-  "availability_note": "One-time fresh Movies and Shows lineup 2026-11-28 at Chris's request: the previous lineup was temporarily set aside (not declined; those titles stay eligible for future top-offs and weekly rebuilds). Anime unchanged.",
+  "availability_note": "Full rebuild 2026-11-28 after new ratings: Movies, Shows and Anime freshly ranked at 50 each from his updated taste; strong unrated titles from the earlier fresh lineup were kept. Previously benched titles are eligible again.",
   "schema": {
     "rows[].items[]": "title, year, type (movie|show), services[], links{service:web URL}, poster (relative path), why, synopsis, genres[], imdb, tmdb, justwatch",
     "services{}": "badge color + Android TV package used for the 'Open in app' intent",
@@ -2610,6 +2610,30 @@
         "justwatch": "https://www.justwatch.com/us/tv-show/86-eighty-six"
       },
       {
+        "title": "Kaiji",
+        "year": 2007,
+        "type": "show",
+        "services": [
+          "HIDIVE"
+        ],
+        "links": {
+          "HIDIVE": "https://www.hidive.com/interstitial/549994"
+        },
+        "poster": "posters/anime-kaiji.jpg",
+        "why": "A broke gambler is dragged into deadly high-stakes games. Brutal psychological survival thrills; Battle Royale (9.5) and Death Note energy.",
+        "synopsis": "Kaiji Itou is a good-for-nothing loiterer who spends his days drinking beer and stealing hubcaps—that is, until he ends up being tricked by his former co-worker. Unable to suddenly repay his friend's huge debt all by himself, Kaiji is offered a shady deal to participate in an illegal underground gamble on a cruise ship. This turns out to be nothing more than the beginning of his new life of hell—thrown headlong into a life-threatening roller coaster of mind games, cheating, and deceit.",
+        "genres": [
+          "Action",
+          "Animation",
+          "Crime",
+          "Drama",
+          "Thriller"
+        ],
+        "imdb": "tt1202625",
+        "tmdb": 42951,
+        "justwatch": "https://www.justwatch.com/us/tv-show/kaiji"
+      },
+      {
         "title": "Hellsing Ultimate",
         "year": 2006,
         "type": "show",
@@ -2710,6 +2734,31 @@
         "imdb": "tt11147852",
         "tmdb": 94404,
         "justwatch": "https://www.justwatch.com/us/tv-show/dorohedoro"
+      },
+      {
+        "title": "Deadman Wonderland",
+        "year": 2011,
+        "type": "show",
+        "services": [
+          "Crunchyroll"
+        ],
+        "links": {
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU85QQJ"
+        },
+        "poster": "posters/anime-deadman-wonderland.jpg",
+        "why": "A boy is framed for a massacre and forced into a prison that runs deadly games. Dark, bloody survival action.",
+        "synopsis": "Ganta is the only survivor after a mysterious man in red slaughters a classroom full of teenagers. He's framed for the carnage, sentenced to die, and locked away in the most twisted prison ever built: Deadman Wonderland. And then it gets worse.",
+        "genres": [
+          "Action",
+          "Animation",
+          "Drama",
+          "Horror",
+          "Thriller",
+          "Sci-Fi"
+        ],
+        "imdb": "tt1909447",
+        "tmdb": 42503,
+        "justwatch": "https://www.justwatch.com/us/tv-show/deadman-wonderland"
       },
       {
         "title": "Gurren Lagann",
@@ -3026,6 +3075,32 @@
         "justwatch": "https://www.justwatch.com/us/tv-show/dan-da-dan"
       },
       {
+        "title": "Platinum End",
+        "year": 2021,
+        "type": "show",
+        "services": [
+          "Hulu",
+          "Crunchyroll"
+        ],
+        "links": {
+          "Hulu": "https://www.hulu.com/watch/81d7caa1-83d6-4685-b7b7-afb849b61179",
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G7PU4V48D"
+        },
+        "poster": "posters/anime-platinum-end-2021.jpg",
+        "why": "Angels give humans powers and set them against each other in a deadly contest. Death Note creators' battle-royale thriller.",
+        "synopsis": "When life becomes too much for Mirai to bear and attempts taking his own life, he's saved by Nasse, a guardian angel who offers him a chance at becoming the new god. To do so, he must face off against 12 other candidates within 999 days.",
+        "genres": [
+          "Action",
+          "Animation",
+          "Drama",
+          "Fantasy",
+          "Thriller"
+        ],
+        "imdb": "tt13676300",
+        "tmdb": 114892,
+        "justwatch": "https://www.justwatch.com/us/tv-show/platinum-end-2021"
+      },
+      {
         "title": "Sakamoto Days",
         "year": 2025,
         "type": "show",
@@ -3254,31 +3329,6 @@
         "justwatch": "https://www.justwatch.com/us/tv-show/dororo"
       },
       {
-        "title": "Guimi Zhi Zhu",
-        "year": 2025,
-        "type": "show",
-        "services": [
-          "Crunchyroll"
-        ],
-        "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00353734TLPH"
-        },
-        "poster": "posters/anime-lord-of-the-mysteries.jpg",
-        "why": "Lord of Mysteries: a Victorian-steampunk world of secret societies and occult powers. One of 2025's most talked-about fantasy series.",
-        "synopsis": "Zhou Mingrui awakens in the body of Klein Moretti in a Victorian world of steam and hidden magic. As a new Beyonder, he confronts secret societies and dark rituals while seeking the truth behind his mysterious transmigration.",
-        "genres": [
-          "Action",
-          "Animation",
-          "Drama",
-          "Fantasy",
-          "Thriller",
-          "Sci-Fi"
-        ],
-        "imdb": "tt28618556",
-        "tmdb": 232230,
-        "justwatch": "https://www.justwatch.com/us/tv-show/lord-of-the-mysteries"
-      },
-      {
         "title": "Blue Exorcist",
         "year": 2011,
         "type": "show",
@@ -3357,33 +3407,6 @@
         "justwatch": "https://www.justwatch.com/us/tv-show/blade-of-the-immortal"
       },
       {
-        "title": "Sword of the Demon Hunter",
-        "year": 2025,
-        "type": "show",
-        "services": [
-          "Hulu",
-          "HIDIVE"
-        ],
-        "links": {
-          "Hulu": "https://www.hulu.com/watch/09a85ac7-cada-4635-b155-5a6c3dba916d",
-          "HIDIVE": "https://www.hidive.com/interstitial/778107"
-        },
-        "poster": "posters/anime-sword-of-the-demon-hunter.jpg",
-        "why": "Demon-slaying period action with a tragic edge. Fresh HIDIVE/Hulu dark fantasy.",
-        "synopsis": "Jinta journeys through a century-spanning epic, all while questioning why he wields a sword.",
-        "genres": [
-          "Action",
-          "Animation",
-          "Drama",
-          "Fantasy",
-          "History",
-          "Sci-Fi"
-        ],
-        "imdb": "tt32281073",
-        "tmdb": 133154,
-        "justwatch": "https://www.justwatch.com/us/tv-show/sword-of-the-demon-hunter-kijin-gentosho"
-      },
-      {
         "title": "The Promised Neverland",
         "year": 2019,
         "type": "show",
@@ -3408,29 +3431,6 @@
         "imdb": "tt8788458",
         "tmdb": 83097,
         "justwatch": "https://www.justwatch.com/us/tv-show/the-promised-neverland"
-      },
-      {
-        "title": "Witch Hat Atelier",
-        "year": 2026,
-        "type": "show",
-        "services": [
-          "Crunchyroll"
-        ],
-        "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258180ARSA"
-        },
-        "poster": "posters/anime-tongari-boshi-no-atorie.jpg",
-        "why": "A girl discovers magic is drawn, not born, and becomes a witch's apprentice. Gorgeous 2026 fantasy with a Frieren (10) feel.",
-        "synopsis": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope.",
-        "genres": [
-          "Animation",
-          "Drama",
-          "Fantasy",
-          "Sci-Fi"
-        ],
-        "imdb": "tt32550889",
-        "tmdb": 196950,
-        "justwatch": "https://www.justwatch.com/us/tv-show/tongari-boshi-no-atorie"
       },
       {
         "title": "Kabaneri of the Iron Fortress",
