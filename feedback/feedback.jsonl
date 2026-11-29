@@ -104,3 +104,5 @@
 {"id":"02e7585b-911b-46ad-a963-d6fffbc5f624","ts":"2026-11-29T01:08:51Z","tmdb":760104,"title":"X","type":"movie","action":"rate","rating":8.0}
 {"id":"1503df88-6dd5-4142-97fc-e217184412ef","ts":"2026-11-29T01:09:12Z","tmdb":3176,"title":"Battle Royale","type":"movie","action":"rate","rating":9.5}
 {"id":"c830760b-339a-4ad2-b440-b6564a98917d","ts":"2026-11-29T01:09:48Z","tmdb":1409,"title":"Sons of Anarchy","type":"show","action":"decline"}
+{"id":"2a10cccf-2af7-481a-9239-a50135e19bfa","ts":"2026-11-29T01:21:04Z","tmdb":2502,"title":"The Bourne Supremacy","type":"movie","action":"rate","rating":7.5}
+{"id":"29572253-8c25-4f0c-a781-410950722574","ts":"2026-11-29T01:21:20Z","tmdb":49538,"title":"X-Men: First Class","type":"movie","action":"rate","rating":7.0}
