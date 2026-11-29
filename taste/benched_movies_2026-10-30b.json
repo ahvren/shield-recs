@@ -1,0 +1,431 @@
+{
+ "note": "Benched for week of 2026-10-30 (second one-time refresh) at Chris's request. NOT declined; may return in future weekly rebuilds. Excludes titles he rated just before the refresh.",
+ "benched": [
+  {
+   "title": "Gladiator II",
+   "year": 2024,
+   "tmdb": "558449",
+   "imdb": "tt9218128",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Hereditary",
+   "year": 2018,
+   "tmdb": "493922",
+   "imdb": "tt7784604",
+   "services": [
+    "Prime Video",
+    "Hulu",
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Rise of the Planet of the Apes",
+   "year": 2011,
+   "tmdb": "61791",
+   "imdb": "tt1318514",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "title": "The Usual Suspects",
+   "year": 1995,
+   "tmdb": "629",
+   "imdb": "tt0114814",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Oblivion",
+   "year": 2013,
+   "tmdb": "75612",
+   "imdb": "tt1483013",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Longlegs",
+   "year": 2024,
+   "tmdb": "1226578",
+   "imdb": "tt23468450",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Man on Wire",
+   "year": 2008,
+   "tmdb": "14048",
+   "imdb": "tt1155592",
+   "services": [
+    "Netflix",
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "Mission: Impossible",
+   "year": 1996,
+   "tmdb": "954",
+   "imdb": "tt0117060",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Sunshine",
+   "year": 2007,
+   "tmdb": "1272",
+   "imdb": "tt0448134",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Collateral",
+   "year": 2004,
+   "tmdb": "1538",
+   "imdb": "tt0369339",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "title": "The Gentlemen",
+   "year": 2020,
+   "tmdb": "1810044",
+   "imdb": "tt8367814",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Apollo 11",
+   "year": 2019,
+   "tmdb": "549559",
+   "imdb": "tt8760684",
+   "services": [
+    "Netflix"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "The Hobbit: The Desolation of Smaug",
+   "year": 2013,
+   "tmdb": "57158",
+   "imdb": "tt1170358",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "title": "L.A. Confidential",
+   "year": 1997,
+   "tmdb": "2118",
+   "imdb": "tt0119488",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Ready or Not",
+   "year": 2019,
+   "tmdb": "567609",
+   "imdb": "tt7798634",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Princess Mononoke",
+   "year": 1997,
+   "tmdb": "128",
+   "imdb": "tt0119698",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "The Substance",
+   "year": 2024,
+   "tmdb": "933260",
+   "imdb": "tt17526714",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Casino",
+   "year": 1995,
+   "tmdb": "524",
+   "imdb": "tt0112641",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Ad Astra",
+   "year": 2019,
+   "tmdb": "419704",
+   "imdb": "tt2935510",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Rocky",
+   "year": 1976,
+   "tmdb": "1366",
+   "imdb": "tt0075148",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "Extraction",
+   "year": 2020,
+   "tmdb": "545609",
+   "imdb": "tt8936646",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Jaws",
+   "year": 1975,
+   "tmdb": "578",
+   "imdb": "tt0073195",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Rain Man",
+   "year": 1988,
+   "tmdb": "380",
+   "imdb": "tt0095953",
+   "services": [
+    "Prime Video",
+    "HBO Max"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "American Psycho",
+   "year": 2000,
+   "tmdb": "1359",
+   "imdb": "tt0144084",
+   "services": [
+    "Prime Video",
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Reservoir Dogs",
+   "year": 1992,
+   "tmdb": "500",
+   "imdb": "tt0105236",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "title": "The Handmaiden",
+   "year": 2016,
+   "tmdb": "290098",
+   "imdb": "tt4016934",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "His House",
+   "year": 2020,
+   "tmdb": "575774",
+   "imdb": "tt8508734",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Zero Dark Thirty",
+   "year": 2012,
+   "tmdb": "97630",
+   "imdb": "tt1790885",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Crime 101",
+   "year": 2026,
+   "tmdb": "1171145",
+   "imdb": "tt32430579",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "title": "The Abyss",
+   "year": 1989,
+   "tmdb": "2756",
+   "imdb": "tt0096754",
+   "services": [
+    "Disney+"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Searching for Sugar Man",
+   "year": 2012,
+   "tmdb": "84334",
+   "imdb": "tt2125608",
+   "services": [
+    "Hulu"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "Heretic",
+   "year": 2024,
+   "tmdb": "1138194",
+   "imdb": "tt28015403",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Speed",
+   "year": 1994,
+   "tmdb": "1637",
+   "imdb": "tt0111257",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "title": "The Lobster",
+   "year": 2015,
+   "tmdb": "254320",
+   "imdb": "tt3464902",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Contagion",
+   "year": 2011,
+   "tmdb": "39538",
+   "imdb": "tt1598778",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Perfect Blue",
+   "year": 1998,
+   "tmdb": "10494",
+   "imdb": "tt0156887",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "Willow",
+   "year": 1988,
+   "tmdb": "847",
+   "imdb": "tt0096446",
+   "services": [
+    "Prime Video",
+    "Disney+"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Seven Samurai",
+   "year": 1954,
+   "tmdb": "346",
+   "imdb": "tt0047478",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "Murder on the Orient Express",
+   "year": 2017,
+   "tmdb": "392044",
+   "imdb": "tt3402236",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Warrior",
+   "year": 2011,
+   "tmdb": "59440",
+   "imdb": "tt1291584",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "title": "Full Metal Jacket",
+   "year": 1987,
+   "tmdb": "600",
+   "imdb": "tt0093058",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "title": "Akira",
+   "year": 1988,
+   "tmdb": "149",
+   "imdb": "tt0094625",
+   "services": [
+    "Crunchyroll"
+   ],
+   "tag": "explore"
+  }
+ ]
+}

@@ -1,0 +1,563 @@
+{
+ "note": "Benched for the week of 2026-10-30 at Chris's request (one-time fresh Movies lineup). NOT declined/not interested; may return in future weekly rebuilds. Source: recs.json Movies row at commit 767829f.",
+ "benched": [
+  {
+   "rank": 1,
+   "title": "Sinister",
+   "year": 2012,
+   "tmdb": "82507",
+   "imdb": "tt1922777",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 2,
+   "title": "Spider-Man: Across the Spider-Verse",
+   "year": 2023,
+   "tmdb": "569094",
+   "imdb": "tt9362722",
+   "services": [
+    "Disney+",
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 3,
+   "title": "John Wick: Chapter 2",
+   "year": 2017,
+   "tmdb": "324552",
+   "imdb": "tt4425200",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 4,
+   "title": "The Thing",
+   "year": 1982,
+   "tmdb": "1091",
+   "imdb": "tt0084787",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 5,
+   "title": "Inglourious Basterds",
+   "year": 2009,
+   "tmdb": "16869",
+   "imdb": "tt0361748",
+   "services": [
+    "Prime Video",
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 6,
+   "title": "RRR",
+   "year": 2022,
+   "tmdb": "579974",
+   "imdb": "tt8178634",
+   "services": [
+    "Netflix"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 7,
+   "title": "Godzilla Minus One",
+   "year": 2023,
+   "tmdb": "940721",
+   "imdb": "tt23289160",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 8,
+   "title": "Heat",
+   "year": 1995,
+   "tmdb": "949",
+   "imdb": "tt0113277",
+   "services": [
+    "Netflix",
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 9,
+   "title": "Memento",
+   "year": 2000,
+   "tmdb": "77",
+   "imdb": "tt0209144",
+   "services": [
+    "Netflix",
+    "Prime Video",
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 10,
+   "title": "Spirited Away",
+   "year": 2001,
+   "tmdb": "129",
+   "imdb": "tt0245429",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 11,
+   "title": "Sicario",
+   "year": 2015,
+   "tmdb": "273481",
+   "imdb": "tt3397884",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 12,
+   "title": "The Killer",
+   "year": 2023,
+   "tmdb": "800158",
+   "imdb": "tt1136617",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 13,
+   "title": "Coherence",
+   "year": 2014,
+   "tmdb": "220289",
+   "imdb": "tt2866360",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 14,
+   "title": "The Departed",
+   "year": 2006,
+   "tmdb": "1422",
+   "imdb": "tt0407887",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 15,
+   "title": "Deadpool & Wolverine",
+   "year": 2024,
+   "tmdb": "533535",
+   "imdb": "tt6263850",
+   "services": [
+    "Disney+"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 16,
+   "title": "Moneyball",
+   "year": 2011,
+   "tmdb": "60308",
+   "imdb": "tt1210166",
+   "services": [
+    "Hulu"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 17,
+   "title": "Barbarian",
+   "year": 2022,
+   "tmdb": "913290",
+   "imdb": "tt15791034",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 18,
+   "title": "Wind River",
+   "year": 2017,
+   "tmdb": "395834",
+   "imdb": "tt5362988",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 19,
+   "title": "Aliens",
+   "year": 1986,
+   "tmdb": "679",
+   "imdb": "tt0090605",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 20,
+   "title": "Nightcrawler",
+   "year": 2014,
+   "tmdb": "242582",
+   "imdb": "tt2872718",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 21,
+   "title": "Hunt for the Wilderpeople",
+   "year": 2016,
+   "tmdb": "371645",
+   "imdb": "tt4698684",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 22,
+   "title": "Sinners",
+   "year": 2025,
+   "tmdb": "1233413",
+   "imdb": "tt31193180",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 23,
+   "title": "The Town",
+   "year": 2010,
+   "tmdb": "23168",
+   "imdb": "tt0840361",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 24,
+   "title": "Casino Royale",
+   "year": 2006,
+   "tmdb": "36557",
+   "imdb": "tt0381061",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 25,
+   "title": "Hamilton",
+   "year": 2020,
+   "tmdb": "556574",
+   "imdb": "tt8503618",
+   "services": [
+    "Disney+"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 26,
+   "title": "Triangle",
+   "year": 2009,
+   "tmdb": "26466",
+   "imdb": "tt1187064",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 27,
+   "title": "The Revenant",
+   "year": 2015,
+   "tmdb": "281957",
+   "imdb": "tt1663202",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 28,
+   "title": "1917",
+   "year": 2019,
+   "tmdb": "530915",
+   "imdb": "tt8579674",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 29,
+   "title": "Free Solo",
+   "year": 2018,
+   "tmdb": "515042",
+   "imdb": "tt7775622",
+   "services": [
+    "Hulu"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 30,
+   "title": "Rebel Ridge",
+   "year": 2024,
+   "tmdb": "646097",
+   "imdb": "tt11301886",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 31,
+   "title": "The Black Phone",
+   "year": 2022,
+   "tmdb": "756999",
+   "imdb": "tt7144666",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 32,
+   "title": "The Green Knight",
+   "year": 2021,
+   "tmdb": "559907",
+   "imdb": "tt9243804",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 33,
+   "title": "Society of the Snow",
+   "year": 2023,
+   "tmdb": "906126",
+   "imdb": "tt16277242",
+   "services": [
+    "Netflix"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 34,
+   "title": "Hell or High Water",
+   "year": 2016,
+   "tmdb": "338766",
+   "imdb": "tt2582782",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 35,
+   "title": "Atomic Blonde",
+   "year": 2017,
+   "tmdb": "341013",
+   "imdb": "tt2406566",
+   "services": [
+    "Prime Video",
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 36,
+   "title": "Talk to Me",
+   "year": 2023,
+   "tmdb": "1008042",
+   "imdb": "tt10638522",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 37,
+   "title": "Hidden Figures",
+   "year": 2016,
+   "tmdb": "381284",
+   "imdb": "tt4846340",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 38,
+   "title": "The Northman",
+   "year": 2022,
+   "tmdb": "639933",
+   "imdb": "tt11138512",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 39,
+   "title": "Companion",
+   "year": 2025,
+   "tmdb": "1084199",
+   "imdb": "tt26584495",
+   "services": [
+    "Hulu",
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 40,
+   "title": "Wrath of Man",
+   "year": 2021,
+   "tmdb": "637649",
+   "imdb": "tt11083552",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 41,
+   "title": "All Quiet on the Western Front",
+   "year": 2022,
+   "tmdb": "49046",
+   "imdb": "tt1016150",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 42,
+   "title": "K-Pop Demon Hunters",
+   "year": 2025,
+   "tmdb": "803796",
+   "imdb": "tt14205554",
+   "services": [
+    "Netflix"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 43,
+   "title": "Snatch",
+   "year": 2000,
+   "tmdb": "107",
+   "imdb": "tt0208092",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 44,
+   "title": "Trap",
+   "year": 2024,
+   "tmdb": "1032823",
+   "imdb": "tt26753003",
+   "services": [
+    "Prime Video",
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 45,
+   "title": "The Creator",
+   "year": 2023,
+   "tmdb": "670292",
+   "imdb": "tt11858890",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 46,
+   "title": "Inside Out",
+   "year": 2015,
+   "tmdb": "150540",
+   "imdb": "tt2096673",
+   "services": [
+    "Disney+"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 47,
+   "title": "Boss Level",
+   "year": 2021,
+   "tmdb": "513310",
+   "imdb": "tt7638348",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 48,
+   "title": "Guy Ritchie's The Covenant",
+   "year": 2023,
+   "tmdb": "882569",
+   "imdb": "tt4873118",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 49,
+   "title": "The Wild Robot",
+   "year": 2024,
+   "tmdb": "1184918",
+   "imdb": "tt29623480",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 50,
+   "title": "Triple Frontier",
+   "year": 2019,
+   "tmdb": "399361",
+   "imdb": "tt1488606",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  }
+ ]
+}

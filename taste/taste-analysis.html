@@ -1,0 +1,683 @@
+<!doctype html><html><head><meta charset='utf-8'><style>@page{size:Letter;margin:0.6in 0.55in}
+body{font-family:'DejaVu Sans',Arial,sans-serif;font-size:9.6pt;line-height:1.38;color:#1a1a1a}
+h1{font-size:18pt;border-bottom:2px solid #333;padding-bottom:4px}
+h2{font-size:13.5pt;margin-top:18px;border-bottom:1px solid #bbb;padding-bottom:2px;page-break-after:avoid}
+h3{font-size:11pt;margin-top:12px;page-break-after:avoid}
+table{border-collapse:collapse;width:100%;margin:6px 0 10px;font-size:8.2pt;page-break-inside:auto}
+tr{page-break-inside:avoid}
+th,td{border:1px solid #c8c8c8;padding:3px 5px;vertical-align:top;text-align:left}
+th{background:#eef1f5}
+tr:nth-child(even) td{background:#fafafa}
+code{font-size:8.5pt;background:#f2f2f2;padding:0 2px}
+p,li{orphans:2;widows:2}</style></head><body><h1>Movie &amp; TV Taste Analysis: Blind, Independent Calibration</h1>
+<p><em>Prepared for Chris Campbell on Oct 17, 2026. Source: the full ratings export (371 scored rows, 133 rows marked -1, 4 qualitative rows). The analysis was done from scratch. No earlier assistant recommendations or theories were used.</em></p>
+<h2>0. Method and data handling</h2>
+<ul>
+<li><strong>Primary modeling set (n = 355):</strong> exact whole-title scores (348) plus exact season-block scores (7: Squid Game S1/S2, Umbrella Academy early/later, Westworld early/later, BEEF S1). Season blocks are separate units and are never averaged into an overall score for the show.</li>
+<li><strong>Kept qualified and left out of the primary statistics (16 rows):</strong> approximate scores (AHS early ~10, AHS S13 ~4, Family Guy early ~9 / current ~7.5, SAO early ~10, TWD late ~2, Hokum ~6), "so far" scores (Alice in Borderland ~7.9, Reacher 8, Wheel of Time 7), ranges (Room 104 first 5 episodes 4–6, Secret Level episodes 7–8.5, TWD early 8–9), single episodes (AHS Stories best and worst), and recalled scores (The Crow, 8, last seen about 30 years ago). These rows still count as <strong>qualitative evidence</strong>. A sensitivity check that included them with range midpoints changed nothing: the mean went from 8.21 to 8.17, and the median stayed at 8.</li>
+<li><strong>Excluded from modeling:</strong> all -1 rows (unseen or not remembered, <strong>never</strong> a dislike) and the 4 unscored rows in section D. Section C titles are eligible as recommendations.</li>
+<li><strong>Ambiguous versions:</strong> "Total Recall" has no year (1990 or 2012), so I left it out of the release-era analysis. "Poltergeist (newer film)" is treated as the 2015 remake.</li>
+<li><strong>Genre buckets are my own</strong> and are subjective. A title can carry several tags. All tables come from a Python script (<code>/workspace/taste/analysis.py</code>, data in <code>data.py</code>).</li>
+<li>Viewing histories were not used.</li>
+</ul>
+<h2>0.1 Your scale: an 8 is average</h2>
+<table>
+<thead>
+<tr>
+<th>Statistic</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mean / median / SD</td>
+<td>8.21 / <strong>8.0</strong> / 1.25</td>
+</tr>
+<tr>
+<td>Percentiles: 10th / 25th / 50th / 75th / 90th / 95th</td>
+<td>7 / 7.5 / 8 / 9 / 9.8 / 10</td>
+</tr>
+<tr>
+<td>Most common scores</td>
+<td>8 (84 titles), 9 (67), 7 (49), 8.5 (28), 7.5 (24), 10 (23)</td>
+</tr>
+<tr>
+<td>Share of titles at 10 or higher</td>
+<td>10% (34 titles); 11 or higher is 3% (9)</td>
+</tr>
+<tr>
+<td>Share at 6 or lower</td>
+<td>6%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reading your scale:</strong> 7 is about the 7th percentile, and 8 is about the 30th. An <strong>8.5 is a coin flip</strong>: 45% of titles score at or above it. A <strong>9 is top third</strong>, 9.5 or higher is top 14%, 10 or higher is top 10%, and 11 or higher is top 3%. Your genuine dislikes are rare (6% at 6 or below). When you do dislike something, the score drops sharply (2–5).</p>
+<p><strong>Series score higher than films:</strong> the series median is <strong>9.0</strong> (mean 8.73, 23% at 10 or higher), while the film median is <strong>8.0</strong> (mean 8.03, 5% at 10 or higher). <em>Hypothesis:</em> this is partly survivorship. Shows you didn't like tend to get dropped unrated (Peaky Blinders, The Last Kingdom, BEEF S2, Room 104), while every film you finish gets a score. So for shows you stick with past episode 3, I start predictions around 8.7, not 8.0.</p>
+<h2>1. Preference patterns (evidence and counterexamples)</h2>
+<h3>Strong positives</h3>
+<p><strong>1. Large-scale, world-built epics. This is your strongest film signal.</strong>
+The 9 titles tagged <em>epic</em> average <strong>10.0</strong>, and 56% of them score 10 or higher: Fellowship 12, Two Towers 11, Return of the King 11, The Hobbit: An Unexpected Journey 10, Dune 10, Gladiator 9.5, Kingdom of Heaven (DC) 9, The Last Samurai 9, Troy 8.5. The same appetite shows up on TV (Game of Thrones 10, The Witcher 10, House of the Dragon 9, Shōgun 9) and in anime (Hunter x Hunter 13, FMA: Brotherhood 10.5, Frieren 10).
+<em>Counterexamples:</em> Warcraft 7.5, Narnia 7.5, The Wheel of Time 7 <em>(so far)</em>, Rogue One 3, Dune: Prophecy 8, Oppenheimer 7.5. Scale by itself doesn't get there. The winners pair scale with strong craft and a clear central quest. The misses are weaker executions, family-pitched, or (Rogue One) unclear (see section 2).</p>
+<p><strong>2. Rule-based high concepts: puzzles with internal logic.</strong>
+The Matrix 10, Inception 10, The Martian 10, Dark 10, Westworld early seasons 11, Black Mirror 10, The Truman Show 9.8, Looper 9, The Prestige 9, Edge of Tomorrow 9, Shutter Island 9, Equilibrium 9, Under the Skin 9, Mr. Robot 9.5, Squid Game S1 10. In anime the same signal shows up as rules-heavy power systems and strategic fights: Hunter x Hunter 13 and FMA: Brotherhood 10.5.
+<em>Counterexamples:</em> Arrival 8, Blade Runner 2049 8, Ex Machina 8, The OA 7, ARQ 7, TAU 7, Time Trap 7.5, The Cloverfield Paradox 7, The Sixth Sense 7.9. <em>Hypothesis:</em> the concept has to come with momentum and a payoff. Slow, contemplative sci-fi (Arrival, BR2049) and low-budget one-room concepts land at your average, not above it.</p>
+<p><strong>3. Irreverent wit layered on a genre. This is the clearest cross-medium pattern.</strong>
+In films, comedy mixed with genre, spoof, or satire averages <strong>8.31</strong> (n = 43), while comedy with no genre hook averages <strong>7.26</strong> (n = 31; 0% at 10 or higher). Examples: Idiocracy 10, Shaun of the Dead 10, The Truman Show 9.8, Guardians of the Galaxy 9.5, Bullet Train 9.5, Hot Fuzz 9, Don't Look Up 9, Zombieland 9, Warm Bodies 9.
+Superhero titles split the same way. Irreverent ones average about <strong>9.3</strong> (The Boys 10, Umbrella Academy early 10, Spider-Verse 11, Guardians 9.5, Deadpool 9 and 9, The Suicide Squad 9, Kick-Ass 8, Thor: Ragnarok 8). Grounded, serious ones average about <strong>8.2</strong> (The Punisher 7, Daredevil 7.5, Jessica Jones 8, Man of Steel 7, BvS 8, Watchmen TV 8, the Nolan films 9, Logan 9).
+On TV, the top tier is genre comedy: Archer 11, Futurama 11, Rick and Morty 10, Wednesday 10.1, Fallout 9.9, The Orville 9.5.
+<em>Counterexamples:</em> Galaxy Quest 7, Men in Black 7, Ghostbusters 6, Back to the Future 6, Free Guy 7, South Park 6, The Good Place 6. Genre plus jokes is a strong prior, not a guarantee.</p>
+<p><strong>4. Competent professionals under pressure: assassins, operators, criminals who are good at the job.</strong>
+The <em>assassin</em> tag averages 8.61, with none at 6 or below: John Wick 10, Kate 9, Kill Bill 9 and 9, Wanted 9, The Accountant 8.9, The Equalizer 8.7, Ava 8.5. Crime drama follows the same logic: Ozark 11, Breaking Bad 9.5, Dexter 9.5, Catch Me If You Can 9.5, Better Call Saul 9, The Lincoln Lawyer 9.
+<em>Counterexamples:</em> The Mother 7, Mr. Right 7, Sweet Girl 7, 6 Underground 7, The Gray Man 8. Generic Netflix-tier action has a floor around 7–8. The 9-plus scores need a distinctive world or style (Wick, Kill Bill, Bullet Train).</p>
+<p><strong>5. Western adult animation and anthology formats.</strong>
+Western adult animation has the highest share of 10s in any medium: <strong>36%</strong> score 10 or higher (mean 9.0). Examples: Archer 11, Futurama 11, Rick and Morty 10, Love, Death &amp; Robots 10, American Dad 9.5, Castlevania 9, Disenchantment 9. Short-form sci-fi anthologies also do well: Black Mirror 10, Love, Death &amp; Robots 10, Oats Studios 10.
+<em>Counterexamples:</em> Arcane 7, South Park 6, Secret Level 7–8.5 <em>(episode range)</em>, AHS anthology swings (seasons ~10 down to ~4; AHS Stories 7).</p>
+<h3>Strong negatives and penalties</h3>
+<p><strong>6. Sports, family animation, and uplift dramas.</strong>
+Sports films average 6.5 (Remember the Titans 4, Talladega Nights 7, Dodgeball 7.5, Benchwarmers 7). Family animation averages about 7.1 (The Secret Life of Pets 6, WALL-E 6.5, Shrek 7, The Boss Baby 7.5). Prestige or inspirational dramas also run low: The Shawshank Redemption 6, The Devil Wears Prada 5, The Social Network 7, Oppenheimer 7.5, The Dropout 7.5, Cast Away 7.5.
+<em>Counterexamples:</em> Forrest Gump 9, Catch Me If You Can 9.5, The Wolf of Wall Street 8.5, Chernobyl 9, The Queen's Gambit 8.5. <em>Hypothesis:</em> sentimental uplift is the penalty, not drama. Con-artist energy or a high-stakes disaster lifts a drama.</p>
+<p><strong>7. Seasons that decline. You score seasons independently, and a decline costs a show heavily.</strong>
+Westworld 11 → 4, Squid Game 10 → 7, Umbrella Academy 10 → 8, TWD 8–9 → ~2, AHS ~10 → ~4 (S13), Family Guy ~9 → ~7.5, and SAO declined later (no number). BEEF S1 was an 8, and S2 was dropped after one episode.
+<em>Counterexamples:</em> Game of Thrones 10 overall despite its widely criticized ending, and Altered Carbon 10 despite the S2 recast. <strong>What the evidence shows:</strong> later seasons often score far below early ones. <strong>Unproven:</strong> whether endings in particular drive your overall scores.</p>
+<p><strong>8. Sequels slip, but only by about half a point.</strong>
+Across 17 film franchises, later entries average <strong>0.54 points below</strong> the first (24 comparisons: 15 lower, 7 equal, 2 higher). Examples: Pirates 10 → 9 → 8, Zombieland 9 → 7, Raimi Spider-Man 8 → 7.5 → 7. Even the LOTR sequels came in below Fellowship (12 → 11 → 11).</p>
+<p><strong>9. Remade or generic supernatural horror.</strong>
+Poltergeist (2015) 2, Evil Dead (2013) 6, Elm Street 6 and 6, Hokum ~6, The Conjuring 7.7, The Grudge 7.8, 1408 7.8.
+Horror built on a premise or rule set does much better: 28 Days Later 9, I Am Legend 9, The Ring 9, The Village 9, Under the Skin 9, The Cabin in the Woods 8.9, Saw 8.7, The Purge 8.7, Final Destination 8.6.
+<em>Hypothesis:</em> horror works for you when it carries a puzzle, a rule set, or a twist. The Ring (supernatural, but built on investigation and a rule) supports this. The Others 8 and The Sixth Sense 7.9 are mild counterexamples.</p>
+<h3>Other dimensions (weaker evidence)</h3>
+<ul>
+<li><strong>Pacing:</strong> films with momentum outscore slow burns (Arrival 8, BR2049 8, Oppenheimer 7.5, The Social Network 7). Early dropouts (Peaky Blinders and The Last Kingdom after about 2 episodes, Room 104 after 5) suggest a <strong>slow first act is a real drop risk on TV</strong>.</li>
+<li><strong>Visual style:</strong> you enjoy stylized, kinetic films even when critics pan them: Sucker Punch 9, Underworld 9, Sin City 9, 300 8, Constantine 9, Equilibrium 9, Spider-Verse 11.</li>
+<li><strong>Critics vs. you:</strong> critic consensus is a weak predictor in both directions. Critics ranked these lower than you did: Sucker Punch, Underworld, Constantine, Warm Bodies 9, I Am Number Four 8, Dracula Untold 8.5, Black Adam 8.5. Acclaimed titles that you rated lower: Shawshank 6, Arcane 7, The Good Place 6, Back to the Future 6, Everything Everywhere 8, Arrival 8. <strong>That's the main reason my uncertainty ranges are wide.</strong></li>
+<li><strong>Characterization:</strong> your top TV titles are ensembles of charismatic, morally gray people with consistent voices (Ozark, Breaking Bad, Shameless 9.5, Orange Is the New Black 9.8, Arrested Development 9.6, Archer). Characters who are flat, saintly, or mainly there to deliver lessons line up with your low scores (Remember the Titans, Shawshank, The Good Place). This is a hypothesis, not a tested result.</li>
+</ul>
+<h3>How much does genre explain? Honestly, not much.</h3>
+<p>A ridge regression on medium plus about 20 genre tags, scored with leave-one-out, reached <strong>RMSE 1.16 vs. 1.26</strong> for "always predict 8" (MAE 0.84 vs. 0.91). That's a real but small gain. The baseline lands within ±1 point more often (79% vs. 67%) simply because so many titles sit at 8.</p>
+<p><strong>Takeaway:</strong> genre tells you roughly where a title starts. What separates a 9 from an 11 is execution: world-building, coherent rules, wit, and payoff. So every prediction below carries a range of about ±1.</p>
+<p>Largest negative misses (actual vs. model): Poltergeist (2015) 2 vs. 7.5, Rogue One 3 vs. 8.0, Westworld later seasons 4 vs. 8.7, Last Crusade 5 vs. 8.0, Demon Slayer 6 vs. 8.9, The Good Place 6 vs. 8.8, South Park 6 vs. 8.5, Arcane 7 vs. 9.4.
+Largest positive misses: Hunter x Hunter 13 vs. 8.9, Fellowship 12 vs. 9.7, Westworld early seasons 11 vs. 8.7, Spider-Verse 11 vs. 8.9, Futurama 11, Archer 11, The Martian 10, The Matrix 10, Frieren 10, Ozark 11, John Wick 10.</p>
+<h2>2. Surprising outliers and conflicting ratings</h2>
+<table>
+<thead>
+<tr>
+<th>Conflict</th>
+<th>Evidence</th>
+<th>Plausible explanations (<strong>hypotheses</strong>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rogue One 3</strong> (the second-lowest film score), while sci-fi war and ensemble action usually land 8–9</td>
+<td>Star Trek (2009) 7 is the only other mainstream space-opera franchise entry you rated. No other Star Wars titles are rated.</td>
+<td>(a) Indifference to the Star Wars franchise; (b) a prequel whose outcome is known, with thin ensemble characters, so nothing pays off; (c) the circumstances of that viewing. <strong>Untested.</strong> Follow-up Q1 and calibration titles 1 and 10 would settle it.</td>
+</tr>
+<tr>
+<td><strong>1975–1989 films average 6.64</strong> (n = 7; 71% score 6 or lower)</td>
+<td>Back to the Future 6, Ghostbusters 6, Last Crusade 5, Elm Street 6 and 6</td>
+<td>(a) You saw these canonical classics as an adult, after the hype, so there was no nostalgia lift; (b) the dated effects and pacing of 80s family-adventure films. <strong>Counterexamples:</strong> Monty Python 9, Blade Runner Final Cut 8.5, and 1990s films average 8.15. So it isn't simply age; it's the "beloved 80s blockbuster" group. Follow-up Q2.</td>
+</tr>
+<tr>
+<td><strong>Parks and Recreation 9.5 vs. The Good Place 6</strong> (same creator)</td>
+<td>Arrested Development 9.6, Scrubs 9, The Office 8</td>
+<td>The Good Place's philosophy-lecture premise, frequent resets, and sweetness may not fit you, while Parks is character-driven workplace comedy. This could also connect with the uplift penalty.</td>
+</tr>
+<tr>
+<td><strong>South Park 6 vs. American Dad 9.5, Family Guy early ~9, and Rick and Morty 10</strong></td>
+<td>Satire films are high (Idiocracy 10, Don't Look Up 9)</td>
+<td>Broad satire built on one premise works for you, while topical, issue-of-the-week shock humor does not. A weaker possibility: crude animation with little continuity.</td>
+</tr>
+<tr>
+<td><strong>Arcane 7 vs. Castlevania 9 and Love, Death &amp; Robots 10</strong></td>
+<td>Prestige animation isn't automatically a win</td>
+<td>Arcane's slow political and family melodrama, plus League of Legends lore, may weigh more than its action. This connects to the slow-burn penalty.</td>
+</tr>
+<tr>
+<td><strong>Demon Slayer 6 vs. My Hero Academia 9.7 and Hunter x Hunter 13</strong></td>
+<td>Grim, gore-forward anime averages 7.25 (AoT 7, Chainsaw Man 7, JJK 8, Tokyo Ghoul 7); other anime averages 8.94</td>
+<td>Demon Slayer's spectacle runs ahead of its plot, with a repetitive villain-of-the-week structure. Your top anime have strategic power systems and long arcs. Mushoku Tensei 7 vs. Slime 9 and SAO early ~10 shows that isekai isn't uniform. Mushoku's protagonist is a likely factor, but that's a guess.</td>
+</tr>
+<tr>
+<td><strong>Westworld early seasons 11 → later 4</strong></td>
+<td>The largest season swing in the data</td>
+<td>A mystery box that paid off, followed by seasons that lost their rules and coherence. This matches pattern 2 (rules) and pattern 7 (decline).</td>
+</tr>
+<tr>
+<td><strong>The Shawshank Redemption 6</strong> (the top-rated film on IMDb)</td>
+<td>Forrest Gump 9, The Green Mile 8</td>
+<td>Uplift penalty plus hype. Forrest Gump is a counterexample, perhaps because of its comic tone.</td>
+</tr>
+<tr>
+<td><strong>Sucker Punch 9 and Underworld 9 vs. Oppenheimer 7.5</strong></td>
+<td>Style over prestige</td>
+<td>Visual energy and genre fun count for more with you than awards credentials. This is consistent with the critic-divergence finding.</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Medium by medium</h2>
+<table>
+<thead>
+<tr>
+<th>Medium</th>
+<th>n</th>
+<th>Mean</th>
+<th>Median</th>
+<th>10 or higher</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Live-action film</td>
+<td>255</td>
+<td>8.03</td>
+<td>8.0</td>
+<td>5%</td>
+<td>Epics, rule-based sci-fi, genre comedy, competent-assassin action</td>
+</tr>
+<tr>
+<td>Western animated film</td>
+<td>7</td>
+<td>7.64</td>
+<td>7.0</td>
+<td>14%</td>
+<td>Spider-Verse 11 is the exception; family films 6–7.5</td>
+</tr>
+<tr>
+<td>Anime film</td>
+<td>2</td>
+<td>9.0</td>
+<td>9.0</td>
+<td>0%</td>
+<td>Too few to model</td>
+</tr>
+<tr>
+<td>Live-action series</td>
+<td>62</td>
+<td>8.73</td>
+<td>9.0</td>
+<td>21%</td>
+<td>Crime, high-concept sci-fi, ensemble comedy</td>
+</tr>
+<tr>
+<td>Western adult animation</td>
+<td>11</td>
+<td>9.00</td>
+<td>9.0</td>
+<td>36%</td>
+<td>Highest share of 10s</td>
+</tr>
+<tr>
+<td>Anime series</td>
+<td>18</td>
+<td>8.57</td>
+<td>8.5</td>
+<td>22%</td>
+<td>Very spread out (SD 1.7). Strategic long-arc series score high; gore-forward series score low</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What generalizes across media:</strong> scale and world-building (LOTR and Dune, GoT and The Witcher, Hunter x Hunter and Frieren). Coherent rules (Inception and The Matrix, Dark and early Westworld, Hunter x Hunter and FMA: Brotherhood). Competence under pressure (John Wick, Ozark and Breaking Bad). Distaste for formulaic or remade product.</p>
+<p><strong>What does not generalize:</strong></p>
+<ul>
+<li><strong>Plain comedy</strong> is weak in films (7.26) but strong in TV sitcoms (Arrested Development 9.6, Parks 9.5, Scrubs 9). Long-form character comedy works for you, while one-off studio comedies don't.</li>
+<li><strong>Grim tone</strong> is fine in crime TV (Breaking Bad, Ozark) but costs points in superhero titles and anime.</li>
+<li><strong>Thrillers</strong> score higher on TV (9.18 vs. 8.10 for films), and so does <strong>horror</strong> (8.62 vs. 7.93), but that's partly survivorship.</li>
+<li><strong>Animation:</strong> Western adult animation scores very high, family animation scores low.</li>
+</ul>
+<h2>4. Calibrated recommendation model</h2>
+<p><strong>Starting point:</strong> 8.0 for films, about 8.7 for a series you'd keep watching.</p>
+<p><strong>Bonuses (rough):</strong></p>
+<ul>
+<li>+1.0 to +1.5 for an epic or world-building entry with strong craft, especially a sequel to something you scored 10 or higher</li>
+<li>+0.5 to +1.0 for coherent high-concept rules with momentum</li>
+<li>+0.5 to +1.0 for irreverent wit on a genre chassis</li>
+<li>+0.5 for competent-professional action with a distinctive style</li>
+<li>+0.5 for Western adult animation with continuity</li>
+</ul>
+<p><strong>Penalties:</strong></p>
+<ul>
+<li>−0.5 for a sequel, on average</li>
+<li>−0.5 to −1.5 for a slow first act (TV drop risk)</li>
+<li>−0.5 to −1.0 for uplift, sports, or family framing</li>
+<li>−1 or more for a remake or generic supernatural horror</li>
+<li>On TV, a range that widens to cover the risk of later seasons declining</li>
+</ul>
+<p><strong>Ranges</strong> are rough 80% intervals. Critic consensus is not used as a signal.</p>
+<p><strong>Why an ideal-sounding premise can still underperform:</strong> your scores track execution, not premise. Examples: Arcane 7, Rogue One 3, The Wheel of Time 7 <em>(so far)</em>, Dune: Prophecy 8, Squid Game S2 7. Sequels drop about half a point on average. Slow openings get shows dropped. And a 10-plus needs both a strong world and a payoff, which can't be predicted from a logline.</p>
+<h2>5. Recommendations</h2>
+<p>Rules applied: no rated titles and no section D titles (section C allowed). Only Netflix, Prime Video, HBO Max, Disney+, and Crunchyroll count; no Hulu-only titles, nothing theatrical-only, no anime. <strong>Availability was checked on JustWatch US on Oct 17, 2026</strong>, and everything below is <strong>included with a subscription</strong>. JustWatch marks Dune: Part Two, Spider-Verse, Project Hail Mary, and Guardians Vol. 3 as also playing in some theaters, but all four are streaming on your services.</p>
+<h3>Movies</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Title</th>
+<th>Where (incl. with sub)</th>
+<th>Est.</th>
+<th>~80% range</th>
+<th>P(10 or higher)</th>
+<th>Why it fits</th>
+<th>Why it could underperform</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Dune: Part Two</strong> (2024)</td>
+<td>HBO Max</td>
+<td><strong>9.8</strong></td>
+<td>8.5–11</td>
+<td>~45%</td>
+<td>Direct sequel to a 10, epic scale (your strongest film signal)</td>
+<td>Average sequel slip; 2h46m; Villeneuve's slower films (Arrival, BR2049) landed at 8 for you</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Spider-Man: Across the Spider-Verse</strong> (2023)</td>
+<td>Disney+, HBO Max</td>
+<td><strong>9.7</strong></td>
+<td>8.5–11</td>
+<td>~40%</td>
+<td>Sequel to an 11; same style and wit</td>
+<td>Ends on a cliffhanger (part 1 of 2); regression from an 11 is likely</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Project Hail Mary</strong> (2026)</td>
+<td>Prime Video</td>
+<td><strong>9.4</strong></td>
+<td>8–10.5</td>
+<td>~30%</td>
+<td>The Martian (10) DNA: problem-solving competence, humor, a sci-fi puzzle</td>
+<td>Buddy and sentimental beats; first-contact material (Arrival 8)</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>The Hobbit: The Desolation of Smaug</strong> (2013)</td>
+<td>HBO Max</td>
+<td><strong>9.0</strong></td>
+<td>8–10</td>
+<td>~10%</td>
+<td>Sequel to a 10, Middle-earth scale</td>
+<td>Sequel slip; heavier CGI and padding</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Memento</strong> (2000) <em>(section C)</em></td>
+<td>Netflix, Prime Video</td>
+<td><strong>8.8</strong></td>
+<td>7.5–10</td>
+<td>~10%</td>
+<td>Nolan rule-based structure (Inception 10, The Prestige 9)</td>
+<td>Small and dialogue-driven; Oppenheimer 7.5 shows Nolan isn't automatic</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Guardians of the Galaxy Vol. 3</strong> (2023)</td>
+<td>Disney+</td>
+<td><strong>8.8</strong></td>
+<td>8–9.8</td>
+<td>~5%</td>
+<td>Guardians 9.5; irreverent superhero (about 9.3 avg)</td>
+<td>Heavier emotional arc; Vol. 2 is also unrated, so watch it first (I didn't check Vol. 2's availability)</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Snatch</strong> (2000) <em>(section C)</em></td>
+<td>Prime Video</td>
+<td><strong>8.7</strong></td>
+<td>7.5–9.5</td>
+<td>~5%</td>
+<td>Ensemble crime comedy like Bullet Train 9.5 and Pulp Fiction 9</td>
+<td>Thick accents; a style from its era</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Extraction</strong> (2020)</td>
+<td>Netflix</td>
+<td><strong>8.5</strong></td>
+<td>7.5–9.3</td>
+<td>~2%</td>
+<td>Competent-operator action (John Wick 10, Kate 9)</td>
+<td>Generic Netflix action has a floor around 7–8 (The Gray Man 8, 6 Underground 7)</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Deadpool &amp; Wolverine</strong> (2024)</td>
+<td>Disney+</td>
+<td><strong>8.5</strong></td>
+<td>7.5–9.3</td>
+<td>~2%</td>
+<td>Deadpool 9 and 9</td>
+<td>Cameo- and fan-service-heavy multiverse plot</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>The Batman</strong> (2022)</td>
+<td>HBO Max</td>
+<td><strong>8.4</strong></td>
+<td>7.5–9.5</td>
+<td>~2%</td>
+<td>Nolan Batman 9 and 9</td>
+<td>Slow three-hour noir; grounded and serious (about 8.2 avg)</td>
+</tr>
+</tbody>
+</table>
+<h3>Series</h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Title</th>
+<th>Where (incl. with sub)</th>
+<th>Est.</th>
+<th>~80% range</th>
+<th>P(10 or higher)</th>
+<th>Why it fits</th>
+<th>Why it could underperform</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Invincible</strong> (4 seasons)</td>
+<td>Prime Video</td>
+<td><strong>9.6</strong></td>
+<td>8.5–11</td>
+<td>~35%</td>
+<td>The Boys 10 plus Western adult animation (36% at 10 or higher) plus MHA-style progression (9.7)</td>
+<td>Season decline risk (S3 was widely seen as weaker); teen drama early in S1</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>The Expanse</strong> (6 seasons, complete)</td>
+<td>Prime Video</td>
+<td><strong>9.3</strong></td>
+<td>8–10.5</td>
+<td>~25%</td>
+<td>Rule-consistent hard sci-fi; Altered Carbon 10, Dark 10</td>
+<td><strong>Slow S1 opening</strong>, a real drop risk; compressed 6-episode final season</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Pantheon</strong> (2 seasons, complete)</td>
+<td>Netflix</td>
+<td><strong>9.2</strong></td>
+<td>7.5–10.5</td>
+<td>~25%</td>
+<td>Mind-upload sci-fi like Black Mirror 10, Altered Carbon 10, Mr. Robot 9.5</td>
+<td>Plain animation style; S2 compresses huge time jumps</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Peacemaker</strong> (2 seasons)</td>
+<td>HBO Max</td>
+<td><strong>9.0</strong></td>
+<td>8–10</td>
+<td>~10%</td>
+<td>The Suicide Squad 9 and Guardians 9.5 (Gunn); irreverent superhero</td>
+<td>Crude humor can tip toward South Park (6) territory; S2 reception less unanimous than S1</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Blue Eye Samurai</strong></td>
+<td>Netflix</td>
+<td><strong>9.0</strong></td>
+<td>8–10</td>
+<td>~10%</td>
+<td>Castlevania 9, Kill Bill 9, Shōgun 9</td>
+<td>Prestige animation can land like Arcane (7); slower revenge drama</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Barry</strong> (4 seasons, complete)</td>
+<td>HBO Max</td>
+<td><strong>8.6</strong></td>
+<td>7.5–10</td>
+<td>~8%</td>
+<td>Hitman dark comedy like Ozark 11, Breaking Bad 9.5, Dexter 9.5</td>
+<td>Gets darker and more arty in S3–4, a decline risk</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Harley Quinn</strong> (5 seasons)</td>
+<td>HBO Max</td>
+<td><strong>8.6</strong></td>
+<td>7.5–9.5</td>
+<td>~4%</td>
+<td>Archer-style adult animated action comedy</td>
+<td>Shock humor; could land like Solar Opposites (8)</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>The Haunting of Hill House</strong> <em>(section C)</em></td>
+<td>Netflix</td>
+<td><strong>8.6</strong></td>
+<td>7.5–9.5</td>
+<td>~4%</td>
+<td>Flanagan: The Fall of the House of Usher 8.5, Bates Motel 9</td>
+<td>More family-trauma drama than puzzle</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>1899</strong> <em>(section C)</em></td>
+<td>Netflix</td>
+<td><strong>8.5</strong></td>
+<td>7–10</td>
+<td>~10%</td>
+<td>From the creators of Dark (10)</td>
+<td><strong>Cancelled after one season with an unresolved cliffhanger</strong>, a hard ceiling given your sensitivity to payoffs and seasons</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Hannibal</strong> <em>(section C)</em></td>
+<td>Netflix, Prime Video</td>
+<td><strong>8.5</strong></td>
+<td>7–9.8</td>
+<td>~9%</td>
+<td>Dexter 9.5, Bates Motel 9</td>
+<td>S3 becomes surreal and slow</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Verified alternates (all included with a subscription):</strong> Gen V (Prime Video), Castlevania: Nocturne (Netflix), Primal and Scavengers Reign (HBO Max), Mindhunter, Narcos, and The Gentlemen series (Netflix), The Penguin and Station Eleven (HBO Max), Mickey 17 and Sicario <em>(C)</em> (HBO Max), Nightcrawler <em>(C)</em> and Extraction 2 (Netflix), Oblivion <em>(C)</em> and Coherence (Prime Video), Andor (Disney+). Andor is a deliberately risky test given Rogue One 3.</p>
+<p><strong>Considered but not available on your services (checked on JustWatch Oct 17):</strong></p>
+<ul>
+<li>Rent or buy only: Mad Max: Fury Road <em>(C)</em>, Tenet, Prisoners <em>(C)</em>, Children of Men <em>(C)</em>, The Nice Guys <em>(C)</em>.</li>
+<li>Peacock: The World's End, Train to Busan, Nobody.</li>
+<li>Channel add-ons or free ad-supported services only: Predestination, Source Code <em>(C)</em>, Limitless <em>(C)</em>, Kiss Kiss Bang Bang <em>(C)</em>.</li>
+<li>Hulu only: Prison Break <em>(C)</em>.</li>
+</ul>
+<h3>The 3 strongest contenders for beating your favorites</h3>
+<p>Your favorites sit at 11–13: Hunter x Hunter 13, Fellowship 12, the two LOTR sequels, Archer, Futurama, Ozark, early Westworld, and Spider-Verse at 11.</p>
+<ol>
+<li><strong>Spider-Man: Across the Spider-Verse</strong> (Disney+ / HBO Max), estimate <strong>9.7</strong> (8.5–11). It's the only candidate that's a direct sequel to an 11, with the same craft team.</li>
+<li><strong>Dune: Part Two</strong> (HBO Max), estimate <strong>9.8</strong> (8.5–11). It's the closest match to your LOTR-tier epic signal.</li>
+<li><strong>Invincible</strong> (Prime Video), estimate <strong>9.6</strong> (8.5–11). It combines three of your strongest signals: irreverent superheroes, Western adult animation, and long-arc power progression.</li>
+</ol>
+<p><strong>Caveat:</strong> my rough odds that any one of these reaches <strong>11 or higher are about 8–12% each</strong>. The odds of beating Fellowship (12) or Hunter x Hunter (13) are low single digits. They're the best bets, not likely new all-time favorites.</p>
+<h2>6. Ten high-information titles to rate next</h2>
+<p>None of these has a numeric score from you. Rate them from memory if you've seen them, and score TV seasons separately.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Title</th>
+<th>Where (verified)</th>
+<th>What it tests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>The Empire Strikes Back (1980)</td>
+<td>Disney+</td>
+<td>Is Rogue One 3 about Star Wars or that one film? Also tests the 80s-classic penalty</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Die Hard (1988)</td>
+<td>Prime Video</td>
+<td>80s classic vs. your competent-operator action preference</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Aliens (1986)</td>
+<td>Netflix</td>
+<td>80s classic plus sci-fi horror (Prometheus 9)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>The Silence of the Lambs (1991)</td>
+<td>Prime Video</td>
+<td>Prestige thriller vs. Se7en 8.5 and Dexter 9.5; awards-classic penalty</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Harry Potter and the Sorcerer's Stone (2001)</td>
+<td>HBO Max</td>
+<td>World-building fantasy pitched at families (LOTR 12 vs. Narnia 7.5)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Avatar (2009)</td>
+<td>Disney+</td>
+<td>Visual spectacle vs. thin writing (Sucker Punch 9 vs. Warcraft 7.5)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>The Simpsons (classic seasons vs. later seasons)</td>
+<td>Disney+</td>
+<td>Animated comedy split (Futurama 11 vs. South Park 6), with seasons scored separately</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Friends</td>
+<td>HBO Max</td>
+<td>Hang-out sitcom vs. Arrested Development 9.6 and The Office 8</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Heroes (S1 vs. later seasons)</td>
+<td>Netflix</td>
+<td>Superhero mystery box plus the size of your season-decline penalty</td>
+</tr>
+<tr>
+<td>10</td>
+<td>The Mandalorian</td>
+<td>Disney+</td>
+<td>Star Wars on TV, a second probe of the Rogue One question</td>
+</tr>
+</tbody>
+</table>
+<h2>7. Follow-up questions (3)</h2>
+<ol>
+<li><strong>Rogue One (3):</strong> was it Star Wars in general, or something specific to that film, such as the characters, the bleak ending, or knowing how it ends?</li>
+<li><strong>Low-rated classics</strong> (Back to the Future, Ghostbusters, Last Crusade, Shawshank): did you first watch them as an adult, or recently? That decides whether I apply a "canonical classic" penalty.</li>
+<li><strong>Slow starts:</strong> if a show is slow for its first 2–3 episodes but has a strong reputation (The Expanse, for example), will you push through, or should I treat a slow opening as a likely drop?</li>
+</ol>
+<h2>Appendix A: Limitations and what I couldn't verify</h2>
+<ul>
+<li>Genre tags and the "irreverent vs. grounded superhero" and "concept vs. supernatural horror" splits are my own buckets. The small groups (sports n = 5, family n = 7, satire n = 5, pre-1990 films n = 7) are suggestive, not conclusive.</li>
+<li>The P(10 or higher) figures assume a normal distribution over my ranges. They're for calibration only.</li>
+<li>I did <strong>not</strong> verify Guardians Vol. 2's availability or the episode details of Blue Eye Samurai's newer seasons. Availability changes often, and JustWatch snapshots were taken on Oct 17, 2026.</li>
+<li>The export notes that some older scores may be missing.</li>
+</ul>
+<h2>Appendix B: Key tables (from <code>analysis.py</code>)</h2>
+<p><strong>By tag</strong> (all media; tags with n of 5 or more): epic 10.0 (n 9) · satire 9.1 (5) · shonen 8.92 (10) · adventure 8.91 (11) · fantasy 8.67 (46) · crime 8.67 (25) · assassin 8.61 (10) · history 8.58 (12) · spy 8.5 (7) · mystery 8.49 (27) · spoof 8.44 (9) · superhero 8.41 (38) · thriller 8.40 (40) · drama 8.36 (48) · action 8.33 (142) · sci-fi 8.23 (121) · comedy 8.16 (101) · horror 8.09 (56) · romance 7.72 (6) · family 7.07 (7) · sports 6.5 (5).</p>
+<p><strong>Films vs. series, same tag:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>Films</th>
+<th>Series</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Comedy</td>
+<td>7.87</td>
+<td>8.96</td>
+</tr>
+<tr>
+<td>Thriller</td>
+<td>8.10</td>
+<td>9.18</td>
+</tr>
+<tr>
+<td>Horror</td>
+<td>7.93</td>
+<td>8.62</td>
+</tr>
+<tr>
+<td>Sci-fi</td>
+<td>8.06</td>
+<td>8.81</td>
+</tr>
+<tr>
+<td>Drama</td>
+<td>8.01</td>
+<td>8.76</td>
+</tr>
+<tr>
+<td>Crime</td>
+<td>8.46</td>
+<td>8.87</td>
+</tr>
+<tr>
+<td>Fantasy</td>
+<td>8.62</td>
+<td>8.74</td>
+</tr>
+<tr>
+<td>Superhero</td>
+<td>8.39</td>
+<td>8.47</td>
+</tr>
+<tr>
+<td>Mystery</td>
+<td>8.50</td>
+<td>8.47</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Live-action films by release era</strong> (Total Recall excluded):</p>
+<table>
+<thead>
+<tr>
+<th>Era</th>
+<th>Mean</th>
+<th>n</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1975–89</td>
+<td>6.64</td>
+<td>7</td>
+</tr>
+<tr>
+<td>1990s</td>
+<td>8.15</td>
+<td>32</td>
+</tr>
+<tr>
+<td>2000s</td>
+<td>8.23</td>
+<td>96</td>
+</tr>
+<tr>
+<td>2010s</td>
+<td>7.92</td>
+<td>94</td>
+</tr>
+<tr>
+<td>2020s</td>
+<td>7.96</td>
+<td>25</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Film franchises (release order):</strong> LOTR 12 → 11 → 11 · Pirates 10 → 9 → 8 · Rush Hour 9 → 8 → 8 · Raimi Spider-Man 8 → 7.5 → 7 · Zombieland 9 → 7 · Enola Holmes 8 → 7.5 · Kingsman 8 → 8 · Deadpool 9 → 9 · Kill Bill 9 → 9 · 28 Days 9 → 8.4 · Apes 9 → 8 · Riddick 7 → 8 → 8 · Elm Street 6 → 6 · Avengers 9 → 9 · Austin Powers 8.5 → 8.5 → 8.5 · Blade Runner 8.5 → 8 · Cloverfield 8.2 → 7.5 → 7.</p></body></html>

@@ -1,0 +1,559 @@
+{
+ "note": "Benched for the one-time fresh Shows lineup on 2026-11-08 at Chris's request. NOT declined/not interested; these may return in future weekly rebuilds or top-offs. Some were rated by Chris on 2026-11-08 (see feedback) and won't return for that reason only. Source: recs.json Shows row at commit 7d3b8b3.",
+ "benched": [
+  {
+   "rank": 1,
+   "title": "The Haunting of Hill House",
+   "year": 2018,
+   "tmdb": "72844",
+   "imdb": "tt6763664",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 2,
+   "title": "Hannibal",
+   "year": 2013,
+   "tmdb": "40008",
+   "imdb": "tt2243973",
+   "services": [
+    "Netflix",
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 3,
+   "title": "Invincible",
+   "year": 2021,
+   "tmdb": "95557",
+   "imdb": "tt6741278",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 4,
+   "title": "From",
+   "year": 2022,
+   "tmdb": "124364",
+   "imdb": "tt9813792",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 5,
+   "title": "The Outsider",
+   "year": 2020,
+   "tmdb": "84661",
+   "imdb": "tt8550800",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 6,
+   "title": "Fringe",
+   "year": 2008,
+   "tmdb": "1705",
+   "imdb": "tt1119644",
+   "services": [
+    "Prime Video",
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 7,
+   "title": "Primal",
+   "year": 2019,
+   "tmdb": "89456",
+   "imdb": "tt10332508",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 8,
+   "title": "Pantheon",
+   "year": 2022,
+   "tmdb": "195339",
+   "imdb": "tt11680642",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 9,
+   "title": "Devs",
+   "year": 2020,
+   "tmdb": "81349",
+   "imdb": "tt8134186",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 10,
+   "title": "Alien: Earth",
+   "year": 2025,
+   "tmdb": "157239",
+   "imdb": "tt13623632",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 11,
+   "title": "The Expanse",
+   "year": 2015,
+   "tmdb": "63639",
+   "imdb": "tt3230854",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 12,
+   "title": "Lovecraft Country",
+   "year": 2020,
+   "tmdb": "82816",
+   "imdb": "tt6905686",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 13,
+   "title": "Kingdom",
+   "year": 2019,
+   "tmdb": "70593",
+   "imdb": "tt6611916",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 14,
+   "title": "Gen V",
+   "year": 2023,
+   "tmdb": "205715",
+   "imdb": "tt13159924",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 15,
+   "title": "Scavengers Reign",
+   "year": 2023,
+   "tmdb": "204154",
+   "imdb": "tt21056886",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 16,
+   "title": "Dark Matter",
+   "year": 2024,
+   "tmdb": "196322",
+   "imdb": "tt19231492",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 17,
+   "title": "Fargo",
+   "year": 2014,
+   "tmdb": "60622",
+   "imdb": "tt2802850",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 18,
+   "title": "The Penguin",
+   "year": 2024,
+   "tmdb": "194764",
+   "imdb": "tt15494650",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 19,
+   "title": "Marianne",
+   "year": 2019,
+   "tmdb": "92916",
+   "imdb": "tt10875696",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 20,
+   "title": "Slow Horses",
+   "year": 2022,
+   "tmdb": "95480",
+   "imdb": "tt5875444",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 21,
+   "title": "Legion",
+   "year": 2017,
+   "tmdb": "67195",
+   "imdb": "tt5114356",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 22,
+   "title": "The Leftovers",
+   "year": 2014,
+   "tmdb": "54344",
+   "imdb": "tt2699128",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 23,
+   "title": "Castlevania: Nocturne",
+   "year": 2023,
+   "tmdb": "123548",
+   "imdb": "tt14833612",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 24,
+   "title": "Parasyte: The Grey",
+   "year": 2024,
+   "tmdb": "208825",
+   "imdb": "tt21874396",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 25,
+   "title": "Travelers",
+   "year": 2016,
+   "tmdb": "67683",
+   "imdb": "tt5651844",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 26,
+   "title": "True Detective",
+   "year": 2014,
+   "tmdb": "46648",
+   "imdb": "tt2356777",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 27,
+   "title": "Person of Interest",
+   "year": 2011,
+   "tmdb": "1411",
+   "imdb": "tt1839578",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 28,
+   "title": "Ripley",
+   "year": 2024,
+   "tmdb": "94028",
+   "imdb": "tt11016042",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 29,
+   "title": "Blue Eye Samurai",
+   "year": 2023,
+   "tmdb": "225180",
+   "imdb": "tt13309742",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 30,
+   "title": "MINDHUNTER",
+   "year": 2017,
+   "tmdb": "67744",
+   "imdb": "tt5290382",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 31,
+   "title": "Band of Brothers",
+   "year": 2001,
+   "tmdb": "4613",
+   "imdb": "tt0185906",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 32,
+   "title": "The Peripheral",
+   "year": 2022,
+   "tmdb": "95403",
+   "imdb": "tt8291284",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 33,
+   "title": "Lost",
+   "year": 2004,
+   "tmdb": "4607",
+   "imdb": "tt0411008",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 34,
+   "title": "IT: Welcome to Derry",
+   "year": 2025,
+   "tmdb": "200875",
+   "imdb": "tt19244304",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 35,
+   "title": "Orphan Black",
+   "year": 2013,
+   "tmdb": "56296",
+   "imdb": "tt2234222",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 36,
+   "title": "Barry",
+   "year": 2018,
+   "tmdb": "73107",
+   "imdb": "tt5348176",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 37,
+   "title": "Harley Quinn",
+   "year": 2019,
+   "tmdb": "74440",
+   "imdb": "tt7658402",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 38,
+   "title": "The Legend of Vox Machina",
+   "year": 2022,
+   "tmdb": "135934",
+   "imdb": "tt11247158",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 39,
+   "title": "Dark Winds",
+   "year": 2022,
+   "tmdb": "128904",
+   "imdb": "tt15017118",
+   "services": [
+    "Netflix",
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 40,
+   "title": "Snowpiercer",
+   "year": 2020,
+   "tmdb": "79680",
+   "imdb": "tt6156584",
+   "services": [
+    "Prime Video",
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 41,
+   "title": "Marvel's Hit-Monkey",
+   "year": 2021,
+   "tmdb": "133903",
+   "imdb": "tt9811316",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 42,
+   "title": "WandaVision",
+   "year": 2021,
+   "tmdb": "85271",
+   "imdb": "tt9140560",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 43,
+   "title": "The Patient",
+   "year": 2022,
+   "tmdb": "135868",
+   "imdb": "tt15574312",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 44,
+   "title": "Mare of Easttown",
+   "year": 2021,
+   "tmdb": "115004",
+   "imdb": "tt10155688",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 45,
+   "title": "Justified",
+   "year": 2010,
+   "tmdb": "1436",
+   "imdb": "tt1489428",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 46,
+   "title": "The Gentlemen",
+   "year": 2024,
+   "tmdb": "236235",
+   "imdb": "tt13210838",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 47,
+   "title": "His Dark Materials",
+   "year": 2019,
+   "tmdb": "68507",
+   "imdb": "tt5607976",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 48,
+   "title": "The Lord of the Rings: The Rings of Power",
+   "year": 2022,
+   "tmdb": "84773",
+   "imdb": "tt7631058",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 49,
+   "title": "Russian Doll",
+   "year": 2019,
+   "tmdb": "84977",
+   "imdb": "tt7520794",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 50,
+   "title": "Common Side Effects",
+   "year": 2025,
+   "tmdb": "228878",
+   "imdb": "tt28093628",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  }
+ ]
+}

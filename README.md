@@ -7,6 +7,7 @@ A TV-friendly recommendations page for the NVIDIA Shield. Static files only:
 - `deploy.sh`: VM setup (clone, nginx or docker nginx:alpine on :8088, and a systemd timer for git pull every 30 min). Idempotent.
 - `CURSOR_PROMPT.md`: the same setup, as a prompt for a Cursor agent on the VM.
 - `SHIELD.md`: how to open the page full screen on the Shield.
+- `taste/`: Chris's full taste history (manual ratings, analysis, benched lists, MCU tracker) and rebuild helper scripts. The canonical copy used by the recommender; see `taste/README.md`. This repo is public, so these ratings are public.
 
 ## recs.json keys
 - `rows` (unchanged): array of `{label, items[]}`, currently Movies and Shows.

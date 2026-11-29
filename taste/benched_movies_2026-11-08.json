@@ -1,0 +1,561 @@
+{
+ "note": "Benched for the one-time fresh Movies lineup on 2026-11-08 at Chris's request. NOT declined/not interested; these may return in future weekly rebuilds or top-offs. Some were rated by Chris on 2026-11-08 (see feedback) and won't return for that reason only. Source: recs.json Movies row at commit 7d3b8b3.",
+ "benched": [
+  {
+   "rank": 1,
+   "title": "John Wick: Chapter 3 - Parabellum",
+   "year": 2019,
+   "tmdb": "458156",
+   "imdb": "tt6146586",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 2,
+   "title": "The Bourne Supremacy",
+   "year": 2004,
+   "tmdb": "2502",
+   "imdb": "tt0372183",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 3,
+   "title": "Aliens",
+   "year": 1986,
+   "tmdb": "679",
+   "imdb": "tt0090605",
+   "services": [
+    "Netflix",
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 4,
+   "title": "Dragon Ball Super: Broly",
+   "year": 2018,
+   "tmdb": "503314",
+   "imdb": "tt7961060",
+   "services": [
+    "Hulu",
+    "Crunchyroll"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 5,
+   "title": "Limitless",
+   "year": 2011,
+   "tmdb": "51876",
+   "imdb": "tt1219289",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 6,
+   "title": "The Running Man",
+   "year": 2025,
+   "tmdb": "798645",
+   "imdb": "tt14107334",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 7,
+   "title": "Ocean's Twelve",
+   "year": 2004,
+   "tmdb": "163",
+   "imdb": "tt0349903",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 8,
+   "title": "Rebel Ridge",
+   "year": 2024,
+   "tmdb": "646097",
+   "imdb": "tt11301886",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 9,
+   "title": "Air",
+   "year": 2023,
+   "tmdb": "964980",
+   "imdb": "tt16419074",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 10,
+   "title": "Coherence",
+   "year": 2014,
+   "tmdb": "220289",
+   "imdb": "tt2866360",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 11,
+   "title": "Heat",
+   "year": 1995,
+   "tmdb": "949",
+   "imdb": "tt0113277",
+   "services": [
+    "Netflix",
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 12,
+   "title": "Sicario",
+   "year": 2015,
+   "tmdb": "273481",
+   "imdb": "tt3397884",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 13,
+   "title": "Final Destination 2",
+   "year": 2003,
+   "tmdb": "9358",
+   "imdb": "tt0309593",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 14,
+   "title": "My Hero Academia: Two Heroes",
+   "year": 2018,
+   "tmdb": "505262",
+   "imdb": "tt7745068",
+   "services": [
+    "Netflix",
+    "Crunchyroll"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 15,
+   "title": "The Conjuring 2",
+   "year": 2016,
+   "tmdb": "259693",
+   "imdb": "tt3065204",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 16,
+   "title": "Scream 2",
+   "year": 1997,
+   "tmdb": "4233",
+   "imdb": "tt0120082",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 17,
+   "title": "Apocalypto",
+   "year": 2006,
+   "tmdb": "1579",
+   "imdb": "tt0472043",
+   "services": [
+    "Prime Video",
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 18,
+   "title": "Enola Holmes 3",
+   "year": 2026,
+   "tmdb": "1202033",
+   "imdb": "tt32278481",
+   "services": [
+    "Netflix"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 19,
+   "title": "Rise of the Planet of the Apes",
+   "year": 2011,
+   "tmdb": "61791",
+   "imdb": "tt1318514",
+   "services": [
+    "Hulu",
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 20,
+   "title": "Pirates of the Caribbean: On Stranger Tides",
+   "year": 2011,
+   "tmdb": "1865",
+   "imdb": "tt1298650",
+   "services": [
+    "Disney+"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 21,
+   "title": "Don't Breathe",
+   "year": 2016,
+   "tmdb": "300669",
+   "imdb": "tt4160708",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 22,
+   "title": "Now You See Me: Now You Don't",
+   "year": 2025,
+   "tmdb": "425274",
+   "imdb": "tt4712810",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 23,
+   "title": "Okja",
+   "year": 2017,
+   "tmdb": "387426",
+   "imdb": "tt3967856",
+   "services": [
+    "Netflix"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 24,
+   "title": "The Creator",
+   "year": 2023,
+   "tmdb": "670292",
+   "imdb": "tt11858890",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 25,
+   "title": "Elysium",
+   "year": 2013,
+   "tmdb": "68724",
+   "imdb": "tt1535108",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 26,
+   "title": "22 Jump Street",
+   "year": 2014,
+   "tmdb": "187017",
+   "imdb": "tt2294449",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 27,
+   "title": "Crawl",
+   "year": 2019,
+   "tmdb": "511987",
+   "imdb": "tt8364368",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 28,
+   "title": "Ip Man",
+   "year": 2008,
+   "tmdb": "14756",
+   "imdb": "tt1220719",
+   "services": [
+    "Hulu"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 29,
+   "title": "Sunshine",
+   "year": 2007,
+   "tmdb": "1272",
+   "imdb": "tt0448134",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 30,
+   "title": "Underwater",
+   "year": 2020,
+   "tmdb": "443791",
+   "imdb": "tt5774060",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 31,
+   "title": "X-Men: The Last Stand",
+   "year": 2006,
+   "tmdb": "36668",
+   "imdb": "tt0376994",
+   "services": [
+    "Disney+"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 32,
+   "title": "The Man from Nowhere",
+   "year": 2010,
+   "tmdb": "51608",
+   "imdb": "tt1527788",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 33,
+   "title": "The Sting",
+   "year": 1973,
+   "tmdb": "9277",
+   "imdb": "tt0070735",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 34,
+   "title": "The Hunger Games: Mockingjay - Part 1",
+   "year": 2014,
+   "tmdb": "131631",
+   "imdb": "tt1951265",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 35,
+   "title": "Avatar: Fire and Ash",
+   "year": 2025,
+   "tmdb": "83533",
+   "imdb": "tt1757678",
+   "services": [
+    "Disney+"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 36,
+   "title": "Life",
+   "year": 2017,
+   "tmdb": "395992",
+   "imdb": "tt5442430",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 37,
+   "title": "Wrath of Man",
+   "year": 2021,
+   "tmdb": "637649",
+   "imdb": "tt11083552",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 38,
+   "title": "Your Name.",
+   "year": 2016,
+   "tmdb": "372058",
+   "imdb": "tt5311514",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 39,
+   "title": "The Ritual",
+   "year": 2017,
+   "tmdb": "433808",
+   "imdb": "tt5638642",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 40,
+   "title": "Barbarian",
+   "year": 2022,
+   "tmdb": "913290",
+   "imdb": "tt15791034",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 41,
+   "title": "Fresh",
+   "year": 2022,
+   "tmdb": "787752",
+   "imdb": "tt13403046",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 42,
+   "title": "Green Room",
+   "year": 2016,
+   "tmdb": "313922",
+   "imdb": "tt4062536",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 43,
+   "title": "Hunt for the Wilderpeople",
+   "year": 2016,
+   "tmdb": "371645",
+   "imdb": "tt4698684",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 44,
+   "title": "Casino Royale",
+   "year": 2006,
+   "tmdb": "36557",
+   "imdb": "tt0381061",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 45,
+   "title": "Highlander",
+   "year": 1986,
+   "tmdb": "8009",
+   "imdb": "tt0091203",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 46,
+   "title": "Bullet Train",
+   "year": 2022,
+   "tmdb": "718930",
+   "imdb": "tt12593682",
+   "services": [
+    "Hulu"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 47,
+   "title": "Seven Samurai",
+   "year": 1954,
+   "tmdb": "346",
+   "imdb": "tt0047478",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": "explore"
+  },
+  {
+   "rank": 48,
+   "title": "Guy Ritchie's The Covenant",
+   "year": 2023,
+   "tmdb": "882569",
+   "imdb": "tt4873118",
+   "services": [
+    "Prime Video"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 49,
+   "title": "Harry Potter and the Goblet of Fire",
+   "year": 2005,
+   "tmdb": "674",
+   "imdb": "tt0330373",
+   "services": [
+    "HBO Max"
+   ],
+   "tag": null
+  },
+  {
+   "rank": 50,
+   "title": "Ad Astra",
+   "year": 2019,
+   "tmdb": "419704",
+   "imdb": "tt2935510",
+   "services": [
+    "Netflix"
+   ],
+   "tag": null
+  }
+ ]
+}
