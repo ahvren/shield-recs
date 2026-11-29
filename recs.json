@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-27T16:11-07:00",
+  "generated": "2026-11-28T17:09-07:00",
   "region": "US",
-  "availability_source": "JustWatch US (apis.justwatch.com), subscription (flatrate) offers only. All rows re-verified 2026-11-27 (includes HIDIVE)",
+  "availability_source": "JustWatch US (apis.justwatch.com), subscription (flatrate) offers only. All rows re-verified 2026-11-28 (includes HIDIVE)",
   "services": {
     "Netflix": {
       "color": "#E50914",
@@ -37,70 +37,70 @@
       "label": "Movies",
       "items": [
         {
-          "title": "Project Hail Mary",
-          "year": 2026,
+          "title": "John Wick: Chapter 4",
+          "year": 2023,
           "type": "movie",
           "services": [
             "Prime Video"
           ],
           "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.414eb1af-ee27-476c-bc46-bedd48595f59"
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.e869d33e-f109-4c54-bdc4-818c4d597894"
           },
-          "poster": "posters/movie-project-hail-mary.jpg",
-          "why": "From the author of The Martian (10): a lone astronaut wakes up with no memory on a mission to save the sun. High-concept sci-fi with heart and humor.",
-          "synopsis": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+          "poster": "posters/movie-john-wick-chapter-4.jpg",
+          "why": "Next after John Wick: Chapter 3 (9): Wick goes after the High Table across Osaka, Berlin and Paris. The biggest, most stylish set pieces in the series; you rated the first three 10, 9 and 9.",
+          "synopsis": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe and forces that turn old friends into foes.",
           "genres": [
             "Action",
-            "Comedy",
-            "Sci-Fi"
+            "Crime",
+            "Thriller"
           ],
-          "imdb": "tt12042730",
-          "tmdb": 687163,
-          "justwatch": "https://www.justwatch.com/us/movie/project-hail-mary"
+          "imdb": "tt10366206",
+          "tmdb": 603692,
+          "justwatch": "https://www.justwatch.com/us/movie/john-wick-chapter-4"
         },
         {
-          "title": "The Dark Knight Rises",
-          "year": 2012,
+          "title": "Harry Potter and the Deathly Hallows: Part 1",
+          "year": 2010,
           "type": "movie",
           "services": [
             "HBO Max"
           ],
           "links": {
-            "HBO Max": "https://play.hbomax.com/show/6ce5965d-cdb2-4f9c-b22b-ae7a091d95a8?utm_source=universal_search"
+            "HBO Max": "https://play.hbomax.com/show/2c394a2d-7d1d-481d-a420-76ee1bee01a7?utm_source=universal_search"
           },
-          "poster": "posters/movie-the-dark-knight-rises.jpg",
-          "why": "Next after Batman Begins (9) and The Dark Knight (9): Bane forces a broken Bruce Wayne back under the cowl. Nolan's trilogy finale.",
-          "synopsis": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+          "poster": "posters/movie-harry-potter-7-deathly-hallows-part-1.jpg",
+          "why": "Next after Half-Blood Prince (8.5): the Death Eaters take over and the trio goes on the run to hunt Horcruxes. The darkest, most road-trip entry; Part 2 finishes it.",
+          "synopsis": "Harry, Ron and Hermione walk away from their last year at Hogwarts to find and destroy the remaining Horcruxes, putting an end to Voldemort's bid for immortality. But with Harry's beloved Dumbledore dead and Voldemort's unscrupulous Death Eaters on the loose, the world is more dangerous than ever.",
           "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
+            "Fantasy",
+            "Family"
           ],
-          "imdb": "tt1345836",
-          "tmdb": 49026,
-          "justwatch": "https://www.justwatch.com/us/movie/the-dark-knight-rises"
+          "imdb": "tt0926084",
+          "tmdb": 12444,
+          "justwatch": "https://www.justwatch.com/us/movie/harry-potter-7-deathly-hallows-part-1"
         },
         {
-          "title": "John Wick: Chapter 3 - Parabellum",
-          "year": 2019,
+          "title": "Wrath of Man",
+          "year": 2021,
           "type": "movie",
           "services": [
             "Prime Video"
           ],
           "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d0b76681-21e4-9a1e-c885-f34db5041fe5"
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2d5a7a86-3303-4cba-b999-6279f9536082"
           },
-          "poster": "posters/movie-john-wick-chapter-3-parabellum.jpg",
-          "why": "Next after John Wick (10) and Chapter 2 (9): excommunicado, with a $14M bounty and the whole High Table after him.",
-          "synopsis": "Super-assassin John Wick returns with a $14 million price tag on his head and an army of bounty-hunting killers on his trail. After killing a member of the shadowy international assassin’s guild, the High Table, John Wick is excommunicado, but the world’s most ruthless hit men and women await his every turn.",
+          "poster": "posters/movie-wrath-of-man.jpg",
+          "why": "Jason Statham takes a job at an armored-truck company with a very personal agenda. Guy Ritchie's cold, stylish revenge-heist thriller; follows your 9 for The Gentlemen.",
+          "synopsis": "A cold and mysterious new security guard for a Los Angeles cash truck company surprises his co-workers when he unleashes precision skills during a heist. The crew is left wondering who he is and where he came from. Soon, the marksman's ultimate motive becomes clear as he takes dramatic and irrevocable steps to settle a score.",
           "genres": [
             "Action",
             "Crime",
+            "Drama",
             "Thriller"
           ],
-          "imdb": "tt6146586",
-          "tmdb": 458156,
-          "justwatch": "https://www.justwatch.com/us/movie/john-wick-chapter-3-parabellum"
+          "imdb": "tt11083552",
+          "tmdb": 637649,
+          "justwatch": "https://www.justwatch.com/us/movie/wrath-of-man"
         },
         {
           "title": "Kingdom of the Planet of the Apes",
@@ -126,25 +126,26 @@
           "justwatch": "https://www.justwatch.com/us/movie/kingdom-of-the-planet-of-the-apes"
         },
         {
-          "title": "Harry Potter and the Half-Blood Prince",
-          "year": 2009,
+          "title": "Shang-Chi and the Legend of the Ten Rings",
+          "year": 2021,
           "type": "movie",
           "services": [
-            "HBO Max"
+            "Disney+"
           ],
           "links": {
-            "HBO Max": "https://play.hbomax.com/show/cba1d85a-5ef4-4ba3-b537-1d24554fe85c?utm_source=universal_search"
+            "Disney+": "https://www.disneyplus.com/browse/entity-4153fd1c-1653-4678-8006-9cdd0d35154f"
           },
-          "poster": "posters/movie-harry-potter-and-the-half-blood-prince.jpg",
-          "why": "Next after Order of the Phoenix (8.5): Dumbledore readies Harry for the war by digging into Voldemort's past. Darker, moodier setup for the finale.",
-          "synopsis": "As Voldemort tightens his grip on both worlds, Hogwarts is no longer safe, and Dumbledore prepares Harry for the final battle fast approaching.",
+          "poster": "posters/movie-shang-chi-and-the-legend-of-the-ten-rings.jpg",
+          "why": "Next film in your MCU timeline after Guardians Vol. 2 (9.5): a ring-wielding martial artist is pulled back into his father's organization. Kinetic fights, big set pieces and some humor.",
+          "synopsis": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
           "genres": [
-            "Adventure",
-            "Fantasy"
+            "Action",
+            "Fantasy",
+            "Sci-Fi"
           ],
-          "imdb": "tt0417741",
-          "tmdb": 767,
-          "justwatch": "https://www.justwatch.com/us/movie/harry-potter-and-the-half-blood-prince"
+          "imdb": "tt9376612",
+          "tmdb": 566525,
+          "justwatch": "https://www.justwatch.com/us/movie/shang-chi-and-the-legend-of-the-ten-rings"
         },
         {
           "title": "Sicario",
@@ -170,27 +171,27 @@
           "justwatch": "https://www.justwatch.com/us/movie/sicario"
         },
         {
-          "title": "RRR",
-          "year": 2022,
+          "title": "The Covenant",
+          "year": 2023,
           "type": "movie",
           "services": [
-            "Netflix"
+            "Prime Video"
           ],
           "links": {
-            "Netflix": "https://www.netflix.com/title/81476453"
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2ca82caa-fa12-4c24-bf8d-4a1fd08bf6cf"
           },
-          "poster": "posters/movie-roudram-ranam-rudhiram.jpg",
-          "why": "Explore pick: two revolutionaries in 1920s India in a maximalist Telugu action epic. The bridge rescue and the animal ambush are unforgettable.",
-          "synopsis": "A fictional history of two legendary revolutionaries' journey away from home before they began fighting for their country in the 1920s.",
+          "poster": "posters/movie-guy-ritchies-the-covenant.jpg",
+          "why": "Jake Gyllenhaal is a US Army sergeant trying to get his Afghan interpreter out after a deadly ambush. Guy Ritchie plays it straight: tense, grounded war action.",
+          "synopsis": "After an ambush, Afghan interpreter Ahmed goes to Herculean lengths to save US Army Sergeant John Kinley's life. When Kinley learns that Ahmed and his family were not given safe passage to America as promised, he must return to the war zone and repay his debt.",
           "genres": [
             "Action",
             "Drama",
-            "History"
+            "Thriller",
+            "War"
           ],
-          "imdb": "tt8178634",
-          "tmdb": 579974,
-          "justwatch": "https://www.justwatch.com/us/movie/roudram-ranam-rudhiram",
-          "tag": "explore"
+          "imdb": "tt4873118",
+          "tmdb": 882569,
+          "justwatch": "https://www.justwatch.com/us/movie/guy-ritchies-the-covenant"
         },
         {
           "title": "Heat",
@@ -217,27 +218,28 @@
           "justwatch": "https://www.justwatch.com/us/movie/heat-1995"
         },
         {
-          "title": "Frankenstein",
-          "year": 2025,
+          "title": "Yojimbo",
+          "year": 1961,
           "type": "movie",
           "services": [
-            "Netflix"
+            "HBO Max"
           ],
           "links": {
-            "Netflix": "https://www.netflix.com/title/81507921"
+            "HBO Max": "https://play.hbomax.com/show/d1cf648d-3cf1-4a97-b497-648c02735403?utm_source=universal_search"
           },
-          "poster": "posters/movie-frankenstein-0.jpg",
-          "why": "Guillermo del Toro's Frankenstein, the passion project from the Cabinet of Curiosities (9.5) creator. Gothic, gorgeous creature horror.",
-          "synopsis": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+          "poster": "posters/movie-the-bodyguard-1961.jpg",
+          "why": "Explore pick: Kurosawa's wandering ronin plays two rival gangs against each other in a corrupt town. The template for countless samurai films and Westerns; your 10 for Shōgun says samurai stories land.",
+          "synopsis": "A nameless ronin, or samurai with no master, enters a small village in feudal Japan where two rival businessmen are struggling for control of the local gambling trade. Taking the name Sanjuro Kuwabatake, the ronin convinces both silk merchant Tazaemon and sake merchant Tokuemon to hire him as a personal bodyguard, then artfully sets in motion a full-scale gang war between the two ambitious and unscrupulous men.",
           "genres": [
+            "Action",
             "Drama",
-            "Fantasy",
-            "Horror",
-            "Sci-Fi"
+            "Thriller",
+            "European"
           ],
-          "imdb": "tt1312221",
-          "tmdb": 1062722,
-          "justwatch": "https://www.justwatch.com/us/movie/frankenstein-0"
+          "imdb": "tt0055630",
+          "tmdb": 11878,
+          "justwatch": "https://www.justwatch.com/us/movie/the-bodyguard-1961",
+          "tag": "explore"
         },
         {
           "title": "The Hobbit: The Desolation of Smaug",
@@ -261,28 +263,6 @@
           "justwatch": "https://www.justwatch.com/us/movie/the-hobbit-part-2"
         },
         {
-          "title": "Upgrade",
-          "year": 2018,
-          "type": "movie",
-          "services": [
-            "Netflix"
-          ],
-          "links": {
-            "Netflix": "https://www.netflix.com/title/80240085"
-          },
-          "poster": "posters/movie-upgrade.jpg",
-          "why": "A paralyzed man gets a chip implant that can take over his body in a fight, and uses it for revenge. Lean, inventive sci-fi action from the Saw co-creator; the fight choreography is a blast.",
-          "synopsis": "A brutal mugging leaves Grey Trace paralyzed in the hospital and his beloved wife dead. A billionaire inventor soon offers Trace a cure — an artificial intelligence implant called STEM that will enhance his body. Now able to walk, Grey finds that he also has superhuman strength and agility — skills he uses to seek revenge against the thugs who destroyed his life.",
-          "genres": [
-            "Action",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt6499752",
-          "tmdb": 500664,
-          "justwatch": "https://www.justwatch.com/us/movie/upgrade"
-        },
-        {
           "title": "The Thing",
           "year": 1982,
           "type": "movie",
@@ -302,6 +282,28 @@
           "imdb": "tt0084787",
           "tmdb": 1091,
           "justwatch": "https://www.justwatch.com/us/movie/thing-the"
+        },
+        {
+          "title": "The Ministry of Ungentlemanly Warfare",
+          "year": 2024,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/81696526"
+          },
+          "poster": "posters/movie-the-ministry-of-ungentlemanly-warfare.jpg",
+          "why": "Guy Ritchie's WWII caper: a ragtag unit of rogue operatives sabotages Nazi supply ships. Brash, funny and stylish, with the swagger you liked in The Gentlemen (9).",
+          "synopsis": "The British military recruits a small group of highly skilled soldiers to strike against German forces behind enemy lines during World War II.",
+          "genres": [
+            "Action",
+            "Comedy",
+            "War"
+          ],
+          "imdb": "tt5177120",
+          "tmdb": 799583,
+          "justwatch": "https://www.justwatch.com/us/movie/the-ministry-of-ungentlemanly-warfare"
         },
         {
           "title": "Spirited Away",
@@ -370,29 +372,6 @@
           "imdb": "tt6263850",
           "tmdb": 533535,
           "justwatch": "https://www.justwatch.com/us/movie/deadpool-3"
-        },
-        {
-          "title": "Die Hard",
-          "year": 1988,
-          "type": "movie",
-          "services": [
-            "Prime Video",
-            "Hulu"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.22a9f6cc-91ae-e99c-acab-7e052898a023",
-            "Hulu": "https://www.hulu.com/watch/efc8250c-aeed-4ab7-a492-07064c826bc1"
-          },
-          "poster": "posters/movie-die-hard-1988.jpg",
-          "why": "The grounded-action template: Bruce Willis's John McClane, barefoot in a skyscraper taken by Alan Rickman's crew. You rate John Wick 10; this is where that genre starts. First in the series.",
-          "synopsis": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got.",
-          "genres": [
-            "Action",
-            "Thriller"
-          ],
-          "imdb": "tt0095016",
-          "tmdb": 562,
-          "justwatch": "https://www.justwatch.com/us/movie/die-hard-1988"
         },
         {
           "title": "Aliens",
@@ -511,6 +490,51 @@
           "justwatch": "https://www.justwatch.com/us/movie/sinners-2025"
         },
         {
+          "title": "Infernal Affairs",
+          "year": 2002,
+          "type": "movie",
+          "services": [
+            "HBO Max"
+          ],
+          "links": {
+            "HBO Max": "https://play.hbomax.com/show/c049412d-40f1-45c9-b207-cd8e31d27b60?utm_source=universal_search"
+          },
+          "poster": "posters/movie-infernal-affairs.jpg",
+          "why": "Explore pick: a cop undercover in the triads and a triad mole inside the police race to expose each other. The Hong Kong thriller that became The Departed; sharp, tense crime.",
+          "synopsis": "Chan Wing Yan, a young police officer, has been sent undercover as a mole in the local mafia. Lau Kin Ming, a young mafia member, infiltrates the police force. Years later, their older counterparts, Chen Wing Yan and Inspector Lau Kin Ming, respectively, race against time to expose the mole within their midst.",
+          "genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+          ],
+          "imdb": "tt0338564",
+          "tmdb": 10775,
+          "justwatch": "https://www.justwatch.com/us/movie/infernal-affairs",
+          "tag": "explore"
+        },
+        {
+          "title": "Extraction",
+          "year": 2020,
+          "type": "movie",
+          "services": [
+            "Netflix"
+          ],
+          "links": {
+            "Netflix": "https://www.netflix.com/title/80230399"
+          },
+          "poster": "posters/movie-extraction-2020.jpg",
+          "why": "Chris Hemsworth is a black-market mercenary on a one-night rescue mission in Dhaka. Relentless, grounded action with a famous long-take set piece; John Wick-style fights.",
+          "synopsis": "Tyler Rake, a fearless black market mercenary, embarks on the most deadly extraction of his career when he's enlisted to rescue the kidnapped son of an imprisoned international crime lord.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "imdb": "tt8936646",
+          "tmdb": 545609,
+          "justwatch": "https://www.justwatch.com/us/movie/extraction-2020"
+        },
+        {
           "title": "Seven Samurai",
           "year": 1954,
           "type": "movie",
@@ -600,30 +624,6 @@
           "imdb": "tt23289160",
           "tmdb": 940721,
           "justwatch": "https://www.justwatch.com/us/movie/godzilla-minus-one"
-        },
-        {
-          "title": "Guardians of the Galaxy Vol. 2",
-          "year": 2017,
-          "type": "movie",
-          "services": [
-            "Disney+"
-          ],
-          "links": {
-            "Disney+": "https://www.disneyplus.com/browse/entity-9fcd7087-c151-49dc-aeb9-b2f9943fd4e6"
-          },
-          "poster": "posters/movie-guardians-of-the-galaxy-vol-2.jpg",
-          "why": "Next after Guardians of the Galaxy (9.5): Star-Lord meets his father, Ego, while the team falls apart and comes back together.",
-          "synopsis": "The Guardians must fight to keep their newfound family together as they unravel the mysteries of Peter Quill's true parentage.",
-          "genres": [
-            "Action",
-            "Comedy",
-            "Fantasy",
-            "Music",
-            "Sci-Fi"
-          ],
-          "imdb": "tt3896198",
-          "tmdb": 283995,
-          "justwatch": "https://www.justwatch.com/us/movie/guardians-of-the-galaxy-vol-2"
         },
         {
           "title": "The Northman",
@@ -1083,6 +1083,27 @@
           "tag": "explore"
         },
         {
+          "title": "There Will Be Blood",
+          "year": 2007,
+          "type": "movie",
+          "services": [
+            "Prime Video"
+          ],
+          "links": {
+            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c315b6c4-ab14-41c2-afbe-84873b3e00cc"
+          },
+          "poster": "posters/movie-il-y-aura-du-sang.jpg",
+          "why": "Explore pick: Daniel Day-Lewis as a ruthless oil man in early-1900s California. A towering character drama; your love of Breaking Bad (9.5) and Better Call Saul (9) says slow-burn ambition stories land.",
+          "synopsis": "Ruthless silver miner, turned oil prospector, Daniel Plainview, moves to oil-rich California. Using his son to project a trustworthy, family-man image, Plainview cons local landowners into selling him their valuable properties for a pittance. However, local preacher Eli Sunday suspects Plainview's motives and intentions, starting a slow-burning feud that threatens both their lives.",
+          "genres": [
+            "Drama"
+          ],
+          "imdb": "tt0469494",
+          "tmdb": 7345,
+          "justwatch": "https://www.justwatch.com/us/movie/il-y-aura-du-sang",
+          "tag": "explore"
+        },
+        {
           "title": "Companion",
           "year": 2025,
           "type": "movie",
@@ -1105,27 +1126,6 @@
           "imdb": "tt26584495",
           "tmdb": 1084199,
           "justwatch": "https://www.justwatch.com/us/movie/companion-2025"
-        },
-        {
-          "title": "There Will Be Blood",
-          "year": 2007,
-          "type": "movie",
-          "services": [
-            "Prime Video"
-          ],
-          "links": {
-            "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c315b6c4-ab14-41c2-afbe-84873b3e00cc"
-          },
-          "poster": "posters/movie-il-y-aura-du-sang.jpg",
-          "why": "Explore pick: Daniel Day-Lewis as a ruthless oil man in early-1900s California. A towering character drama; your love of Breaking Bad (9.5) and Better Call Saul (9) says slow-burn ambition stories land.",
-          "synopsis": "Ruthless silver miner, turned oil prospector, Daniel Plainview, moves to oil-rich California. Using his son to project a trustworthy, family-man image, Plainview cons local landowners into selling him their valuable properties for a pittance. However, local preacher Eli Sunday suspects Plainview's motives and intentions, starting a slow-burning feud that threatens both their lives.",
-          "genres": [
-            "Drama"
-          ],
-          "imdb": "tt0469494",
-          "tmdb": 7345,
-          "justwatch": "https://www.justwatch.com/us/movie/il-y-aura-du-sang",
-          "tag": "explore"
         },
         {
           "title": "The Conjuring: The Devil Made Me Do It",
@@ -1201,27 +1201,26 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/band-of-brothers"
         },
         {
-          "title": "Shōgun",
+          "title": "The Gentlemen",
           "year": 2024,
           "type": "show",
           "services": [
-            "Hulu"
+            "Netflix"
           ],
           "links": {
-            "Hulu": "https://www.hulu.com/watch/c4e20a99-66d8-4e47-ba33-e105cbe0fbf6"
+            "Netflix": "https://www.netflix.com/title/81437051"
           },
-          "poster": "posters/show-shogun-2024.jpg",
-          "why": "You gave Rome an 11: FX's feudal-Japan epic of a stranded English pilot caught in a warlord's power struggle. Swept the Emmys; lavish, political and violent.",
-          "synopsis": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village.",
+          "poster": "posters/show-the-gentlemen.jpg",
+          "why": "You gave the movie a 9: Guy Ritchie's Netflix series about a young aristocrat who inherits a family estate hiding a huge weed empire. Same stylish, funny crime world.",
+          "synopsis": "When aristocratic Eddie inherits the family estate, he discovers that it's home to a huge weed empire, and its proprietors aren't going anywhere.",
           "genres": [
-            "Action",
-            "Drama",
-            "History",
-            "War"
+            "Comedy",
+            "Crime",
+            "Drama"
           ],
-          "imdb": "tt2788316",
-          "tmdb": 126308,
-          "justwatch": "https://www.justwatch.com/us/tv-show/shogun-2024"
+          "imdb": "tt13210838",
+          "tmdb": 236235,
+          "justwatch": "https://www.justwatch.com/us/tv-show/the-gentlemen"
         },
         {
           "title": "The Expanse",
@@ -1305,6 +1304,29 @@
           "imdb": "tt2442560",
           "tmdb": 60574,
           "justwatch": "https://www.justwatch.com/us/tv-show/peaky-blinders"
+        },
+        {
+          "title": "Loki",
+          "year": 2021,
+          "type": "show",
+          "services": [
+            "Disney+"
+          ],
+          "links": {
+            "Disney+": "https://www.disneyplus.com/browse/entity-8f8c5cbb-e5ba-4285-9e2c-86abcac9fd50"
+          },
+          "poster": "posters/show-loki.jpg",
+          "why": "Next in your MCU timeline: the God of Mischief is arrested by the Time Variance Authority and pulled into a time-bending conspiracy. Sci-fi adventure with wit; leads into What If and the multiverse stories.",
+          "synopsis": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Sci-Fi"
+          ],
+          "imdb": "tt9140554",
+          "tmdb": 84958,
+          "justwatch": "https://www.justwatch.com/us/tv-show/loki"
         },
         {
           "title": "Pantheon",
@@ -1466,6 +1488,30 @@
           "imdb": "tt13309742",
           "tmdb": 225180,
           "justwatch": "https://www.justwatch.com/us/tv-show/blue-eye-samurai"
+        },
+        {
+          "title": "Justified",
+          "year": 2010,
+          "type": "show",
+          "services": [
+            "Hulu"
+          ],
+          "links": {
+            "Hulu": "https://www.hulu.com/watch/0512b338-7941-4662-956a-5e5fc6a80ab9"
+          },
+          "poster": "posters/show-justified.jpg",
+          "why": "A deputy US marshal returns to his Kentucky roots and keeps running into old outlaws. Cool, witty modern Western crime; Raylan Givens has some John McClane in him.",
+          "synopsis": "A character drama based on the 2001 Elmore Leonard short story \"Fire in the Hole.\" Leonard's tale centers around U.S. Marshal Raylan Givens of Kentucky, a quiet but strong-willed official of the law. The tale covers his high-stakes job, as well as his strained relationships with his ex-wife and father.",
+          "genres": [
+            "Action",
+            "Crime",
+            "Drama",
+            "Thriller",
+            "Western"
+          ],
+          "imdb": "tt1489428",
+          "tmdb": 1436,
+          "justwatch": "https://www.justwatch.com/us/tv-show/justified"
         },
         {
           "title": "Money Heist",
@@ -1857,30 +1903,6 @@
           "justwatch": "https://www.justwatch.com/us/tv-show/deadwood"
         },
         {
-          "title": "Marvel's Daredevil",
-          "year": 2015,
-          "type": "show",
-          "services": [
-            "Disney+"
-          ],
-          "links": {
-            "Disney+": "https://www.disneyplus.com/browse/entity-b03f0bdc-ebd5-44df-a16a-1a180a88873a"
-          },
-          "poster": "posters/show-marvels-daredevil.jpg",
-          "why": "Matt Murdock, blind lawyer by day and vigilante by night, takes on Vincent D'Onofrio's Kingpin. Gritty street-level action with famous hallway fights; start here before Born Again.",
-          "synopsis": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil.",
-          "genres": [
-            "Action",
-            "Crime",
-            "Drama",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt3322312",
-          "tmdb": 61889,
-          "justwatch": "https://www.justwatch.com/us/tv-show/marvels-daredevil"
-        },
-        {
           "title": "1899",
           "year": 2022,
           "type": "show",
@@ -1947,29 +1969,6 @@
           "imdb": "tt5057054",
           "tmdb": 73375,
           "justwatch": "https://www.justwatch.com/us/tv-show/tom-clancys-jack-ryan"
-        },
-        {
-          "title": "Watchmen",
-          "year": 2019,
-          "type": "show",
-          "services": [
-            "HBO Max"
-          ],
-          "links": {
-            "HBO Max": "https://play.hbomax.com/video/watch/9560f34d-7b39-4206-bad8-d6479b6fe9f9?utm_source=universal_search"
-          },
-          "poster": "posters/show-watchmen.jpg",
-          "why": "Damon Lindelof's sequel to the graphic novel: masked cops vs. white supremacists in Tulsa, decades after the original. Sharp, twisty superhero drama; one complete season.",
-          "synopsis": "Set in an alternate history where “superheroes” are treated as outlaws, “Watchmen” embraces the nostalgia of the original groundbreaking graphic novel while attempting to break new ground of its own.",
-          "genres": [
-            "Crime",
-            "Drama",
-            "Thriller",
-            "Sci-Fi"
-          ],
-          "imdb": "tt7049682",
-          "tmdb": 79788,
-          "justwatch": "https://www.justwatch.com/us/tv-show/watchmen"
         },
         {
           "title": "Lupin",
@@ -2323,7 +2322,7 @@
       ]
     }
   ],
-  "availability_note": "Weekly fresh rebuild 2026-11-27: Movies, Shows and Anime subscription availability re-checked on JustWatch US on 2026-11-27",
+  "availability_note": "Weekly fresh rebuild 2026-11-28: Movies, Shows and Anime subscription availability re-checked on JustWatch US on 2026-11-28",
   "schema": {
     "rows[].items[]": "title, year, type (movie|show), services[], links{service:web URL}, poster (relative path), why, synopsis, genres[], imdb, tmdb, justwatch",
     "services{}": "badge color + Android TV package used for the 'Open in app' intent",
@@ -2466,6 +2465,35 @@
         "justwatch": "https://www.justwatch.com/us/tv-show/delicious-in-dungeon"
       },
       {
+        "title": "Rurouni Kenshin",
+        "year": 2023,
+        "type": "show",
+        "services": [
+          "Crunchyroll",
+          "Netflix",
+          "Hulu"
+        ],
+        "links": {
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZXMZX",
+          "Netflix": "https://www.netflix.com/title/81705252",
+          "Hulu": "https://www.hulu.com/watch/6c2d3b2f-b4c4-4e44-98d3-23ef99749017"
+        },
+        "poster": "posters/anime-rurouni-kenshin-2023.jpg",
+        "why": "A wandering swordsman who vowed never to kill again is pulled back into the violence of Meiji-era Japan. Gorgeous 2023 remake; your 10 for Shōgun says samurai stories land.",
+        "synopsis": "In the era known as Bakumatsu, there was an ishin assassin known as Hitokiri Battousai; eleven years later he returned as a wandering swordsman, Himura Kenshin.",
+        "genres": [
+          "Action",
+          "Animation",
+          "Drama",
+          "History",
+          "Thriller",
+          "Romance"
+        ],
+        "imdb": "tt22249034",
+        "tmdb": 210879,
+        "justwatch": "https://www.justwatch.com/us/tv-show/rurouni-kenshin-2023"
+      },
+      {
         "title": "Kingdom",
         "year": 2012,
         "type": "show",
@@ -2526,7 +2554,7 @@
         "links": {
           "Netflix": "https://www.netflix.com/title/80179798",
           "Hulu": "https://www.hulu.com/watch/1b5cc0cf-970e-45ee-af8f-541157343285",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258741ITIT"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258741ESES"
         },
         "poster": "posters/anime-mob-psycho-100.jpg",
         "why": "A middle-school esper just wants a normal life. Hilarious and heartfelt with absurd psychic set pieces.",
@@ -2577,7 +2605,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UDWZ29"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEDX5X"
         },
         "poster": "posters/anime-86-eighty-six.jpg",
         "why": "A nation fights its war with 'unmanned' drones that are secretly piloted by an oppressed minority. Emotional mecha war drama with real bite; Code Geass-level stakes.",
@@ -2601,7 +2629,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GR092X8VR"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GJWU255P4"
         },
         "poster": "posters/anime-hellsing-ultimate.jpg",
         "why": "An unstoppable vampire works for the Protestant church against Nazis and the Vatican. Gloriously excessive gothic action.",
@@ -2731,7 +2759,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUE74PJ"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GX9UQ928Q"
         },
         "poster": "posters/anime-akudama-drive.jpg",
         "why": "Criminals with codenames like Hoodlum and Cutthroat take a job in a neon cyberpunk Kansai. Stylish, violent heist anime from the Danganronpa team; Edgerunners vibes.",
@@ -2909,7 +2937,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G7PU49EMX"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUN8PD0"
         },
         "poster": "posters/anime-to-your-eternity.jpg",
         "why": "An immortal being takes the shapes of those it loses across centuries. Epic, emotional fantasy; the creator of A Silent Voice.",
@@ -2990,7 +3018,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/81736884",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G7PU3PQN3",
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GG1UXW8P5",
           "Hulu": "https://www.hulu.com/watch/7fb08a11-4105-4655-9997-d98d3cc9772e"
         },
         "poster": "posters/anime-dan-da-dan.jpg",
@@ -3121,7 +3149,7 @@
         "links": {
           "Netflix": "https://www.netflix.com/title/81680101",
           "Hulu": "https://www.hulu.com/watch/1d410e6b-9a98-4897-9bc3-3dd4e7343f81",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G8WUNG70E"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GK9U3MGDP"
         },
         "poster": "posters/anime-zom-100-bucket-list-of-the-dead.jpg",
         "why": "An overworked office drone is thrilled when the zombie apocalypse frees him from his job. Bright, funny zombie action-comedy; Zombieland energy.",
@@ -3137,36 +3165,6 @@
         "imdb": "tt25811262",
         "tmdb": 217766,
         "justwatch": "https://www.justwatch.com/us/tv-show/zom-100-bucket-list-of-the-dead"
-      },
-      {
-        "title": "The Rising of the Shield Hero",
-        "year": 2019,
-        "type": "show",
-        "services": [
-          "Crunchyroll",
-          "Hulu",
-          "Netflix"
-        ],
-        "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEQV3M",
-          "Hulu": "https://www.hulu.com/watch/7804689e-a9d7-4ce9-ae43-a0f5b8afd6f6",
-          "Netflix": "https://www.netflix.com/title/81058649"
-        },
-        "poster": "posters/anime-the-rising-of-the-shield-hero.jpg",
-        "why": "Summoned as the weakest hero, framed and betrayed, he builds his own party. Isekai power climb like Solo Leveling (9).",
-        "synopsis": "Iwatani Naofumi, a run-of-the-mill otaku, finds a book in the library that summons him to another world. He is tasked with joining the sword, spear, and bow as one of the Four Cardinal Heroes and fighting the Waves of Catastrophe as the Shield Hero. Excited by the prospect of a grand adventure, Naofumi sets off with his party. However, merely a few days later, he is betrayed and loses all his money, dignity, and respect. Unable to trust anyone anymore, he employs a slave named Raphtalia and takes on the Waves and the world. But will he really find a way to overturn this desperate situation?",
-        "genres": [
-          "Action",
-          "Animation",
-          "Comedy",
-          "Drama",
-          "Fantasy",
-          "Romance",
-          "Sci-Fi"
-        ],
-        "imdb": "tt9529546",
-        "tmdb": 83095,
-        "justwatch": "https://www.justwatch.com/us/tv-show/the-rising-of-the-shield-hero"
       },
       {
         "title": "Kaiju No. 8",
@@ -3302,7 +3300,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/70304252",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00328010ES419"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00328010PTBR"
         },
         "poster": "posters/anime-blue-exorcist.jpg",
         "why": "The son of Satan trains as an exorcist to fight demons. Classic shonen with a demon-hunting edge, like Bleach (10).",
@@ -3431,7 +3429,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258180ES419"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258180ARSA"
         },
         "poster": "posters/anime-tongari-boshi-no-atorie.jpg",
         "why": "A girl discovers magic is drawn, not born, and becomes a witch's apprentice. Gorgeous 2026 fantasy with a Frieren (10) feel.",
@@ -3454,7 +3452,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GRZJE78M6"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G6G5E1336"
         },
         "poster": "posters/anime-kabaneri-of-the-iron-fortress.jpg",
         "why": "Steam trains vs zombie-like Kabane in an alternate Japan. Fast, stylish action with a strong lead duo.",
