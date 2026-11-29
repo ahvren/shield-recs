@@ -95,3 +95,5 @@
 {"id":"972d1b86-35d8-4903-b081-38debfd70db2","ts":"2026-11-28T22:45:35Z","tmdb":458156,"title":"John Wick: Chapter 3 - Parabellum","type":"movie","action":"rate","rating":9.0}
 {"id":"606cdf5d-b2cf-4c86-b03f-28ce7f849173","ts":"2026-11-28T22:45:43Z","tmdb":579974,"title":"RRR","type":"movie","action":"decline"}
 {"id":"461c4301-b859-41ac-b3b4-3fc85f6d68ae","ts":"2026-11-29T00:46:08Z","tmdb":12444,"title":"Harry Potter and the Deathly Hallows: Part 1","type":"movie","action":"rate","rating":8.5}
+{"id":"3c276e3e-5b1b-4503-b689-a3a45678c28f","ts":"2026-11-29T00:46:36Z","tmdb":131634,"title":"The Hunger Games: Mockingjay - Part 2","type":"movie","action":"rate","rating":8.0}
+{"id":"da285a85-752a-4bf1-9b0e-96f76bfce907","ts":"2026-11-29T00:46:49Z","tmdb":9286,"title":"Final Destination 3","type":"movie","action":"decline"}
