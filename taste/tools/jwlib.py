@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Friday weekly Shield full rebuild — Nov 6, 2026."""
+"""JustWatch metadata, US subscription offers and poster helpers."""
 import json, os, re, time, urllib.request, urllib.parse, datetime, hashlib
 
 from jwq import q
@@ -30,8 +30,27 @@ def unwrap(u):
             return u
     return u
 
+def subscription_links(node):
+    """Keep only base US subscriptions. Discard separately billed channels."""
+    links = {}
+    for offer in node['offers']:
+        if offer['monetizationType'] != 'FLATRATE':
+            continue
+        service = MINE.get(offer['package']['clearName'])
+        url = unwrap(offer.get('standardWebURL'))
+        if not service or not url or not url.startswith('https://'):
+            continue
+        # Some US Max results point to the Australian copy of the same show.
+        # Use the region-neutral show URL, preserving the title's UUID.
+        if service == 'HBO Max':
+            url = re.sub(r'^https://www[.]hbomax[.]com/au/en/show/([0-9a-f-]{36})(?:[?].*)?$',
+                         r'https://www.hbomax.com/show/\1', url)
+        links.setdefault(service, url)
+    return links
+
+
 def jw_find(title, year, typ, retries=4):
-    """typ: movie|show. Accept FLATRATE then FREE/ADS on MINE services."""
+    """typ: movie|show. Only subscription offers on MINE services."""
     want = 'MOVIE' if typ == 'movie' else 'SHOW'
     last = None
     for attempt in range(retries):
@@ -52,14 +71,7 @@ def jw_find(title, year, typ, retries=4):
         y = c.get('originalReleaseYear') or 0
         if year and abs(y - year) > 1:
             continue
-        seen = {}
-        for pref in ('FLATRATE', 'FREE', 'ADS'):
-            for o in n['offers']:
-                if o['monetizationType'] != pref:
-                    continue
-                s = MINE.get(o['package']['clearName'])
-                if s and s not in seen:
-                    seen[s] = unwrap(o['standardWebURL'])
+        seen = subscription_links(n)
         ext = c.get('externalIds') or {}
         if not seen or not ext.get('imdbId') or not ext.get('tmdbId') or not c.get('posterUrl'):
             continue

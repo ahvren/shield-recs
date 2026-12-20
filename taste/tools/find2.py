@@ -22,12 +22,7 @@ def find2(title,year,typ):
             y=c.get('originalReleaseYear') or 0
             if year and abs(y-year)>1: continue
             if nz(title)[:6] not in nz(c['title']) and nz(c['title'])[:6] not in nz(title) : continue
-            seen_={}
-            for pref in ('FLATRATE','FREE','ADS'):
-                for o in n['offers']:
-                    if o['monetizationType']!=pref: continue
-                    s=jwlib.MINE.get(o['package']['clearName'])
-                    if s and s not in seen_: seen_[s]=jwlib.unwrap(o['standardWebURL'])
+            seen_=jwlib.subscription_links(n)
             ext=c.get('externalIds') or {}
             if not seen_ or not ext.get('imdbId') or not ext.get('tmdbId') or not c.get('posterUrl'): continue
             return {'title':c['title'],'year':c['originalReleaseYear'],'type':typ,'services':list(seen_),'links':seen_,'synopsis':(c.get('shortDescription') or '').strip(),'genres':[jwlib.GEN.get(g['shortName'],g['shortName']) for g in (c.get('genres') or [])],'imdb':ext['imdbId'],'tmdb':str(ext['tmdbId']),'justwatch':'https://www.justwatch.com'+c['fullPath'],'posterUrl':c['posterUrl'],'fullPath':c['fullPath'],'slug':c['fullPath'].rstrip('/').split('/')[-1]}
@@ -51,5 +46,5 @@ if __name__=='__main__':
         if '@' in t: t,yr=t.split('@'); yr=int(yr)
         h=cache.get(f"{typ}|{t}|{yr}")
         if not h: print('XX  ',t); continue
-        s=seen(h['title'],h['tmdb'])
+        s=seen(h['title'],h['tmdb'],typ,h['year'])
         print(('SEEN ' if s else 'ok   ')+f"{h['title']} ({h['year']}) {h['services']} {h['genres']} tmdb={h['tmdb']}")

@@ -4,11 +4,11 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from seen import seen
 import jwlib
 cur=json.load(open(os.environ.get('SHIELD_REPO','/workspace/shield-recs/')+'recs.json'))
-curall={int(i['tmdb']) for r in cur['rows'] for i in r['items']}|{int(i['tmdb']) for i in cur['anime']['items']}
+curall={(i['type'], int(i['tmdb'])) for r in cur['rows']+[cur['anime']] for i in r['items']}
 def load(typ):
     L=json.load(open(f'browse_{typ}.json')); out=[]
     for i,x in enumerate(L):
-        if not x['tmdb'] or int(x['tmdb']) in curall: continue
+        if not x['tmdb'] or (typ.lower(), int(x['tmdb'])) in curall: continue
         sv={}
         for n,m,u in x['offers']:
             s=jwlib.MINE.get(n)
@@ -17,7 +17,7 @@ def load(typ):
         g=[jwlib.GEN.get(a,a) for a in x['genres']]
         if set(g)&{'Documentary','Music','Reality','Sport'}: continue
         if 'star wars' in x['title'].lower(): continue
-        if seen(x['title'],x['tmdb']): continue
+        if seen(x['title'],x['tmdb'],typ,x['year']): continue
         x['rank']=i; x['svc']=sv; x['g']=g; out.append(x)
     return out
 if __name__=='__main__':
