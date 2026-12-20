@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19T19:28-07:00",
+  "generated": "2026-12-20T16:18-07:00",
   "region": "US",
-  "availability_source": "JustWatch US, subscription (FLATRATE) offers only. All three rows checked 2026-12-19.",
+  "availability_source": "JustWatch US, subscription (FLATRATE) offers only. All three rows checked 2026-12-20.",
   "services": {
     "Netflix": {
       "color": "#E50914",
@@ -357,26 +357,25 @@
           "tag": "explore"
         },
         {
-          "title": "The Bourne Ultimatum",
-          "year": 2007,
+          "title": "The Bourne Legacy",
+          "year": 2012,
           "type": "movie",
           "services": [
             "Netflix"
           ],
           "links": {
-            "Netflix": "https://www.netflix.com/title/70058031"
+            "Netflix": "https://www.netflix.com/title/70230638"
           },
-          "poster": "posters/movie-the-bourne-ultimatum.jpg",
-          "why": "After your 7.5 for The Bourne Supremacy, the Waterloo Station sequence is the reason to keep going. Bourne tries to steer a stranger through surveillance in real time.",
-          "synopsis": "Bourne is brought out of hiding once again by reporter Simon Ross who is trying to unveil Operation Blackbriar, an upgrade to Project Treadstone, in a series of newspaper columns. Information from the reporter stirs a new set of memories, and Bourne must finally uncover his dark past while dodging The Company's best efforts to eradicate him.",
+          "poster": "posters/movie-the-bourne-legacy.jpg",
+          "why": "After three 7.5s for Bourne, the fresh hook here is a tactical puzzle. Aaron Cross has to stay ahead of his handlers while tracking down the drugs that give him an edge.",
+          "synopsis": "As the fallout from Jason Bourne’s actions spreads, an intelligence program moves to erase its operatives. Aaron Cross teams up with a scientist who knows how the program enhanced him.",
           "genres": [
             "Action",
-            "Drama",
             "Thriller"
           ],
-          "imdb": "tt0440963",
-          "tmdb": 2503,
-          "justwatch": "https://www.justwatch.com/us/movie/the-bourne-ultimatum"
+          "imdb": "tt1194173",
+          "tmdb": 49040,
+          "justwatch": "https://www.justwatch.com/us/movie/the-bourne-legacy"
         },
         {
           "title": "Limitless",
@@ -859,7 +858,7 @@
             "Crunchyroll"
           ],
           "links": {
-            "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E"
+            "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2"
           },
           "poster": "posters/movie-sword-of-the-stranger.jpg",
           "why": "A wandering swordsman agrees to escort a hunted boy. The final duel is a standout if you like the physical detail of animated sword fights.",
@@ -948,7 +947,7 @@
             "Crunchyroll"
           ],
           "links": {
-            "Crunchyroll": "https://www.crunchyroll.com/watch/G6W4D40ER"
+            "Crunchyroll": "https://www.crunchyroll.com/watch/GPWUK44ZQ"
           },
           "poster": "posters/movie-akira.jpg",
           "why": "A biker gang gets caught up in a military experiment in Neo-Tokyo. The city itself is half the attraction if you like the look of Blade Runner.",
@@ -2333,7 +2332,7 @@
       ]
     }
   ],
-  "availability_note": "Full rebuild using the latest Shield feedback and manual ratings. All 150 picks checked against the seven configured US services. Availability by season can vary.",
+  "availability_note": "Daily update using the latest Shield feedback and manual ratings. All 150 picks checked against the seven configured US services. Availability by season can vary.",
   "schema": {
     "rows[].items[]": "title, year, type (movie|show), services[], links{service:web URL}, poster (relative path), why, synopsis, genres[], imdb, tmdb, justwatch",
     "services{}": "badge color + Android TV package used for the 'Open in app' intent",
@@ -2356,7 +2355,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/81249833",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU8JM1G",
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEMNP1",
           "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.80d4a3ed-21d5-4ed1-b3f4-054b29da3ec2",
           "Hulu": "https://www.hulu.com/watch/8d2734c1-abf0-4877-b7c3-233fbbc96819",
           "HIDIVE": "https://www.hidive.com/interstitial/562248"
@@ -2536,7 +2535,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258180ENUS"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258180ESES"
         },
         "poster": "posters/anime-tongari-boshi-no-atorie.jpg",
         "why": "If you liked Frieren’s attention to everyday magic, watch how a drawing becomes a spell here. A single wrong line can change a life.",
@@ -2563,7 +2562,7 @@
         "links": {
           "Netflix": "https://www.netflix.com/title/80179798",
           "Hulu": "https://www.hulu.com/watch/1b5cc0cf-970e-45ee-af8f-541157343285",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258741ESES"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258741ITIT"
         },
         "poster": "posters/anime-mob-psycho-100.jpg",
         "why": "An immensely powerful psychic would like to be better at ordinary things. The deadpan humor makes the bursts of spectacular animation land harder.",
@@ -2773,7 +2772,7 @@
           "Netflix"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GG1UX54KJ",
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GZ7UD32PW",
           "Netflix": "https://www.netflix.com/title/82036361"
         },
         "poster": "posters/anime-my-hero-academia-vigilantes.jpg",
@@ -2850,7 +2849,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G14UVJJN0"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GQJUM00VM"
         },
         "poster": "posters/anime-golden-kamuy.jpg",
         "why": "A soldier and an Ainu hunter follow a map hidden in prisoners’ tattoos. Ruthless factions, wilderness survival and sudden deadpan jokes make an unusual mix.",
@@ -2930,7 +2929,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/81511893",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G7PU4VK12"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ42N2"
         },
         "poster": "posters/anime-vivy-fluorite-eyes-song.jpg",
         "why": "An android singer has a century to prevent a war. Each intervention tests whether she and her partner understood the original cause.",
@@ -3032,7 +3031,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/80132110",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZ21ME"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GG1U2QK99"
         },
         "poster": "posters/anime-overlord.jpg",
         "why": "A guild leader wakes up in the body of his game avatar. His followers take every improvised decision as proof of a grand strategy.",
@@ -3186,7 +3185,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/81736884",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU7V1ZV",
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GG1UXW8P5",
           "Hulu": "https://www.hulu.com/watch/7fb08a11-4105-4655-9997-d98d3cc9772e"
         },
         "poster": "posters/anime-dan-da-dan.jpg",
@@ -3286,7 +3285,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G7PU4VJEJ"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEPGJ5"
         },
         "poster": "posters/anime-cowboy-bebop-2001.jpg",
         "why": "Bounty hunters scrape by in a lived-in future. The changes of genre from one job to the next should appeal to your anthology side.",
@@ -3362,7 +3361,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/70304252",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00328010ES419"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00328010PTBR"
         },
         "poster": "posters/anime-blue-exorcist.jpg",
         "why": "A boy trains to fight demons while hiding his own parentage. Rivalries and a dangerous inheritance give it a familiar Bleach-style hook.",
@@ -3568,7 +3567,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUN8PD0"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G7PU49EMX"
         },
         "poster": "posters/anime-to-your-eternity.jpg",
         "why": "An immortal being learns by taking on the forms of people it encounters. The cost of outliving friends should resonate if you loved Frieren.",
