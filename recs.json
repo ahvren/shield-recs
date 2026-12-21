@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20T16:18-07:00",
+  "generated": "2026-12-21T16:13-07:00",
   "region": "US",
-  "availability_source": "JustWatch US, subscription (FLATRATE) offers only. All three rows checked 2026-12-20.",
+  "availability_source": "JustWatch US, subscription (FLATRATE) offers only. All three rows checked 2026-12-21.",
   "services": {
     "Netflix": {
       "color": "#E50914",
@@ -541,11 +541,9 @@
           "year": 1986,
           "type": "movie",
           "services": [
-            "Netflix",
             "Hulu"
           ],
           "links": {
-            "Netflix": "https://www.netflix.com/title/60029358",
             "Hulu": "https://www.hulu.com/watch/b2ae8903-e3c5-4ae1-a9f7-885c04985f96"
           },
           "poster": "posters/movie-aliens.jpg",
@@ -858,7 +856,7 @@
             "Crunchyroll"
           ],
           "links": {
-            "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4DXQ2"
+            "Crunchyroll": "https://www.crunchyroll.com/watch/G31UXJW8E"
           },
           "poster": "posters/movie-sword-of-the-stranger.jpg",
           "why": "A wandering swordsman agrees to escort a hunted boy. The final duel is a standout if you like the physical detail of animated sword fights.",
@@ -2355,7 +2353,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/81249833",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEMNP1",
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU8JM52",
           "Prime Video": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.80d4a3ed-21d5-4ed1-b3f4-054b29da3ec2",
           "Hulu": "https://www.hulu.com/watch/8d2734c1-abf0-4877-b7c3-233fbbc96819",
           "HIDIVE": "https://www.hidive.com/interstitial/562248"
@@ -2535,7 +2533,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258180ESES"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258180ITIT"
         },
         "poster": "posters/anime-tongari-boshi-no-atorie.jpg",
         "why": "If you liked Frieren’s attention to everyday magic, watch how a drawing becomes a spell here. A single wrong line can change a life.",
@@ -2562,7 +2560,7 @@
         "links": {
           "Netflix": "https://www.netflix.com/title/80179798",
           "Hulu": "https://www.hulu.com/watch/1b5cc0cf-970e-45ee-af8f-541157343285",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258741ITIT"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GE00258741ESES"
         },
         "poster": "posters/anime-mob-psycho-100.jpg",
         "why": "An immensely powerful psychic would like to be better at ordinary things. The deadpan humor makes the bursts of spectacular animation land harder.",
@@ -2636,7 +2634,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GEVUZ8ZEW"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUN93DE"
         },
         "poster": "posters/anime-86-eighty-six.jpg",
         "why": "A country claims its drones fight a bloodless war. The people actually piloting them have a very different story.",
@@ -2772,7 +2770,7 @@
           "Netflix"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GZ7UD32PW",
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GN7UNK285",
           "Netflix": "https://www.netflix.com/title/82036361"
         },
         "poster": "posters/anime-my-hero-academia-vigilantes.jpg",
@@ -2901,7 +2899,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/80991903",
-          "Hulu": "https://www.hulu.com/watch/22effa9d-05bb-4768-b6f4-9f85f6d0131a",
+          "Hulu": "https://www.hulu.com/watch/e5957dfe-1e4a-4826-9a5b-471c4a7ab8cd",
           "Crunchyroll": "https://www.crunchyroll.com/watch/GE00375235JAJP"
         },
         "poster": "posters/anime-dorohedoro.jpg",
@@ -2929,7 +2927,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/81511893",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G50UZ42N2"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUN0QK2"
         },
         "poster": "posters/anime-vivy-fluorite-eyes-song.jpg",
         "why": "An android singer has a century to prevent a war. Each intervention tests whether she and her partner understood the original cause.",
@@ -3185,7 +3183,7 @@
         ],
         "links": {
           "Netflix": "https://www.netflix.com/title/81736884",
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GG1UXW8P5",
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU7V1ZV",
           "Hulu": "https://www.hulu.com/watch/7fb08a11-4105-4655-9997-d98d3cc9772e"
         },
         "poster": "posters/anime-dan-da-dan.jpg",
@@ -3285,7 +3283,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G9DUEPGJ5"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GJWU2XE9G"
         },
         "poster": "posters/anime-cowboy-bebop-2001.jpg",
         "why": "Bounty hunters scrape by in a lived-in future. The changes of genre from one job to the next should appeal to your anthology side.",
@@ -3516,7 +3514,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/GWDU8G252"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/GRP52305R"
         },
         "poster": "posters/anime-the-promised-neverland.jpg",
         "why": "A comfortable childhood ends with a discovery at the gate. Season one turns the escape plan into a contest between unusually perceptive opponents.",
@@ -3567,7 +3565,7 @@
           "Crunchyroll"
         ],
         "links": {
-          "Crunchyroll": "https://www.crunchyroll.com/watch/G7PU49EMX"
+          "Crunchyroll": "https://www.crunchyroll.com/watch/G0DUN8PD0"
         },
         "poster": "posters/anime-to-your-eternity.jpg",
         "why": "An immortal being learns by taking on the forms of people it encounters. The cost of outliving friends should resonate if you loved Frieren.",
